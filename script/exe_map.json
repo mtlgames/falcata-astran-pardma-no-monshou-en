@@ -976,7 +976,7 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "あそこにいけば　　　ミクトランに　　　　あえるだろう。",
-   "en": "If we go there,\nwe should be able\nto meet Mictlan.",
+   "en": "If we go there,\nwe should be able\nto find Mictlan.",
    "status": "done"
   },
   {
@@ -1452,7 +1452,7 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "まぁ、だれでもいい。つぶしてやるから　　かかってこい！",
-   "en": "Well, any of you\nwill do. I'll crush\nyou, so come on!",
+   "en": "Well, any of you\nwill do. Come on,\nI'll crush you!",
    "status": "done"
   },
   {
@@ -1998,7 +1998,7 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "せいこうだ！　　このつぎも…。",
-   "en": "It worked! And\nnext time...",
+   "en": "It worked! Next\ntime, too...",
    "status": "done"
   },
   {
@@ -2740,7 +2740,7 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "わかった…。　　いずれまたあおう",
-   "en": "I see... We'll\nmeet again.",
+   "en": "All right...\nWe'll meet again.",
    "status": "done"
   },
   {
@@ -3272,7 +3272,7 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "けいりゃくせんもんのものがいないと、　　くるしいな。",
-   "en": "Without an expert\nin trickery, you're\nin for a hard time.",
+   "en": "Without an expert\nin plots, you're in\nfor a hard time.",
    "status": "done"
   },
   {
@@ -3426,7 +3426,7 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "ひまがあったら　　　さがすことじゃな。　ギンはあるほどよい。",
-   "en": "Got time? Then go\nsearching. The more\nsilver, the better.",
+   "en": "Got time? Go searching,\neh. The more silver,\nthe better.",
    "status": "done"
   },
   {
@@ -3958,7 +3958,7 @@
    "box": "informant_deals",
    "encoding": "drawtext",
    "jp": "あかくもえるたいようそこに、なんじらの　もとむものが…。",
-   "en": "The sun, burning\nred... There lies the\nthing you seek...",
+   "en": "The sun, sinking red...\nThere lies the thing\nyou seek...",
    "status": "done"
   },
   {

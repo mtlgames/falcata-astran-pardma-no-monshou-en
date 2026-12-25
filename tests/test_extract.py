@@ -48,7 +48,7 @@ class ScriptFormat(unittest.TestCase):
                 self.assertNotIn(key, seen_keys, f"duplicate key {key}")
                 seen_keys.add(key)
         # EXE strings, cell lists, story pictures; then movie captions and words the code draws cell by cell
-        self.assertEqual(total, 1094 + 38 + 159 + 68 + 99)
+        self.assertEqual(total, 1094 + 38 + 159 + 68 + 100)
 
 
 @unittest.skipUnless(TREE.exists() and extract.EXE_PATH.is_file(), "disc not unpacked in work/disc/tree")

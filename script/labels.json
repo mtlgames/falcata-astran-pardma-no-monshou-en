@@ -453,7 +453,7 @@
     ]
    ],
    "jp": "確認",
-   "en": "Confirm",
+   "en": "Check",
    "status": "done"
   },
   {
@@ -1662,8 +1662,8 @@
    "encoding": "font_cells",
    "max": 40,
    "rows": 1,
-   "code": "800A3D88",
-   "note": "name entry, x 112",
+   "code": "8010CE5C",
+   "note": "name entry, x 112 (4-byte cell pair at 8010CE5C)",
    "cells": [
     [
      84,
@@ -1676,6 +1676,33 @@
    ],
    "jp": "終了",
    "en": "Done",
+   "status": "done"
+  },
+  {
+   "id": "label_deal_ribbon",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 40,
+   "rows": 1,
+   "code": "80062BD8",
+   "note": "ribbon count in trade/plot/invite/status panels (8003D554, 8003EB7C, 80062BD8, 800636BC)",
+   "cells": [
+    [
+     156,
+     108
+    ],
+    [
+     240,
+     96
+    ],
+    [
+     12,
+     120
+    ]
+   ],
+   "jp": "リボン",
+   "en": "Ribbon",
    "status": "done"
   },
   {
@@ -2908,7 +2935,7 @@
     ]
    ],
    "jp": "宴会を開きます。\nいくら使いますか？",
-   "en": "Let's hold a feast.\nHow much to spend?",
+   "en": "Holding a feast.\nHow much to spend?",
    "status": "done"
   },
   {
@@ -2987,7 +3014,7 @@
     ]
    ],
    "jp": "宴会を開きます。\nよろしいですか？",
-   "en": "Let's hold a feast.\nIs that OK?",
+   "en": "Holding a feast.\nIs that OK?",
    "status": "done"
   },
   {
@@ -3149,7 +3176,7 @@
     ]
    ],
    "jp": "試合を断ります。\nよろしいですか？",
-   "en": "Refuse the match.\nIs that OK?",
+   "en": "Refusing the match.\nIs that OK?",
    "status": "done"
   },
   {

@@ -20,7 +20,7 @@ STEPS = [
 ]
 STORY = [
     PY + ["tools/batches.py", "chapters"],  # a line changed since the review changes its chapter file, so its verdict lapses
-    PY + [str(Path(SKILL) / "scripts/qa_gate.py"), "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts"],
+    PY + [str(Path(SKILL) / "scripts/qa_gate.py"), "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts", "--polish", "docs/polish.md"],
 ]
 
 

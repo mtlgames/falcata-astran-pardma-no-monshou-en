@@ -72,6 +72,7 @@ classes): that file is the one source for a name that is not listed here.
 | 光の使者 | envoy of the light / envoys of the light | | | |
 | 統合戦争 | Unification War | | | |
 | ギン / ぎん | silver | | the currency, 銀粒 = silver | |
+| 計略 / けいりゃく | plot / plots | | the menu command | |
 | えんぐん | aid / reinforcements | | | |
 | HP | HP | | | |
 

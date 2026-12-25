@@ -70,10 +70,15 @@ def at_positions(parts):
     return rows
 
 
-# The code lights up parts of these rows by cell number, so their words keep the original cells.
-PLACED = {"title_opts1_00": [(0, "Save:"), (48, "On"), (75, "/"), (84, "Off")],
+# The code lights up parts of these rows by cell number (or draws ok_yn as 2x3 cells), so their words keep the right cells.
+PLACED = {"title_main_00": [(18, "Continue")],
+          "title_main_01": [(18, "New Game")],
+          "title_opts1_00": [(0, "Save:"), (48, "On"), (75, "/"), (84, "Off")],
           "title_opts1_02": [(0, "1"), (24, "2"), (48, "3"), (72, "4")],
-          "confirm_02": [(60, "Yes"), (96, "No")]}
+          "title_opts2_01": [(24, "Stereo")],
+          "title_opts2_02": [(24, "Mono")],
+          "confirm_02": [(60, "Yes"), (96, "No")],
+          "ok_yn_00": [(0, "OK?"), (39, "Y"), (51, "/"), (63, "N")]}
 
 
 def keyboard():

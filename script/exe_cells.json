@@ -27,7 +27,7 @@
    "box": "cell_tactics_prompt",
    "encoding": "u16",
    "jp": "作戦を決めてください",
-   "en": "Choose your tactics",
+   "en": "Choose your tactics.",
    "status": "done"
   },
   {
@@ -459,7 +459,7 @@
    "box": "cell_mc_err_3",
    "encoding": "xoff_u16",
    "jp": "はい　いいえ　　　　　　　　　",
-   "en": "Yes No",
+   "en": "Yes / No",
    "status": "done",
    "xoff": 54
   },

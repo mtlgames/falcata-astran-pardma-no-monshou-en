@@ -84,7 +84,7 @@
    "box": "attack_mood",
    "encoding": "drawtext",
    "jp": "なんとか　　　　かてそうだな。",
-   "en": "We can win this,\nif only just.",
+   "en": "Looks like we can\nmanage a win.",
    "status": "done"
   },
   {
@@ -518,7 +518,7 @@
    "box": "defend_mood",
    "encoding": "drawtext",
    "jp": "ムッ　　　　　　　　ざんねんだが　　　　にげよう。",
-   "en": "Hmm... It's a shame,\nbut let's run.",
+   "en": "Hmph! It's a shame,\nbut let's run.",
    "status": "done"
   },
   {
@@ -1162,7 +1162,7 @@
    "box": "duel_talk",
    "encoding": "drawtext",
    "jp": "・・・むむ、　　おまえはいったい",
-   "en": "...Hmm, just\nwhat are you?",
+   "en": "...Ngh! Just\nwhat are you?",
    "status": "done"
   },
   {
@@ -1484,7 +1484,7 @@
    "box": "tactic_counter",
    "encoding": "drawtext",
    "jp": "いくさにかつには　　たおされずに　てき格たおせばいいのだ。",
-   "en": "To win a war, just\nbeat them without\nbeing beaten.",
+   "en": "To win a battle, just\nbeat them without\nbeing beaten.",
    "status": "done"
   },
   {
@@ -1540,7 +1540,7 @@
    "box": "tactic_rest",
    "encoding": "drawtext",
    "jp": "せんきょうは　　　　まだまだわからん。　ここでしょうきゅう格",
-   "en": "Nobody can tell\nhow this will go yet.\nLet's take a break.",
+   "en": "Nobody can tell\nhow this will go yet.\nLet's rest for now.",
    "status": "done"
   },
   {
@@ -1736,7 +1736,7 @@
    "box": "tactic_morale_dn",
    "encoding": "drawtext",
    "jp": "やるきのないやつが　いるようにみえます。うまくだまして…。",
-   "en": "Some of them seem\nto lack spirit. If we\nfool them well...",
+   "en": "Some of them seem\nto lack spirit. If we\ntrick them well...",
    "status": "done"
   },
   {
@@ -2170,7 +2170,7 @@
    "box": "battle_talk",
    "encoding": "drawtext",
    "jp": "しくじったか　　……。",
-   "en": "I've blundered......",
+   "en": "I've blundered...\n...",
    "status": "done"
   },
   {

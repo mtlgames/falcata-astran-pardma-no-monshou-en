@@ -58,17 +58,17 @@
    "ref": 250,
    "area": [
     120,
-    118,
-    70,
-    30
+    144,
+    80,
+    26
    ],
    "start": 171,
    "end": 277,
    "rect": [
-    120,
-    118,
-    69,
-    28
+    128,
+    148,
+    72,
+    18
    ],
    "jp": "ファルカタ",
    "en": "FALCATA",
@@ -82,7 +82,7 @@
    "ref": 330,
    "area": [
     100,
-    120,
+    158,
     220,
     50
    ],
@@ -90,9 +90,9 @@
    "end": 368,
    "rect": [
     103,
-    129,
+    162,
     216,
-    41
+    42
    ],
    "jp": "太陽の覇権争いし\n二柱の神あり…",
    "en": "Two gods there were, who fought\nfor dominion over the sun...",
@@ -143,7 +143,7 @@
     13
    ],
    "jp": "よみがえる戦士たちの魂・・・",
-   "en": "The souls of warriors,\nawakening once more...",
+   "en": "The souls of warriors,\nrising once more...",
    "status": "done"
   },
   {
@@ -599,7 +599,7 @@
     32
    ],
    "jp": "死者の国の王\nミクトランであった。",
-   "en": "the king of the dead,\nMictlantecuhtli.",
+   "en": "the king of the land of the dead,\nMictlantecuhtli.",
    "status": "done"
   },
   {
@@ -647,7 +647,7 @@
     32
    ],
    "jp": "その力は統王の元に集結し、\n一糸の強い力にまとめ上げられた。",
-   "en": "Its might gathered under the High King,\ndrawn into one strong thread.",
+   "en": "The frontier's might joined the High King,\ndrawn into one strong thread.",
    "status": "done"
   },
   {
@@ -1055,7 +1055,7 @@
     75
    ],
    "jp": "かつて戦いに敗れ\n落ちのびた兵士が\nアストランテクトリと\nなのり",
-   "en": "Once, a routed soldier, as\nAstrantecuhtli,",
+   "en": "A routed soldier, posing as\nAstrantecuhtli,",
    "status": "done"
   },
   {
@@ -1151,7 +1151,7 @@
     58
    ],
    "jp": "育たずに死ぬ子ども\n競争もなく\n弱者のみで構成された社会",
-   "en": "Children died young. Untested,\nall were weak.",
+   "en": "Children died; without rivalry,\nall were weak.",
    "status": "done"
   },
   {

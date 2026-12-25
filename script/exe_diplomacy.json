@@ -282,7 +282,7 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "まかせて　　　　もらおうかな。",
-   "en": "How about you\nleave it to me?",
+   "en": "Just leave\nthis one to me.",
    "status": "done"
   },
   {
@@ -856,7 +856,7 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "ほんきなのか！　やめてくれよ！",
-   "en": "Are you serious!?\nPlease don't!",
+   "en": "Are you serious!?\nDon't do it!",
    "status": "done"
   },
   {
@@ -1836,7 +1836,7 @@
    "box": "recruit_offer",
    "encoding": "drawtext",
    "jp": "なかまになって　あげよう。",
-   "en": "I suppose\nI'll join you.",
+   "en": "I'll be kind\nand join you.",
    "status": "done"
   },
   {
@@ -1850,7 +1850,7 @@
    "box": "recruit_offer",
    "encoding": "drawtext",
    "jp": "わたしがちからになってやろう。",
-   "en": "I shall lend\nyou my power.",
+   "en": "You may count\non my help.",
    "status": "done"
   },
   {

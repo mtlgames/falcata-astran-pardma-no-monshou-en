@@ -2480,7 +2480,7 @@
    ],
    "max_rows": 5,
    "jp": "「ミクトランは予言通りアストランをご所望の様じゃ！アストランテクトリは今、我に戦えとご宣託された！さあ、若衆よ、天の理に従い、太陽の覇権を勝ち取るのじゃ。\nミクトランをこの地からお払いせよ！」",
-   "en": "As foretold, Mictlan desires Astran\nitself! Now Astrantecuhtli bids us fight!\nGo, young ones. Obey the law of heaven, and win\ndominion over the sun! Drive Mictlan from this land!",
+   "en": "As foretold, Mictlan desires Astran itself!\nNow Astrantecuhtli's oracle bids us fight!\nGo, young ones. Obey the law of heaven, and win\ndominion over the sun! Drive Mictlan out!",
    "status": "done"
   },
   {
@@ -2500,7 +2500,7 @@
    ],
    "max_rows": 5,
    "jp": "「…ああ、我らがテクトリはご助力賜らなかったようだ。\n…アストランは敗れた。\n天はミクトランがご支配なされる様じゃ…」",
-   "en": "...Ahh, it seems our Tecuhtli did not grant us his aid.\n...Astran has fallen.\nThe heavens shall be ruled by Mictlan now...",
+   "en": "...Ahh, it seems our Tecuhtli\ndid not grant us his aid.\n...Astran has fallen.\nIt seems Mictlan shall now be lord of heaven...",
    "status": "done"
   },
   {
@@ -2540,7 +2540,7 @@
    ],
    "max_rows": 5,
    "jp": "兄王は南門の奥で戦利品を数えるのに忙しいそうじゃ。\n我らも宝探しの許可は受けておるから、せいぜい探すことにしよう。",
-   "en": "They say my brother the king is busy counting his\nspoils, deep inside the south gate. We've leave to\nhunt for treasure too, so let's make the most of it.",
+   "en": "They say my brother the king is busy counting his\nspoils, somewhere beyond\nthe south gate. We've leave\nto hunt for treasure too, so\nlet's make the most of it.",
    "status": "done"
   },
   {
@@ -2560,7 +2560,7 @@
    ],
    "max_rows": 5,
    "jp": "わが国は貧しい故、傭兵で食いつなぐしかないからなあ。\n他の軍についたやつらはどうしてるかな。\n死んじまったかな…",
-   "en": "Ours is a poor country, so we've no choice but\nto scrape by as mercenaries. I wonder how the\nones who joined the other armies are doing.\nMaybe they're dead...",
+   "en": "Ours is a poor country, so we've no choice but to\nscrape by as mercenaries. I wonder how our fellows\nwho joined the other armies are doing.\nMaybe they've gone and got themselves killed...",
    "status": "done"
   },
   {
@@ -2640,7 +2640,7 @@
    ],
    "max_rows": 4,
    "jp": "お前はどこの隊だ？\n見かけない服装だが…\n？ん、どこかで見たような…",
-   "en": "What unit are you lot from?\nI don't know those clothes...\nHuh? Wait, something about this looks familiar...",
+   "en": "What unit are you guys from?\nI don't know those clothes...\nHuh? Wait, I've seen that somewhere before...",
    "status": "done"
   },
   {
@@ -2660,7 +2660,7 @@
    ],
    "max_rows": 5,
    "jp": "「サマンガーンは根の国ではなかったのか？」",
-   "en": "Wasn't Samangan supposed to be the underworld?",
+   "en": "Wasn't Samangan supposed to be\nthe land of the dead?",
    "status": "done"
   },
   {
@@ -2880,7 +2880,7 @@
    ],
    "max_rows": 4,
    "jp": "「警備兵に捕まった仲間が大勢いるらしい。\nいって助けなくては。\nあいつらを捕まえて場所を聞こう。」",
-   "en": "It sounds like the guards have caught a lot of\nour friends. We've got to go and save them.\nLet's catch some guards and\nmake them tell us where it is.",
+   "en": "It sounds like the guards have caught a lot of\nour friends. We've got to go and save them.\nLet's catch some guards and\nmake them tell us where the camp is.",
    "status": "done"
   },
   {
@@ -2920,7 +2920,7 @@
    ],
    "max_rows": 5,
    "jp": "「お前らの仲間を助けるつもりはなかったが」",
-   "en": "We never meant to save your friends, you know.",
+   "en": "It wasn't your friends\nwe were trying to save, you know.",
    "status": "done"
   },
   {
@@ -3180,7 +3180,7 @@
    ],
    "max_rows": 5,
    "jp": "…？\nその紋章は、…どこかで見たような…\nどこだったかな",
-   "en": "...?\nThat crest... I've seen it somewhere before...\nNow where was it?",
+   "en": "...?\nThat crest... I feel like I've seen it before...\nNow where was it?",
    "status": "done"
   },
   {
@@ -3260,7 +3260,7 @@
    ],
    "max_rows": 5,
    "jp": "いや、どこかで見たような…",
-   "en": "No, wait. I've seen them somewhere...",
+   "en": "No, wait. I feel like I've seen them somewhere...",
    "status": "done"
   },
   {
@@ -3400,7 +3400,7 @@
    ],
    "max_rows": 4,
    "jp": "「警備が厳しいからの。皆家に閉じこもっておる。焼け出された者は広場で野宿じゃ。近衛兵がいるところをみると、統王自ら攻め込んできた様じゃな。",
-   "en": "Security's tight, you see. Everyone's shut up\nindoors. Those who got burned out are sleeping\nin the square. There are royal guards about, so it\nseems the High King himself has led the attack.",
+   "en": "Security's tight, you see. Everyone's shut up\nindoors. Those whose homes burned sleep in\nthe square. With royal guards about, it seems\nthe High King himself led the attack.",
    "status": "done"
   },
   {
@@ -3560,7 +3560,7 @@
    ],
    "max_rows": 5,
    "jp": "「テクトリは神殿の東におられる。そこまでは四重の門があるから、攻め込んで突入するしかない。」",
-   "en": "The Tecuhtli is to the east of the temple.\nThere are four gates on the way, so all\nwe can do is attack and break through.",
+   "en": "The Tecuhtli resides east of the temple.\nThere are four gates on the way, so all\nwe can do is attack and break through.",
    "status": "done"
   },
   {
@@ -3640,7 +3640,7 @@
    ],
    "max_rows": 5,
    "jp": "「おい、狙われてるのはお前達か？\n統王の暗殺部隊が動いていると聞いたが、まさかな。\n奴等に狙われたら終わりだぞ。」",
-   "en": "Hey, are you the ones they're after?\nI heard the High King's assassins\nwere on the move, but surely not...\nOnce they're after you, you're done for.",
+   "en": "Say, is it you lot they're after?\nI heard the High King's assassins were\non the move, but surely not, eh...\nOnce they've marked you, you're done for.",
    "status": "done"
   },
   {
@@ -3680,7 +3680,7 @@
    ],
    "max_rows": 5,
    "jp": "流れ者の仲間だろう？\n同じ身なりをした者が捕まっていたぞ。\n収容所に行けば会うことになるだろうがな。",
-   "en": "You're with those drifters, right?\nSome people dressed just like you got caught.\nGo to the prison camp and I guess you'll meet 'em.",
+   "en": "You're with those drifters, right?\nThey caught some people dressed just like you.\nGo to the prison camp and I guess you'll meet 'em.",
    "status": "done"
   },
   {
@@ -3740,7 +3740,7 @@
    ],
    "max_rows": 5,
    "jp": "この都市は難攻不落。\nかつていくども攻められたが一回も落ちたことはなかった。",
-   "en": "This city's impregnable.\nIt was attacked time and again,\nbut it had never once fallen.",
+   "en": "This city was meant to be impregnable.\nIt was attacked time and again,\nbut it had never once fallen.",
    "status": "done"
   },
   {
@@ -3780,7 +3780,7 @@
    ],
    "max_rows": 5,
    "jp": "光の使者をなのるふとどきの軍は、その忌まわしき魔導の力、金をあがめる性悪な…",
-   "en": "An outrageous army, calling themselves\nenvoys of the light. With their hateful\nsorcery, and their wicked worship of gold...",
+   "en": "That insolent army, calling themselves\nenvoys of the light, with their hateful\nsorcery and their wicked worship of gold...",
    "status": "done"
   },
   {
@@ -3820,7 +3820,7 @@
    ],
    "max_rows": 5,
    "jp": "なんだ？\nお前達も宝探しか？",
-   "en": "What's this?\nAre you hunting for treasure, too?",
+   "en": "What's this?\nYou lot after treasure, too?",
    "status": "done"
   },
   {
@@ -3840,7 +3840,7 @@
    ],
    "max_rows": 5,
    "jp": "それならこの辺には何もないぞ。\n前に店がたくさんあった所だから、まっさきにあらされちまった。",
-   "en": "Then there's nothing for you around here.\nThere used to be a lot of shops,\nso it got looted first of all.",
+   "en": "Then there's nothing for you around here.\nUsed to be a lot of shops,\nso this place got picked clean first.",
    "status": "done"
   },
   {
@@ -3880,7 +3880,7 @@
    ],
    "max_rows": 4,
    "jp": "伝説の宝玉とかな…",
-   "en": "Like the legendary jewel...",
+   "en": "Some legendary jewel, say...",
    "status": "done"
   },
   {
@@ -3900,7 +3900,7 @@
    ],
    "max_rows": 5,
    "jp": "あーあ、攻められちまったな。\nこうもあっさりとおちるとは、サマンガーンもいいかせぎ場所じゃないって事よ。",
-   "en": "Ahh, they got us good.\nIf it falls this easy, then I guess Samangan's\nno great place to make a living, either.",
+   "en": "Oh, great. They got us good.\nIf it falls this easy, guess Samangan's\nno great place to make a living after all.",
    "status": "done"
   },
   {
@@ -4000,7 +4000,7 @@
    ],
    "max_rows": 5,
    "jp": "ずいぶんと暴れたらしいな。",
-   "en": "I hear you raised some serious hell.",
+   "en": "I hear you went on quite a rampage.",
    "status": "done"
   },
   {
@@ -4060,7 +4060,7 @@
    ],
    "max_rows": 5,
    "jp": "は？何だ？　そんな地名あったか？",
-   "en": "Huh? What the hell? Is there\neven a place called that?",
+   "en": "Huh? What? Is there\neven a place called that?",
    "status": "done"
   },
   {
@@ -4100,7 +4100,7 @@
    ],
    "max_rows": 5,
    "jp": "この者どもは我々を混乱させようとしているテロリストか、そうでなければただの変わり者。\nいずれにしても処刑するのが適切かと。",
-   "en": "They are either terrorists out to\nconfuse us, or else mere eccentrics.\nIn either case, I believe execution would be fitting.",
+   "en": "They are either terrorists out to\nconfuse us, or else mere eccentrics.\nEither way, I believe execution is fitting.",
    "status": "done"
   },
   {
@@ -4320,7 +4320,7 @@
    ],
    "max_rows": 5,
    "jp": "こんなやつらに俺らの国をとられたらくやしいだろう。",
-   "en": "You'd hate it too, wouldn't you, if a\nbunch like that took our countries?",
+   "en": "You'd hate it too, wouldn't you, if a\nbunch like that took our land?",
    "status": "done"
   },
   {
@@ -4440,7 +4440,7 @@
    ],
    "max_rows": 5,
    "jp": "おい、そこの！\nお前達はハスの連中の仲間だろ！\nおとなしくさがっておれ！\nやられちまうぞ！",
-   "en": "Hey, you there!\nYou are with that lotus bunch, are you not!\nKeep quiet and stay back!\nYou will get yourselves killed!",
+   "en": "Hey, you there!\nYou are with that lotus bunch, are you not!?\nKeep quiet and stay back!\nYou will get yourselves killed!",
    "status": "done"
   },
   {
@@ -4480,7 +4480,7 @@
    ],
    "max_rows": 5,
    "jp": "お？お前達、\nイナカモノがなにしてんだよ！\n仕事のじゃますんなよ。",
-   "en": "Huh? Hey, you.\nWhat are you bumpkins doing here!\nDon't get in the way of our work.",
+   "en": "Huh? Hey, you.\nWhat are you bumpkins doing here!?\nDon't get in the way of our work.",
    "status": "done"
   },
   {
@@ -4600,7 +4600,7 @@
    ],
    "max_rows": 5,
    "jp": "！お前達は、アストランの子ではないのか？",
-   "en": "! Are you not children of Astran?",
+   "en": "Ah! Are you not children of Astran?",
    "status": "done"
   },
   {
@@ -4700,7 +4700,7 @@
    ],
    "max_rows": 5,
    "jp": "大きな、避けられない、戦いの中にあります。\nこの戦いは、早くけりをつけなくてはなりません。",
-   "en": "We are in the midst of a great\nbattle that cannot be avoided.\nWe must bring this battle to an end, and soon.",
+   "en": "We are in the midst of a great\nwar that cannot be avoided.\nWe must bring this war to an end, and soon.",
    "status": "done"
   },
   {
@@ -4940,7 +4940,7 @@
    ],
    "max_rows": 5,
    "jp": "うれしいような複雑な気分だ。",
-   "en": "I am glad, in a way, and yet my feelings are mixed.",
+   "en": "Part of me is glad,\nand yet my feelings are mixed.",
    "status": "done"
   },
   {
@@ -5000,7 +5000,7 @@
    ],
    "max_rows": 5,
    "jp": "その民話は詩人の作だ。人気があるからいまだに伝わっているが、作者も分かっている。",
-   "en": "The tale of Astran is the work of a\npoet. It is popular, so it is still told\ntoday, but we even know who wrote it.",
+   "en": "The tale of Astran is the work of a\npoet. It is popular, so it is still told\ntoday, yet we know very well who wrote it.",
    "status": "done"
   },
   {
@@ -5060,7 +5060,7 @@
    ],
    "max_rows": 5,
    "jp": "動けんなあ。\nあいつら気配をわざと感じさせながら近づいて来るぞ。\nまたやられて終わりか。\nこんなのばっかしだな…",
-   "en": "We can't move.\nThey're letting us sense them\non purpose as they close in.\nSo we get beaten again, and that's that?\nIt's always the same with us...",
+   "en": "Can't move a muscle, can we...\nThey're letting us sense them\non purpose as they close in.\nSo we get beaten again, and that's that?\nIt's always the same with us...",
    "status": "done"
   },
   {
@@ -5080,7 +5080,7 @@
    ],
    "max_rows": 5,
    "jp": "ふふふ\nご苦労。私を甘く見てもらっては困るな。\nいっしょに来てもらおう。",
-   "en": "Heh heh heh.\nWell done. But I'd thank you\nnot to underestimate me.\nYou will come with me.",
+   "en": "Heh heh heh.\nSo much effort. But I'd thank you\nnot to underestimate me.\nYou will come with me.",
    "status": "done"
   },
   {
@@ -5220,7 +5220,7 @@
    ],
    "max_rows": 5,
    "jp": "我らが祖先のうらみ、今こそはらすがよい！\nサマンガーンにて再びタフムーラスを討ち破るのだ！",
-   "en": "Now is the time to avenge our ancestors!\nHere in Samangan, we'll crush Tahmuras once again!",
+   "en": "Now is the time to avenge our ancestors!\nHere in Samangan,\nwe'll crush Tahmuras once again!",
    "status": "done"
   },
   {
@@ -5280,7 +5280,7 @@
    ],
    "max_rows": 5,
    "jp": "我々と共に！\n我らはアストランの戦士ではありませんか。",
-   "en": "Come with us!\nAre we not warriors of Astran?",
+   "en": "Stand with us!\nAre we not warriors of Astran?",
    "status": "done"
   },
   {
@@ -5300,7 +5300,7 @@
    ],
    "max_rows": 5,
    "jp": "…お前はアストランの戦士なのですね？",
-   "en": "...You are a warrior of Astran, are you not?",
+   "en": "...Then you are truly\na warrior of Astran?",
    "status": "done"
   },
   {

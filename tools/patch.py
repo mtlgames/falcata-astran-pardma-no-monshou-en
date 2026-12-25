@@ -12,7 +12,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import font_en  # noqa: E402
+import gfx  # noqa: E402
 import mess_render  # noqa: E402
+import phase7_data  # noqa: E402
 import text_tables  # noqa: E402
 import tim as tim_mod  # noqa: E402
 
@@ -211,11 +213,20 @@ def patch_all(work_dir, marker=False, qa_overrides=None):
     work_dir.mkdir(parents=True, exist_ok=True)
     qa = dict(qa_overrides or {})
 
-    # 1. Write VWF width table binary for armips
+    # 1. Write VWF width table and Phase 7 data binaries for armips
     widths_bin = work_dir / "vwf_widths.bin"
     widths_bin.write_bytes(font_en.width_table_bytes())
+    labels_bin = work_dir / "labels_data.bin"
+    labels_bin.write_bytes(phase7_data.build_labels_bin())
+    sentences_bin = work_dir / "sentences_data.bin"
+    sentences_bin.write_bytes(phase7_data.build_sentences_bin())
+    movies_hdr_bin = work_dir / "movies_hdr.bin"
+    movies_str_bin = work_dir / "movies_str.bin"
+    mh, ms = phase7_data.build_movies_bins()
+    movies_hdr_bin.write_bytes(mh)
+    movies_str_bin.write_bytes(ms)
 
-    # 2. Patch PSX.EXE: copy pristine EXE, apply text writes, then assemble asm/vwf.asm
+    # 2. Patch PSX.EXE: copy pristine EXE, apply text + Phase 7 data writes, then assemble asm/vwf.asm
     orig_exe = (TREE / "PSX.EXE").read_bytes()
     exe_buf = bytearray(orig_exe)
     writes = []
@@ -227,32 +238,46 @@ def patch_all(work_dir, marker=False, qa_overrides=None):
 
     # Patch EXE strings
     written_tables = {}
+    expected_tables = {}
     for fname in EXE_FILES:
         doc = json.loads((SCRIPT_DIR / fname).read_text(encoding="utf-8"))
         for e in doc["entries"]:
             eid = e["id"]
+            tname = e["table"]
             if eid in qa:
                 txt = qa[eid].replace("\\n", "\n")
+                expected_tables[tname] = expected_tables.get(tname, 0) + 1
             elif e.get("en"):
                 txt = e["en"]
+                expected_tables[tname] = expected_tables.get(tname, 0) + 1
             elif marker:
                 txt = make_exe_marker(e)
+                expected_tables[tname] = expected_tables.get(tname, 0) + 1
             else:
                 continue
             raw = encode_exe_string(txt, e)
             off = int(e["addr"], 16) - BASE
             put(off, raw, eid)
-            written_tables[e["table"]] = written_tables.get(e["table"], 0) + 1
+            written_tables[tname] = written_tables.get(tname, 0) + 1
+    assert written_tables == expected_tables, f"EXE table count mismatch: {written_tables} vs {expected_tables}"
+
+    # Apply Phase 7 direct EXE data patches (cell lists, keyboard grid, advice slots, mc_err widths, prompts)
+    for addr, data, tag in phase7_data.build_direct_exe_patches(orig_exe):
+        put(addr - BASE, data, tag)
 
     exe_out = work_dir / "PSX.EXE"
     exe_out.write_bytes(exe_buf)
 
-    # Run armips to assemble asm/vwf.asm onto exe_out
+    # Run armips to assemble asm/vwf.asm (+ asm/phase7.asm) onto exe_out
     armips = find_armips()
     cmd = [
         armips, str(ROOT / "asm/vwf.asm"), "-erroronwarning",
         "-strequ", "OUT_EXE", str(exe_out),
         "-strequ", "WIDTHS_BIN", str(widths_bin),
+        "-strequ", "LABELS_BIN", str(labels_bin),
+        "-strequ", "SENTENCES_BIN", str(sentences_bin),
+        "-strequ", "MOVIES_HDR_BIN", str(movies_hdr_bin),
+        "-strequ", "MOVIES_STR_BIN", str(movies_str_bin),
     ]
     r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
     if r.returncode:
@@ -275,12 +300,24 @@ def patch_all(work_dir, marker=False, qa_overrides=None):
 
     overrides = {"PSX.EXE": str(exe_out)}
 
-    # 3. Patch ETC/FONT.TIM with our 256x36 VWF ASCII sheet at y=84..119
+    # 3. Patch ETC/FONT.TIM with English labels/cell strips + 256x36 VWF ASCII sheet at y=84..119
     ft = tim_mod.load(TREE / "ETC/FONT.TIM")
+    gfx.patch_font(ft)
     font_en.patch_font_tim(ft)
     font_out = work_dir / "ETC_FONT.TIM"
     font_out.write_bytes(ft.tobytes())
     overrides["ETC/FONT.TIM"] = str(font_out)
+
+    # 3b. Patch Phase 6 English picture TIMs (TITLE.TIM, FIN.TIM, IVN5.TIM)
+    pic_dir = work_dir / "pics"
+    pic_dir.mkdir(parents=True, exist_ok=True)
+    for pic_name, pic_spec in gfx.PICTURES.items():
+        disc_rel = pic_spec["file"]
+        pt = tim_mod.load(TREE / disc_rel)
+        gfx.patch_picture(pic_name, pt)
+        out_p = pic_dir / disc_rel.replace("/", "_")
+        out_p.write_bytes(pt.tobytes())
+        overrides[disc_rel] = str(out_p)
 
     # 4. Patch MESS0..MESS5 TIMs
     mdoc = json.loads((SCRIPT_DIR / "story_messages.json").read_text(encoding="utf-8"))

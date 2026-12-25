@@ -673,8 +673,8 @@ DrawTextNumber:
     addiu   $s2, $s2, 1
     jr      $ra
     addiu   $s7, $s7, 0x14
-.if org() > 0x80016498
-    .error "DrawTextNumber overflowed into AddText"
+.if org() > 0x80015FD4
+    .error "DrawTextNumber overflowed past 0x80015FD4"
 .endif
 
 ; ---------------------------------------------------------------------------
@@ -744,5 +744,7 @@ AddText:
 .if org() > 0x80016560
     .error "AddText overflowed past 0x80016560"
 .endif
+
+.include "asm/phase7.asm"
 
 .close
