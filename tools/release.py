@@ -17,7 +17,7 @@ PY = [sys.executable, "-X", "utf8"]
 GAME = "Falcata_EN"           # release/Falcata_EN_v1.0.xdelta, release/Falcata_EN_v1.0.zip
 ORIGINAL = "rom/Falcata - Astran Pardma no Monshou (Japan) (Track 01).bin"  # the clean dump; rom.sha1 pins it
 BUILT = "build/falcata_en.bin"  # the playable patched image; stays in build/ for the user (a list, in ORIGINAL's order)
-ZIP_README = "README.md"      # the README that goes in the zip (filled in, like the repo's); {VERSION}, {BASE},
+ZIP_README = "docs/release_readme.md"  # the README that goes in the zip (filled in, like the repo's); {VERSION}, {BASE},
                               # {PATCHED} in it become the version and the original's and the build's size, CRC32, SHA-1
 XDELTA = "xdelta3"            # for discs, NDS and images over 16 MiB: path from the repo root, or on PATH;
                               # "xdelta3" also finds fetch_emu.py's tools/xdelta3/xdelta3-<version>.exe
@@ -30,10 +30,11 @@ STEPS = {
     "tests": PY + ["tools/check.py"],
     "smoke": PY + ["{scripts}/emu.py", "build/falcata_en.cue", "--out", "work/qa/release-smoke",
                    "--route", "tools/routes/boot.txt", "--smoke"],
-    "jp_left": None,    # PY + ["{scripts}/jp_left.py", BUILT, "--orig", ORIGINAL, "--tbl", "tbl/jp.tbl", "--known", "docs/jp_kept.txt"]
-    "textcover": None,  # PY + ["{scripts}/textcover.py", "work/qa/cover", "build/strings.tsv", "--waive", "docs/text_unshown.tsv"]
-    "boxes": None,      # PY + ["{scripts}/boxes.py", "build/text.tsv", "docs/boxes.tsv"]
-    "debug_off": None,  # a command that exits 1 when the debug tool is compiled into BUILT
+    "jp_left": PY + ["{scripts}/jp_left.py", "work/build/PSX.EXE", "--orig", "work/disc/tree/PSX.EXE", "--sjis"],
+    "textcover": PY + ["{scripts}/textcover.py", "work/qa/cover", "build/strings.tsv", "--waive", "docs/text_unshown.tsv"],
+    "boxes": PY + ["tools/boxes_check.py"],
+    "debug_off": PY + ["-c", "import pathlib,sys; b=pathlib.Path('work/build/PSX.EXE').read_bytes(); "
+                       "sys.exit(1 if b'[mt00]' in b or b'QuickBrownFox' in b else 0)"],
     "finalize": [],     # SNES: PY + ["{scripts}/bps.py", "snes-checksum", BUILT] (checksum in the release, not the build)
 }
 # ---- end of CONFIG ----
