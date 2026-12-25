@@ -26,6 +26,17 @@ class Cue(unittest.TestCase):
     def test_track_layout_is_kept(self):
         self.assertEqual(re.sub(r'FILE "[^"]+"', "", build.cue_text(CUE)), re.sub(r'FILE "[^"]+"', "", CUE))
 
+    def test_track1_bytes_parses_index_00(self):
+        mk_cue = (
+            'FILE "out.bin" BINARY\n'
+            '  TRACK 01 MODE2/2352\n'
+            '    INDEX 01 00:00:00\n'
+            '  TRACK 02 AUDIO\n'
+            '    INDEX 00 21:04:67\n'
+            '    INDEX 01 21:06:67\n'
+        )
+        self.assertEqual(build.track1_bytes(mk_cue), 94867 * 2352)
+
 
 if __name__ == "__main__":
     unittest.main()
