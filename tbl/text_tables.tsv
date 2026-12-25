@@ -16,7 +16,7 @@ type_names	800e57be	2a	16	16	8x1	8007c758	field +2 of the 0x2a-byte bandit recor
 item_names	800e5b04	1a	15	12	6x1	8001d908	0x1a-byte item records
 advice	800eee2e	50	34	60	10x3	8001d6fc	0x50-byte records; names written into the blank cells by code
 story_lines	800efdbc	3e	80	60	10x3	8002da1c	speech during map events
-event_items	800f111c	3e	15	60	10x3	8002d50c	item found / reward
+event_items	800f111c	3e	15	60	15x2	8002d50c	item found / reward
 event_notes	800f14c0	22	29	32	8x2	8002e708	-
 deal_mood	800f18bc	22	20	32	8x2	8005a8ec	-
 invite_mood	800f1b64	22	20	32	8x2	8005a7f4	-

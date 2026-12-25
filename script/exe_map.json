@@ -24,8 +24,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "なかまのちかくに　　いたほうがいい。　　そっちのほうにいこう",
-   "en": "",
-   "status": "untranslated"
+   "en": "We'd best be close\nto our friends. Let's\nhead that way.",
+   "status": "done"
   },
   {
    "id": "advice_001",
@@ -38,8 +38,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "ここよりもかせげる　ところがあるはず。　いどうしたほうが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "There must be richer\nspots than this. We\nshould move on...",
+   "status": "done"
   },
   {
    "id": "advice_002",
@@ -52,8 +52,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "ここにいても　　　　しょうがない。はやくうごいたほうがよい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "There's no point\nstaying here. We'd\nbest move soon.",
+   "status": "done"
   },
   {
    "id": "advice_003",
@@ -66,8 +66,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "　　　　　　　　　　がよわっている。　　せめるならいまだ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Now's the time to hit\n\nThey're worn down!",
+   "status": "done"
   },
   {
    "id": "advice_004",
@@ -80,8 +80,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "ねらいめは　　　　　　　　　　　　　　　せめこみましょう！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Our target should be\n\nLet's attack them!",
+   "status": "done"
   },
   {
    "id": "advice_005",
@@ -94,8 +94,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "たたかって、　　　　　　　　　　　　　　格ほろぼそう！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's go and fight\n\nand wipe them out!",
+   "status": "done"
   },
   {
    "id": "advice_006",
@@ -108,8 +108,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "　　　　　　　　　　の　　　　　　　　　格、ひきぬきましょう",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's win over\n\nof",
+   "status": "done"
   },
   {
    "id": "advice_007",
@@ -122,8 +122,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "　　　　　　　　　　の　　　　　　　　　格、さそってみては…",
-   "en": "",
-   "status": "untranslated"
+   "en": "How about inviting\n\nof",
+   "status": "done"
   },
   {
    "id": "advice_008",
@@ -136,8 +136,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "　　　　　　　　　　の　　　　　　　　　は、なかまにしたい！",
-   "en": "",
-   "status": "untranslated"
+   "en": "I want to recruit\n\nof",
+   "status": "done"
   },
   {
    "id": "advice_009",
@@ -150,8 +150,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "　　　　　　格、　　　　　　　　　　　　にもらおう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's ask for\n\nfrom",
+   "status": "done"
   },
   {
    "id": "advice_010",
@@ -164,8 +164,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "　　　　　　　　　　のもつ　　　　　　　格もらいにいく！",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'm off to get\n\nfrom",
+   "status": "done"
   },
   {
    "id": "advice_011",
@@ -178,8 +178,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "　　　　　　　　　　にこうしょうして　　　　　　　　格！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's bargain for\n\nwith",
+   "status": "done"
   },
   {
    "id": "advice_012",
@@ -192,8 +192,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "　　　　　　　　　　の　　　　　　　　　格、だまして…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "What if we tricked\n\nof",
+   "status": "done"
   },
   {
    "id": "advice_013",
@@ -206,8 +206,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "きょげんで、　　　　　　　　　　　　　　格、だましてしまえ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's fool\n\nwith a pack of lies!",
+   "status": "done"
   },
   {
    "id": "advice_014",
@@ -220,8 +220,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "　　　　　　　　　　格だまして、　　　　なかまわれ格…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "What if we fooled\n\nand split their ranks...",
+   "status": "done"
   },
   {
    "id": "advice_015",
@@ -234,8 +234,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "　　　　　　　　　　はおろかものぞろい。ギン格うばってくる！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nothing but fools in\n\nI'll take their silver!",
+   "status": "done"
   },
   {
    "id": "advice_016",
@@ -248,8 +248,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "　　　　　　　　　　からギン格みついでもらうのがよいとおもう",
-   "en": "",
-   "status": "untranslated"
+   "en": "I think we should have\n\npay us silver in tribute.",
+   "status": "done"
   },
   {
    "id": "advice_017",
@@ -262,8 +262,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "　　　　　　　　　　からみつがせることができれば…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "If only we could get\n\nto pay us tribute...",
+   "status": "done"
   },
   {
    "id": "advice_018",
@@ -276,8 +276,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "　　　　　　　　　　格うまくゆうどうしてつかってやりましょう",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's cleverly lure\n\nand make use of them.",
+   "status": "done"
   },
   {
    "id": "advice_019",
@@ -290,8 +290,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "　　　　　　　　　　格うごかして、ゆうりないち格たもつのが…",
-   "en": "",
-   "status": "untranslated"
+   "en": "We could move\n\nand hold a better spot...",
+   "status": "done"
   },
   {
    "id": "advice_020",
@@ -304,8 +304,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "　　　　　　　　　　がやっかいです。　　どいてもらうほうが…",
-   "en": "",
-   "status": "untranslated"
+   "en": "The trouble is\n\nBest have them move...",
+   "status": "done"
   },
   {
    "id": "advice_021",
@@ -318,8 +318,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "　　　　　　　　　　としあい格　　　　　させてほしい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please let me have a\nmatch with",
+   "status": "done"
   },
   {
    "id": "advice_022",
@@ -332,8 +332,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "な格あげるには　　　　　　　　　　　　　としあい格するのが…",
-   "en": "",
-   "status": "untranslated"
+   "en": "To make our name, best\nhave a match with",
+   "status": "done"
   },
   {
    "id": "advice_023",
@@ -346,8 +346,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "しあい格もうしこんで　　　　　　　　　　格うちまかしてやろう",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's challenge\n\nto a match and win!",
+   "status": "done"
   },
   {
    "id": "advice_024",
@@ -360,8 +360,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "とりあえず、　　　　じみちにたんさくしてみましょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "For now, let's just do\nsome steady searching.",
+   "status": "done"
   },
   {
    "id": "advice_025",
@@ -374,8 +374,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "すこしかせいで　　　おきましょう。　　　なにかみつかるかも…",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's earn a little\nsilver. We may find\nsomething, too...",
+   "status": "done"
   },
   {
    "id": "advice_026",
@@ -388,8 +388,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "たんさくは　　　　　おろそかにしがち…。まめにやりましょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Searching is easy\nto neglect...\nLet's keep at it.",
+   "status": "done"
   },
   {
    "id": "advice_027",
@@ -402,8 +402,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "とりあえず、　　　　きょうはやすんで　　かいふく格…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "For now, let's rest\ntoday and recover...",
+   "status": "done"
   },
   {
    "id": "advice_028",
@@ -416,8 +416,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "いちにちやすんで、　またあしたから　　　がんばろうとおもうが",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'd like to rest a\nday, then do my\nbest from tomorrow.",
+   "status": "done"
   },
   {
    "id": "advice_029",
@@ -430,8 +430,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "だめだ　　　　　　　きょうはもう　　　　うごけないぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "It's no good. I\ncan't move another\nstep today!",
+   "status": "done"
   },
   {
    "id": "advice_030",
@@ -444,8 +444,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "だめだ…。　　　　　なにもしたくない。",
-   "en": "",
-   "status": "untranslated"
+   "en": "It's no good... I don't\nfeel like doing anything.",
+   "status": "done"
   },
   {
    "id": "advice_031",
@@ -458,8 +458,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "…こんなんじゃ、　　なに格やっても　　　だめだ…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "...Like this, I'll fail\nat whatever I do...",
+   "status": "done"
   },
   {
    "id": "advice_032",
@@ -472,8 +472,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "ここでは、　　　　　やってられんな！",
-   "en": "",
-   "status": "untranslated"
+   "en": "I can't put up\nwith this place!",
+   "status": "done"
   },
   {
    "id": "advice_033",
@@ -486,8 +486,8 @@
    "box": "advice",
    "encoding": "drawtext",
    "jp": "わたしは、　　　　　もう、こうどう　　　できません。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I can't... act anymore.",
+   "status": "done"
   },
   {
    "id": "story_lines_000",
@@ -500,8 +500,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "わしは、ミクトランのこうしょうたいであるゆうこう格むすびたい",
-   "en": "",
-   "status": "untranslated"
+   "en": "I speak for Mictlan's\nenvoys. We desire\nyour friendship.",
+   "status": "done"
   },
   {
    "id": "story_lines_001",
@@ -514,8 +514,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "わしのブレスレット格なにかとこうかんしてゆうこうのしるしに！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Trade something\nfor my Bracelet, as\na sign of friendship!",
+   "status": "done"
   },
   {
    "id": "story_lines_002",
@@ -528,8 +528,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "おまえたちの　　　　もてなしは、たったのこれっぽっちか！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Is this puny spread\nall the welcome\nyou can offer!?",
+   "status": "done"
   },
   {
    "id": "story_lines_003",
@@ -542,8 +542,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "うぉぉぉ！　　　　　ねこそぎ　　　　　　うばいとれー。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Raaagh! Strip the\nplace bare! Take it all!",
+   "status": "done"
   },
   {
    "id": "story_lines_004",
@@ -556,8 +556,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "くそっ！ゆるさんぞ！ミクトランめ！！　　ほろぼしてやる。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Damn you, Mictlan!\nYou've gone too\nfar! I'll destroy you!",
+   "status": "done"
   },
   {
    "id": "story_lines_005",
@@ -570,8 +570,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "ふん！　なかまが、　せわになったな！　　ぜんめんせんだ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hmph! You'll pay\nfor our comrades!\nThis is all-out war!",
+   "status": "done"
   },
   {
    "id": "story_lines_006",
@@ -584,8 +584,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "ふぅ。　　　　　　　ながいたたかいだったなんとか、かったぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Phew. That was\na long fight... But\nsomehow, we won!",
+   "status": "done"
   },
   {
    "id": "story_lines_007",
@@ -598,8 +598,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "ばかめ！　わしら格　あれしきのことで、　たおせるとおもったか",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fools! Did you\nthink that would be\nenough to beat us?",
+   "status": "done"
   },
   {
    "id": "story_lines_008",
@@ -612,8 +612,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "なんだと！！　　　　まだ、こんなに　　　いたのか…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "What!? There were still\nthis many of them...?",
+   "status": "done"
   },
   {
    "id": "story_lines_009",
@@ -626,8 +626,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "くっ！ざんねんだ…。かちめはない。　　　ここからにげだそう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ngh! It's no use...\nWe can't win. Let's\nflee this place.",
+   "status": "done"
   },
   {
    "id": "story_lines_010",
@@ -640,8 +640,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "しかたがない…。　　がいへきのそと　　　にむかおう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "No choice, then...\nLet's head beyond\nthe outer wall.",
+   "status": "done"
   },
   {
    "id": "story_lines_011",
@@ -654,8 +654,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "はははは。　　　　　はじめからそうすればいいのさ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hahaha. You\nshould've done\nthat from the start!",
+   "status": "done"
   },
   {
    "id": "story_lines_012",
@@ -668,8 +668,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "お、おまえたち！　　いいところにきたな。まっていたんだよ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Oh, it's you! You've\ncome just in time.\nI was waiting!",
+   "status": "done"
   },
   {
    "id": "story_lines_013",
@@ -682,8 +682,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "とうぞくめ！　　　　おまえらのなかま　　だったのか！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Thieves! So they\nwere friends of\nyours all along!",
+   "status": "done"
   },
   {
    "id": "story_lines_014",
@@ -696,8 +696,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "みんなまとめて、　　とっつかまえてやるわかくごしろ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "We'll round up every\nlast one of you!\nBrace yourselves!",
+   "status": "done"
   },
   {
    "id": "story_lines_015",
@@ -710,8 +710,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "ちょっとまてよ！　　みかたじゃ　　　　　ないのかよ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Now wait a minute!\nAren't you on our side!?",
+   "status": "done"
   },
   {
    "id": "story_lines_016",
@@ -724,8 +724,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "いったい　　　　　　なんだったのだ…　　あいつは？",
-   "en": "",
-   "status": "untranslated"
+   "en": "What was all\nthat about? Just\nwho was that...?",
+   "status": "done"
   },
   {
    "id": "story_lines_017",
@@ -738,8 +738,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "おまえたちは、　　　にているな…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "You people...\nThere's a likeness...",
+   "status": "done"
   },
   {
    "id": "story_lines_018",
@@ -752,8 +752,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "いろいろなところ格、たんさくしてみよう。なかまがみつかるかも",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's search all\nsorts of places. We\nmay find comrades.",
+   "status": "done"
   },
   {
    "id": "story_lines_019",
@@ -766,8 +766,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "たすかった！　　　　みんなも、ここに　　きていたのか。",
-   "en": "",
-   "status": "untranslated"
+   "en": "We're saved! So\nthe rest of you\nmade it here, too.",
+   "status": "done"
   },
   {
    "id": "story_lines_020",
@@ -780,8 +780,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "つかまっていたのは、おまえたちか！",
-   "en": "",
-   "status": "untranslated"
+   "en": "So you're the ones\nthey locked up!",
+   "status": "done"
   },
   {
    "id": "story_lines_021",
@@ -794,8 +794,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "ひとまず、み格かくすだが、きかい格みて　ごうりゅうするぞ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "We'll lie low, and\njoin you when\nthe time is right.",
+   "status": "done"
   },
   {
    "id": "story_lines_022",
@@ -808,8 +808,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "ムリはするな。　　　すべて、われわれに　まかせるがいい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Don't push\nyourselves. Just leave\neverything to us.",
+   "status": "done"
   },
   {
    "id": "story_lines_023",
@@ -822,8 +822,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "カーヴェとやら格、　なかまにいれよう。　なにかわかるかも…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's get this Kaveh\nto join. We may\nlearn something...",
+   "status": "done"
   },
   {
    "id": "story_lines_024",
@@ -836,8 +836,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "おっ！　　　　　　　カーヴェ格　　　　　みつけたぞ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Oh! I've found Kaveh.",
+   "status": "done"
   },
   {
    "id": "story_lines_025",
@@ -850,8 +850,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "なんだ　　　　　　　こんなところに　　　つかまっていたのか！",
-   "en": "",
-   "status": "untranslated"
+   "en": "What's this? So\nthis is where they\nwere keeping you!",
+   "status": "done"
   },
   {
    "id": "story_lines_026",
@@ -864,8 +864,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "カーヴェが　　　　　なかまについた。　　これはこころづよいな",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kaveh has joined us.\nThat's a great comfort.",
+   "status": "done"
   },
   {
    "id": "story_lines_027",
@@ -878,8 +878,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "われわれには、　　　こころづよい　　　　みかたになる。",
-   "en": "",
-   "status": "untranslated"
+   "en": "That makes a\nmighty ally for us.",
+   "status": "done"
   },
   {
    "id": "story_lines_028",
@@ -892,8 +892,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "あれはいったい…。　なんのむれだ？",
-   "en": "",
-   "status": "untranslated"
+   "en": "What in the world...\nWhat's that horde?",
+   "status": "done"
   },
   {
    "id": "story_lines_029",
@@ -906,8 +906,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "とうおうぐんが　　　せめこんできたか！　これはいかんな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "So the High King's\narmy has come!\nThis looks bad.",
+   "status": "done"
   },
   {
    "id": "story_lines_030",
@@ -920,8 +920,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "われわれにしたがえ！ていこうすれば　　　ようしゃなくきる！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Submit! Resist, and\nwe'll cut you down\nwithout mercy!",
+   "status": "done"
   },
   {
    "id": "story_lines_031",
@@ -934,8 +934,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "やつらはてきだ！　　できるだけかたまってたいこうするのだ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "They're the enemy!\nStay close together\nand fight back!",
+   "status": "done"
   },
   {
    "id": "story_lines_032",
@@ -948,8 +948,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "うう…　　　　　　　やはりほんぐんが　　いたか…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Urgh... So the main force\nwas here after all...",
+   "status": "done"
   },
   {
    "id": "story_lines_033",
@@ -962,8 +962,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "あのひがしの　　　　たかだいが　　　　　あやしい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "That high ground to the\neast looks suspicious.",
+   "status": "done"
   },
   {
    "id": "story_lines_034",
@@ -976,8 +976,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "あそこにいけば　　　ミクトランに　　　　あえるだろう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "If we go there,\nwe should be able\nto meet Mictlan.",
+   "status": "done"
   },
   {
    "id": "story_lines_035",
@@ -990,8 +990,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "フフフ　　　　　　　ごくろう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Heh heh heh...\nGood work.",
+   "status": "done"
   },
   {
    "id": "story_lines_036",
@@ -1004,8 +1004,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "わたし格　　　　　　あまくみてもらってはこまるな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'd thank you not to\nunderestimate me.",
+   "status": "done"
   },
   {
    "id": "story_lines_037",
@@ -1018,8 +1018,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "まずい！　　　　　　かこまれている　　　じゃないか。",
-   "en": "",
-   "status": "untranslated"
+   "en": "This is bad! We're\nsurrounded!",
+   "status": "done"
   },
   {
    "id": "story_lines_038",
@@ -1032,8 +1032,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "これでは　　　　　　にげることも　　　　できぬ…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Now we can't\neven run away...",
+   "status": "done"
   },
   {
    "id": "story_lines_039",
@@ -1046,8 +1046,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "うるさいぞ！　　　　じたばたせずに、　　だまってまっていろ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shut up! Quit squirming,\nand wait there quietly.",
+   "status": "done"
   },
   {
    "id": "story_lines_040",
@@ -1060,8 +1060,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "あーあ！　　　　　　つかまっちまって…　もう、わしゃしらんぞ",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ohh, now you're\ncaught... I wash my\nhands of you, I do.",
+   "status": "done"
   },
   {
    "id": "story_lines_041",
@@ -1074,8 +1074,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "わがめいゆうよ！　　さぁ、われらのもとにもどるがいい！",
-   "en": "",
-   "status": "untranslated"
+   "en": "My sworn friends! Come,\nreturn to our side!",
+   "status": "done"
   },
   {
    "id": "story_lines_042",
@@ -1088,8 +1088,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "おい、だれにむかっていっている？　　　　…まさか…？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hey, who are\nyou talking to?\n...It can't be...?",
+   "status": "done"
   },
   {
    "id": "story_lines_043",
@@ -1102,8 +1102,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "みなのもの！　　　　かたきはザッハーク　ただひとりだ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hear me, all! Our one\ntrue foe is Zahhak!",
+   "status": "done"
   },
   {
    "id": "story_lines_044",
@@ -1116,8 +1116,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "アストランのこよ！　さいこうしさい　　　ツァコルのもとに！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Children of Astran!\nTo the side of High\nPriestess Tzacol!",
+   "status": "done"
   },
   {
    "id": "story_lines_045",
@@ -1130,8 +1130,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "わかりました。　　　ともに、たたかい　　ましょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I understand. Let\nus fight together.",
+   "status": "done"
   },
   {
    "id": "story_lines_046",
@@ -1144,8 +1144,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "いくぞ！　　　　　　パードマのはたの　　もとに！！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Onward! Gather under\nthe banner of Pardma!!",
+   "status": "done"
   },
   {
    "id": "story_lines_047",
@@ -1158,8 +1158,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "おぉ…なかまよ！　　わたしたちの　　　　みらいのために！！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ohh... My friends! For\nthe sake of our future!!",
+   "status": "done"
   },
   {
    "id": "story_lines_048",
@@ -1172,8 +1172,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "てきはついえた…　　なんとか、けっちゃくがついたな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "The enemy is no\nmore... It's settled\nat last, somehow.",
+   "status": "done"
   },
   {
    "id": "story_lines_049",
@@ -1186,8 +1186,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "これでほんとうに　　よかったの　　　　　だろうか…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Was this truly for\nthe best, I wonder...",
+   "status": "done"
   },
   {
    "id": "story_lines_050",
@@ -1200,8 +1200,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "これは、いくさだ。　よいもわるいも　　　ないわ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "This is war. There's\nno good or bad in it.",
+   "status": "done"
   },
   {
    "id": "story_lines_051",
@@ -1214,8 +1214,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "しかし、これから　　きたからの　　　　　きょういにそなえねば",
-   "en": "",
-   "status": "untranslated"
+   "en": "But now we must\nprepare for the\nthreat from the north.",
+   "status": "done"
   },
   {
    "id": "story_lines_052",
@@ -1228,8 +1228,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "ひかりがついえた…　せかいは、　　　　　やみにつつまれる…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "The light has gone\nout... Darkness\nshrouds the world...",
+   "status": "done"
   },
   {
    "id": "story_lines_053",
@@ -1242,8 +1242,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "ジャムシード格　　　うちやぶったぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "We've defeated\nJamshid!",
+   "status": "done"
   },
   {
    "id": "story_lines_054",
@@ -1256,8 +1256,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "このような　　　　　へんきょうのものに　やぶれるとは…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "That we should\nfall to such frontier\nfolk as these...",
+   "status": "done"
   },
   {
    "id": "story_lines_055",
@@ -1270,8 +1270,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "ごうまんな　　　　　きたのたみよ、　　　くににかえり、",
-   "en": "",
-   "status": "untranslated"
+   "en": "Arrogant people\nof the north! Go\nback to your land,",
+   "status": "done"
   },
   {
    "id": "story_lines_056",
@@ -1284,8 +1284,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "みずからのれきしに　はいぼく格　　　　　しるすがよい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "and write this defeat\ninto your own history.",
+   "status": "done"
   },
   {
    "id": "story_lines_057",
@@ -1298,8 +1298,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "おぼえておれ！　　　ふたたび　　　　　　せめいるひまで！",
-   "en": "",
-   "status": "untranslated"
+   "en": "You will remember\nthis! We shall invade\nagain one day!",
+   "status": "done"
   },
   {
    "id": "story_lines_058",
@@ -1312,8 +1312,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "なんどでも　　　　　くるがいい。　　　　うちやぶってやるわ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Come as often as\nyou like! We'll beat\nyou every time!",
+   "status": "done"
   },
   {
    "id": "story_lines_059",
@@ -1326,8 +1326,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "われらは　　　　　　ざったな　　　　　　たみのあつまりだ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "We are a motley\ngathering of\nmany peoples.",
+   "status": "done"
   },
   {
    "id": "story_lines_060",
@@ -1340,8 +1340,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "ゆいいつひかり格　　なのるみんぞくには　まけぬ…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "We won't lose to a\nrace that calls itself\nthe only light...",
+   "status": "done"
   },
   {
    "id": "story_lines_061",
@@ -1354,8 +1354,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "やったぞ！　　　　　いまわしいゴミども格しまつしたぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "We did it! We've\ndisposed of that\nhateful trash!",
+   "status": "done"
   },
   {
    "id": "story_lines_062",
@@ -1368,8 +1368,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "わざわざ　　　　　　えんせいしてきた　　かいがあった。",
-   "en": "",
-   "status": "untranslated"
+   "en": "It was worth coming\nall this way to fight.",
+   "status": "done"
   },
   {
    "id": "story_lines_063",
@@ -1382,8 +1382,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "さあ、このちに　　　ほんとうのせいぎ格、ひかり格！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Now, bring true\njustice, and the\nlight, to this land!",
+   "status": "done"
   },
   {
    "id": "story_lines_064",
@@ -1396,8 +1396,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "われらがひかりの　　ぐんに　　　　　　　さかえあれ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Glory to our\nArmy of Light!",
+   "status": "done"
   },
   {
    "id": "story_lines_065",
@@ -1410,8 +1410,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "くそっ！　　　　　　おまえたち　　　　　うらぎったな！！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Damn it! You lot\nbetrayed us!!",
+   "status": "done"
   },
   {
    "id": "story_lines_066",
@@ -1424,8 +1424,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "しかたがない…。　　ぜんいんまとめて　　ほろぼしてやる！",
-   "en": "",
-   "status": "untranslated"
+   "en": "No choice, then... I'll\ndestroy the lot of you!",
+   "status": "done"
   },
   {
    "id": "story_lines_067",
@@ -1438,8 +1438,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "はっはっは！　　　　ここまできて　　　　なかまわれか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hahaha! You've come\nthis far just to fall out?",
+   "status": "done"
   },
   {
    "id": "story_lines_068",
@@ -1452,8 +1452,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "まぁ、だれでもいい。つぶしてやるから　　かかってこい！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Well, any of you\nwill do. I'll crush\nyou, so come on!",
+   "status": "done"
   },
   {
    "id": "story_lines_069",
@@ -1466,8 +1466,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "チョロチョロと　　　こざかしい　　　　　れんちゅうだな…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Scurrying about...\nWhat a meddlesome\nlittle bunch...",
+   "status": "done"
   },
   {
    "id": "story_lines_070",
@@ -1480,8 +1480,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "おまえたち格、　　　しまつするのは　　　かんたんだが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Getting rid of you lot\nwould be easy, but...",
+   "status": "done"
   },
   {
    "id": "story_lines_071",
@@ -1494,8 +1494,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "ザッハークさまの　　めいれいだからな…　ちょっときてもらおう",
-   "en": "",
-   "status": "untranslated"
+   "en": "It's Zahhak-sama's\norders... You're\ncoming with me.",
+   "status": "done"
   },
   {
    "id": "story_lines_072",
@@ -1508,8 +1508,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "ふざけるな！　　　　おまえのめいれいなどきかん！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Don't mess with\nus! We won't take\norders from you!",
+   "status": "done"
   },
   {
    "id": "story_lines_073",
@@ -1522,8 +1522,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "ほう。いせいがいいなこのおれと　　　　　しょうぶしたいのかな",
-   "en": "",
-   "status": "untranslated"
+   "en": "Oho. Feisty. So\nyou want to take\nme on, do you?",
+   "status": "done"
   },
   {
    "id": "story_lines_074",
@@ -1536,8 +1536,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "よし！　　　　　　　わたしがあいてに　　なろう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Very well! I'll be\nyour opponent.",
+   "status": "done"
   },
   {
    "id": "story_lines_075",
@@ -1550,8 +1550,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "おれのかちだな。　　さぁ、こっちに　　　きてもらおうか。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I win. Now then,\nyou're coming with me.",
+   "status": "done"
   },
   {
    "id": "story_lines_076",
@@ -1564,8 +1564,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "おお！そこにあるのがしゅうようじょか。　いまたすけるぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Oh! So that's the\nprison camp. Hold\non, we'll save you!",
+   "status": "done"
   },
   {
    "id": "story_lines_077",
@@ -1578,8 +1578,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "なにものかが　　　　ねらっているって？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Someone's after\nus, you say?",
+   "status": "done"
   },
   {
    "id": "story_lines_078",
@@ -1592,8 +1592,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "おそれることはない。やられるまえにやる　のがおきてらしい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Don't fear. Strike\nfirst, that's the\nlaw here, I hear.",
+   "status": "done"
   },
   {
    "id": "story_lines_079",
@@ -1606,8 +1606,8 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "これは、いくさだ。　よいもわるいも　　　ないか…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "So this is war... There's\nno good or bad in it...",
+   "status": "done"
   },
   {
    "id": "event_items_000",
@@ -1616,12 +1616,12 @@
    "addr": "800F111C",
    "bytes": 60,
    "stride": 62,
-   "grid": "10x3",
+   "grid": "15x2",
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "　　　　　　格　　　　　　　　がみつけました！！",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nfound",
+   "status": "done"
   },
   {
    "id": "event_items_001",
@@ -1630,12 +1630,12 @@
    "addr": "800F115A",
    "bytes": 60,
    "stride": 62,
-   "grid": "10x3",
+   "grid": "15x2",
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "これは、そうびアイテムです。　にんげんがそうびすると、",
-   "en": "",
-   "status": "untranslated"
+   "en": "This item can be equipped.\nAnyone who equips it should",
+   "status": "done"
   },
   {
    "id": "event_items_002",
@@ -1644,12 +1644,12 @@
    "addr": "800F1198",
    "bytes": 60,
    "stride": 62,
-   "grid": "10x3",
+   "grid": "15x2",
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "いずれかのステータスが　　　　アップするとおもわれます。",
-   "en": "",
-   "status": "untranslated"
+   "en": "see one of their stats go up.",
+   "status": "done"
   },
   {
    "id": "event_items_003",
@@ -1658,12 +1658,12 @@
    "addr": "800F11D6",
    "bytes": 60,
    "stride": 62,
-   "grid": "10x3",
+   "grid": "15x2",
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "たきびのあと格　　　　　　　　がみつけました！！",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nfound the remains of a campfire!!",
+   "status": "done"
   },
   {
    "id": "event_items_004",
@@ -1672,12 +1672,12 @@
    "addr": "800F1214",
    "bytes": 60,
    "stride": 62,
-   "grid": "10x3",
+   "grid": "15x2",
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "ほうしゅうとして、　　　　　　リボン格２、ぎんつぶ格８",
-   "en": "",
-   "status": "untranslated"
+   "en": "As a reward, 2 ribbons and\n8 silver",
+   "status": "done"
   },
   {
    "id": "event_items_005",
@@ -1686,12 +1686,12 @@
    "addr": "800F1252",
    "bytes": 60,
    "stride": 62,
-   "grid": "10x3",
+   "grid": "15x2",
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "しさいのししゃから、　　　　　とどけられてきました。",
-   "en": "",
-   "status": "untranslated"
+   "en": "have arrived by messenger from\nthe High Priestess.",
+   "status": "done"
   },
   {
    "id": "event_items_006",
@@ -1700,12 +1700,12 @@
    "addr": "800F1290",
    "bytes": 60,
    "stride": 62,
-   "grid": "10x3",
+   "grid": "15x2",
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "かまどのあと格　　　　　　　　がみつけました！！",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nfound the remains of a hearth!!",
+   "status": "done"
   },
   {
    "id": "event_items_007",
@@ -1714,12 +1714,12 @@
    "addr": "800F12CE",
    "bytes": 60,
    "stride": 62,
-   "grid": "10x3",
+   "grid": "15x2",
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "ほうしゅうとして、　　　　　　リボン格２、ぎんつぶ格８",
-   "en": "",
-   "status": "untranslated"
+   "en": "As a reward, 2 ribbons and\n8 silver",
+   "status": "done"
   },
   {
    "id": "event_items_008",
@@ -1728,12 +1728,12 @@
    "addr": "800F130C",
    "bytes": 60,
    "stride": 62,
-   "grid": "10x3",
+   "grid": "15x2",
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "しさいのししゃから、　　　　　とどけられてきました。",
-   "en": "",
-   "status": "untranslated"
+   "en": "have arrived by messenger from\nthe High Priestess.",
+   "status": "done"
   },
   {
    "id": "event_items_009",
@@ -1742,12 +1742,12 @@
    "addr": "800F134A",
    "bytes": 60,
    "stride": 62,
-   "grid": "10x3",
+   "grid": "15x2",
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "みょうなぶき格　　　　　　　　がみつけました！！",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nfound a strange weapon!!",
+   "status": "done"
   },
   {
    "id": "event_items_010",
@@ -1756,12 +1756,12 @@
    "addr": "800F1388",
    "bytes": 60,
    "stride": 62,
-   "grid": "10x3",
+   "grid": "15x2",
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "ほうしゅうとして、　　　　　　リボン格２、ぎんつぶ格８",
-   "en": "",
-   "status": "untranslated"
+   "en": "As a reward, 2 ribbons and\n8 silver",
+   "status": "done"
   },
   {
    "id": "event_items_011",
@@ -1770,12 +1770,12 @@
    "addr": "800F13C6",
    "bytes": 60,
    "stride": 62,
-   "grid": "10x3",
+   "grid": "15x2",
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "しさいのししゃから、　　　　　とどけられてきました。",
-   "en": "",
-   "status": "untranslated"
+   "en": "have arrived by messenger from\nthe High Priestess.",
+   "status": "done"
   },
   {
    "id": "event_items_012",
@@ -1784,12 +1784,12 @@
    "addr": "800F1404",
    "bytes": 60,
    "stride": 62,
-   "grid": "10x3",
+   "grid": "15x2",
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "なにかのホネ格　　　　　　　　がみつけました！！",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nfound some kind of bone!!",
+   "status": "done"
   },
   {
    "id": "event_items_013",
@@ -1798,12 +1798,12 @@
    "addr": "800F1442",
    "bytes": 60,
    "stride": 62,
-   "grid": "10x3",
+   "grid": "15x2",
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "ほうしゅうとして、　　　　　　リボン格２、ぎんつぶ格８",
-   "en": "",
-   "status": "untranslated"
+   "en": "As a reward, 2 ribbons and\n8 silver",
+   "status": "done"
   },
   {
    "id": "event_items_014",
@@ -1812,12 +1812,12 @@
    "addr": "800F1480",
    "bytes": 60,
    "stride": 62,
-   "grid": "10x3",
+   "grid": "15x2",
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "しさいのししゃから、　　　　　とどけられてきました。",
-   "en": "",
-   "status": "untranslated"
+   "en": "have arrived by messenger from\nthe High Priestess.",
+   "status": "done"
   },
   {
    "id": "event_notes_000",
@@ -1830,8 +1830,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "　　　　　　　　にせめられた！",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nattacked us!",
+   "status": "done"
   },
   {
    "id": "event_notes_001",
@@ -1844,8 +1844,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "　　　　　　が　てにはいった！",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nis ours now!",
+   "status": "done"
   },
   {
    "id": "event_notes_002",
@@ -1858,8 +1858,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "　　　　　　　　格とらえた！",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nis our prisoner!",
+   "status": "done"
   },
   {
    "id": "event_notes_003",
@@ -1872,8 +1872,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "　　　　　　　　がつかまった！",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nwas captured!",
+   "status": "done"
   },
   {
    "id": "event_notes_004",
@@ -1886,8 +1886,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "　　　　　　　　格みつけた！",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nhas been found!",
+   "status": "done"
   },
   {
    "id": "event_notes_005",
@@ -1900,8 +1900,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "わたしが　　　　ひきいていくのか",
-   "en": "",
-   "status": "untranslated"
+   "en": "So I'm the one\nto lead them?",
+   "status": "done"
   },
   {
    "id": "event_notes_006",
@@ -1914,8 +1914,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "　　　　　　　　がさっていった…",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nhas left us...",
+   "status": "done"
   },
   {
    "id": "event_notes_007",
@@ -1928,8 +1928,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "　　　　　　　　がやってきた！",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nhas arrived!",
+   "status": "done"
   },
   {
    "id": "event_notes_008",
@@ -1942,8 +1942,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "　　　　　　　　がなかまに！",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nhas joined us!",
+   "status": "done"
   },
   {
    "id": "event_notes_009",
@@ -1956,8 +1956,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "しっぱい！　　　むだあしか…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I failed! A\nwasted trip...",
+   "status": "done"
   },
   {
    "id": "event_notes_010",
@@ -1970,8 +1970,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "まんまと　　　　かかったようだ…",
-   "en": "",
-   "status": "untranslated"
+   "en": "It seems they\nfell for it...",
+   "status": "done"
   },
   {
    "id": "event_notes_011",
@@ -1984,8 +1984,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "ざんねん　　　　みぬかれてたか…",
-   "en": "",
-   "status": "untranslated"
+   "en": "Too bad... They\nsaw through it.",
+   "status": "done"
   },
   {
    "id": "event_notes_012",
@@ -1998,8 +1998,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "せいこうだ！　　このつぎも…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "It worked! And\nnext time...",
+   "status": "done"
   },
   {
    "id": "event_notes_013",
@@ -2012,8 +2012,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "よし、うまく　　ゆうどうできたな",
-   "en": "",
-   "status": "untranslated"
+   "en": "Good, I lured\nthem nicely.",
+   "status": "done"
   },
   {
    "id": "event_notes_014",
@@ -2026,8 +2026,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "やった！　　　　わたしのかちだ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Yes! I win.",
+   "status": "done"
   },
   {
    "id": "event_notes_015",
@@ -2040,8 +2040,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "むねん…。　　　まけたか。",
-   "en": "",
-   "status": "untranslated"
+   "en": "The shame of\nit... I've lost.",
+   "status": "done"
   },
   {
    "id": "event_notes_016",
@@ -2054,8 +2054,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "ぎん格　　　　　ぬすまれた！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Our silver's\nbeen stolen!",
+   "status": "done"
   },
   {
    "id": "event_notes_017",
@@ -2068,8 +2068,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "　　　　　　　　にまけた…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nhas beaten us...",
+   "status": "done"
   },
   {
    "id": "event_notes_018",
@@ -2082,8 +2082,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "　　　　　　　　にかった！",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nhas been beaten!",
+   "status": "done"
   },
   {
    "id": "event_notes_019",
@@ -2096,8 +2096,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "な格かけて、　　しょうぶしよう！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Duel me, our\nnames at stake!",
+   "status": "done"
   },
   {
    "id": "event_notes_020",
@@ -2110,8 +2110,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "わたしに　　　　いどむとは…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "So you dare\nchallenge me...",
+   "status": "done"
   },
   {
    "id": "event_notes_021",
@@ -2124,8 +2124,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "あいてにとって、ふそくはない！",
-   "en": "",
-   "status": "untranslated"
+   "en": "A worthy\nopponent for me!",
+   "status": "done"
   },
   {
    "id": "event_notes_022",
@@ -2138,8 +2138,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "わたしのちからでかてるかどうか…",
-   "en": "",
-   "status": "untranslated"
+   "en": "Is my strength\nenough to win?",
+   "status": "done"
   },
   {
    "id": "event_notes_023",
@@ -2152,8 +2152,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "ろくなやつが　　いないようだな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nobody worth\nfighting here.",
+   "status": "done"
   },
   {
    "id": "event_notes_024",
@@ -2166,8 +2166,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "よしっ！　　　　かかってこい！！",
-   "en": "",
-   "status": "untranslated"
+   "en": "All right! Come\nand get me!!",
+   "status": "done"
   },
   {
    "id": "event_notes_025",
@@ -2180,8 +2180,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "ひきわけか。　　このつぎは…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "A draw. Next\ntime, though...",
+   "status": "done"
   },
   {
    "id": "event_notes_026",
@@ -2194,8 +2194,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "くっ！　　　　　ことわるとは…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tch! To think\nyou'd refuse...",
+   "status": "done"
   },
   {
    "id": "event_notes_027",
@@ -2208,8 +2208,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "んっ！　　　　　なんだ？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hm!? What's this?",
+   "status": "done"
   },
   {
    "id": "event_notes_028",
@@ -2222,8 +2222,8 @@
    "box": "event_notes",
    "encoding": "drawtext",
    "jp": "じょうほうやが、やってきた。",
-   "en": "",
-   "status": "untranslated"
+   "en": "An informant\nhas come.",
+   "status": "done"
   },
   {
    "id": "item_gain_000",
@@ -2236,8 +2236,8 @@
    "box": "item_gain",
    "encoding": "drawtext",
    "jp": "　　　　　　格　　　えられるとは……　　かみにかんしゃ格。",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nTo think I'd be given\nthis... Thank the gods.",
+   "status": "done"
   },
   {
    "id": "item_gain_001",
@@ -2250,8 +2250,8 @@
    "box": "item_gain",
    "encoding": "drawtext",
    "jp": "　　　　　　が　　　わたしのものに！　　やりがいがあるな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nis mine! That's\nworth working for.",
+   "status": "done"
   },
   {
    "id": "item_gain_002",
@@ -2264,8 +2264,8 @@
    "box": "item_gain",
    "encoding": "drawtext",
    "jp": "　　　　　　が　　　あればこころづよい！はやくこうかがみたい",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nwill be a great help!\nI can't wait to try it.",
+   "status": "done"
   },
   {
    "id": "item_loss_000",
@@ -2278,8 +2278,8 @@
    "box": "item_loss",
    "encoding": "drawtext",
    "jp": "　　　　　　は　　　はずせないな…　　　ふあんで…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nI can't take it off...\nI'd feel uneasy...",
+   "status": "done"
   },
   {
    "id": "item_loss_001",
@@ -2292,8 +2292,8 @@
    "box": "item_loss",
    "encoding": "drawtext",
    "jp": "　　　　　　格　　　とられるとやるきも　なくなる…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nIf it's taken from me,\nI'll lose all my drive...",
+   "status": "done"
   },
   {
    "id": "item_loss_002",
@@ -2306,8 +2306,8 @@
    "box": "item_loss",
    "encoding": "drawtext",
    "jp": "　　　　　　格　　　そうびしていないと　こころぼそい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nWithout it on, I\nfeel helpless.",
+   "status": "done"
   },
   {
    "id": "item_loss_003",
@@ -2320,8 +2320,8 @@
    "box": "item_loss",
    "encoding": "drawtext",
    "jp": "　　　　　　のほうがよわいのか！　　　　これじゃ…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nSo it's the weaker\none! That won't do...",
+   "status": "done"
   },
   {
    "id": "item_loss_004",
@@ -2334,8 +2334,8 @@
    "box": "item_loss",
    "encoding": "drawtext",
    "jp": "　　　　　　のかちはそんなものなのか…　まいるな…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nIs that all it's worth?\nWhat a letdown...",
+   "status": "done"
   },
   {
    "id": "item_loss_005",
@@ -2348,8 +2348,8 @@
    "box": "item_loss",
    "encoding": "drawtext",
    "jp": "　　　　　　か…　　まあ、ないよりは　　ましだが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nWell... better than\nnothing, I suppose...",
+   "status": "done"
   },
   {
    "id": "search_talk_000",
@@ -2362,8 +2362,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "ここはなにも　　ないようだな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nothing here,\nit seems.",
+   "status": "done"
   },
   {
    "id": "search_talk_001",
@@ -2376,8 +2376,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "なにも　　　　　みつからないぞ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I can't find a thing.",
+   "status": "done"
   },
   {
    "id": "search_talk_002",
@@ -2390,8 +2390,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "しかたがない…。かえろう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Oh well...\nLet's go back.",
+   "status": "done"
   },
   {
    "id": "search_talk_003",
@@ -2404,8 +2404,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "あっ！あそこに　だれかいる！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ah! Someone\nis over there!",
+   "status": "done"
   },
   {
    "id": "search_talk_004",
@@ -2418,8 +2418,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "んっ！　　　　　だれかいるのか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hm!? Is\nsomeone there?",
+   "status": "done"
   },
   {
    "id": "search_talk_005",
@@ -2432,8 +2432,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "あれは　　　　　まものか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Is that... a\nmonster?",
+   "status": "done"
   },
   {
    "id": "search_talk_006",
@@ -2446,8 +2446,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "あっ！あそこに　なにかある！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ah! There's\nsomething there!",
+   "status": "done"
   },
   {
    "id": "search_talk_007",
@@ -2460,8 +2460,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "おっ？なにか　　みつけた！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Oh? I've found\nsomething!",
+   "status": "done"
   },
   {
    "id": "search_talk_008",
@@ -2474,8 +2474,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "あんなところに　なにかある。",
-   "en": "",
-   "status": "untranslated"
+   "en": "There's something\nover there.",
+   "status": "done"
   },
   {
    "id": "search_talk_009",
@@ -2488,8 +2488,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "かえりうちに　　してやる。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll turn the\ntables on you.",
+   "status": "done"
   },
   {
    "id": "search_talk_010",
@@ -2502,8 +2502,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "すこし　かせがせてもらうか。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Time to earn\na little silver.",
+   "status": "done"
   },
   {
    "id": "search_talk_011",
@@ -2516,8 +2516,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "こんなところで　おそわれるとは…",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attacked, here\nof all places...",
+   "status": "done"
   },
   {
    "id": "search_talk_012",
@@ -2530,8 +2530,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "ぜひ、なかまに　くわわってくれ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please, come\nand join us.",
+   "status": "done"
   },
   {
    "id": "search_talk_013",
@@ -2544,8 +2544,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "おまえのちから格かしてくれ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Lend us your\nstrength!",
+   "status": "done"
   },
   {
    "id": "search_talk_014",
@@ -2558,8 +2558,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "さっそくなかまになってくれ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Come, join us\nright away.",
+   "status": "done"
   },
   {
    "id": "search_talk_015",
@@ -2572,8 +2572,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "わるいが　　　　しんようできんな",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sorry, but I\ncan't trust you.",
+   "status": "done"
   },
   {
    "id": "search_talk_016",
@@ -2586,8 +2586,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "また　　　　　　きてくれ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Come back\nanother time.",
+   "status": "done"
   },
   {
    "id": "search_talk_017",
@@ -2600,8 +2600,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "ざんねんだが、　あきらめてくれ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'm afraid the\nanswer is no.",
+   "status": "done"
   },
   {
    "id": "search_talk_018",
@@ -2614,8 +2614,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "わたしは、たび格しています。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'm on a journey.",
+   "status": "done"
   },
   {
    "id": "search_talk_019",
@@ -2628,8 +2628,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "わたしはなかま格さがしています。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'm looking for\ncompanions.",
+   "status": "done"
   },
   {
    "id": "search_talk_020",
@@ -2642,8 +2642,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "わたしは、たびのものだが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'm just a\ntraveler, but...",
+   "status": "done"
   },
   {
    "id": "search_talk_021",
@@ -2656,8 +2656,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "なかまにいれて　もらえないか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Would you let\nme join you?",
+   "status": "done"
   },
   {
    "id": "search_talk_022",
@@ -2670,8 +2670,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "なかまに　　　　くわわろうか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shall I join you?",
+   "status": "done"
   },
   {
    "id": "search_talk_023",
@@ -2684,8 +2684,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "おまえたちの　　なかまになろう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll join your band.",
+   "status": "done"
   },
   {
    "id": "search_talk_024",
@@ -2698,8 +2698,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "このちからに　　きたいしてくれ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Count on this\nstrength of mine!",
+   "status": "done"
   },
   {
    "id": "search_talk_025",
@@ -2712,8 +2712,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "かならず、やくにたつだろう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'm sure to be\nof use to you.",
+   "status": "done"
   },
   {
    "id": "search_talk_026",
@@ -2726,8 +2726,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "わたしにすべて　まかしてくれ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Leave\neverything to me!",
+   "status": "done"
   },
   {
    "id": "search_talk_027",
@@ -2740,8 +2740,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "わかった…。　　いずれまたあおう",
-   "en": "",
-   "status": "untranslated"
+   "en": "I see... We'll\nmeet again.",
+   "status": "done"
   },
   {
    "id": "search_talk_028",
@@ -2754,8 +2754,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "そうか。　　　　ざんねんだ……。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I see. That's\na shame...",
+   "status": "done"
   },
   {
    "id": "search_talk_029",
@@ -2768,8 +2768,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "おろかなこと。　こうかいするな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "How foolish.\nYou'll regret it.",
+   "status": "done"
   },
   {
    "id": "search_talk_030",
@@ -2782,8 +2782,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "あきはない。　　すまんな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "There's no\nroom. Sorry.",
+   "status": "done"
   },
   {
    "id": "search_talk_031",
@@ -2796,8 +2796,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "わるいがなかまはもういらない。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sorry, we don't\nneed anyone.",
+   "status": "done"
   },
   {
    "id": "search_talk_032",
@@ -2810,8 +2810,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "またの　　　　　きかいに…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Some other\ntime, then...",
+   "status": "done"
   },
   {
    "id": "search_talk_033",
@@ -2824,8 +2824,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "やったー！！　　ブレスレットだ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Yes!! It's a\nBracelet!",
+   "status": "done"
   },
   {
    "id": "search_talk_034",
@@ -2838,8 +2838,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "ストンアクスだ。こいつはすごい！",
-   "en": "",
-   "status": "untranslated"
+   "en": "A Stone Axe.\nThis is amazing!",
+   "status": "done"
   },
   {
    "id": "search_talk_035",
@@ -2852,8 +2852,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "なんと！　　　　プレカタールだ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Well, well! A\nPre-Katar.",
+   "status": "done"
   },
   {
    "id": "search_talk_036",
@@ -2866,8 +2866,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "お！トライデントさっそくそうびだ",
-   "en": "",
-   "status": "untranslated"
+   "en": "Oh! A Trident.\nI'll equip it!",
+   "status": "done"
   },
   {
    "id": "search_talk_037",
@@ -2880,8 +2880,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "さいきょうのぶきムーンリング！！",
-   "en": "",
-   "status": "untranslated"
+   "en": "The best weapon:\na Moon Ring!!",
+   "status": "done"
   },
   {
    "id": "search_talk_038",
@@ -2894,8 +2894,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "なんてきれいな　ゆびわなんだろう",
-   "en": "",
-   "status": "untranslated"
+   "en": "What a\nbeautiful ring.",
+   "status": "done"
   },
   {
    "id": "search_talk_039",
@@ -2908,8 +2908,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "これはっ！　　　ハリストーン！",
-   "en": "",
-   "status": "untranslated"
+   "en": "This is... a\nHari Stone!",
+   "status": "done"
   },
   {
    "id": "search_talk_040",
@@ -2922,8 +2922,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "まきものが　　　みつかったぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "I've found a scroll!",
+   "status": "done"
   },
   {
    "id": "search_talk_041",
@@ -2936,8 +2936,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "このかがやき　　ちせいのひかりだ",
-   "en": "",
-   "status": "untranslated"
+   "en": "This glow is\npure intellect!",
+   "status": "done"
   },
   {
    "id": "search_talk_042",
@@ -2950,8 +2950,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "ちりょくのしるしムーンリングか！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mark of intellect:\na Rune Ring!",
+   "status": "done"
   },
   {
    "id": "search_talk_043",
@@ -2964,8 +2964,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "このグラスは　　ラピスグラスだ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "This glass is\nLapis Glass.",
+   "status": "done"
   },
   {
    "id": "search_talk_044",
@@ -2978,8 +2978,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "ベビーピアス！　ふしぎなひかりだ",
-   "en": "",
-   "status": "untranslated"
+   "en": "A Tiny Stud! A\nstrange glow.",
+   "status": "done"
   },
   {
    "id": "search_talk_045",
@@ -2992,8 +2992,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "これは…　　　　きんのかざりだ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "This is... a\nGold Charm!",
+   "status": "done"
   },
   {
    "id": "search_talk_046",
@@ -3006,8 +3006,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "このかおりは！　オイルボトル！",
-   "en": "",
-   "status": "untranslated"
+   "en": "This scent! It's\nan Oil Bottle!",
+   "status": "done"
   },
   {
    "id": "search_talk_047",
@@ -3020,8 +3020,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "これはでんせつのハスのコインか！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Is this the fabled\nLotus Coin!?",
+   "status": "done"
   },
   {
    "id": "search_talk_048",
@@ -3034,8 +3034,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "おとなしく、　　ぎん格さしだせ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hand over your\nsilver quietly!",
+   "status": "done"
   },
   {
    "id": "search_talk_049",
@@ -3048,8 +3048,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "かねめのもの格、おいていけ！！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Leave all your\nvaluables here!!",
+   "status": "done"
   },
   {
    "id": "search_talk_050",
@@ -3062,8 +3062,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "ここはただでは　とおさんぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "You don't get\npast here free!",
+   "status": "done"
   },
   {
    "id": "search_talk_051",
@@ -3076,8 +3076,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "ははは。　　　　くちほどにもない",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hahaha. You\nwere all talk.",
+   "status": "done"
   },
   {
    "id": "search_talk_052",
@@ -3090,8 +3090,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "いがいに　　　　てこずったかな？",
-   "en": "",
-   "status": "untranslated"
+   "en": "That took more\nthan I expected.",
+   "status": "done"
   },
   {
    "id": "search_talk_053",
@@ -3104,8 +3104,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "いいくんれんに　なったな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "That was\ngood training.",
+   "status": "done"
   },
   {
    "id": "search_talk_054",
@@ -3118,8 +3118,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "こんなやつに　　やぶれるとは。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Losing to the\nlikes of you...",
+   "status": "done"
   },
   {
    "id": "search_talk_055",
@@ -3132,8 +3132,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "くそっ！　うんがわるかった。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Damn! I was\njust unlucky.",
+   "status": "done"
   },
   {
    "id": "search_talk_056",
@@ -3146,8 +3146,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "ひきどき格　　　みあやまった。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I misjudged\nwhen to retreat.",
+   "status": "done"
   },
   {
    "id": "search_talk_057",
@@ -3160,8 +3160,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "これは…。　　　たきびのあとか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Is this... an\nold campfire?",
+   "status": "done"
   },
   {
    "id": "search_talk_058",
@@ -3174,8 +3174,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "こんなおおづくりのカマドは…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "A hearth built\nthis big...",
+   "status": "done"
   },
   {
    "id": "search_talk_059",
@@ -3188,8 +3188,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "これはいったい…ぶきなのか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "What is this...\na weapon?",
+   "status": "done"
   },
   {
    "id": "search_talk_060",
@@ -3202,8 +3202,8 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "なんだ？　　　　このホネは！？",
-   "en": "",
-   "status": "untranslated"
+   "en": "What!? What\nis this bone!?",
+   "status": "done"
   },
   {
    "id": "oldman_tips_000",
@@ -3216,8 +3216,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "おのれよりもつよい　もの格たおすと、　　ぶりょくがあがる。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Beat someone\nstronger than you,\nand your STR will rise.",
+   "status": "done"
   },
   {
    "id": "oldman_tips_001",
@@ -3230,8 +3230,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "しあいにかてば　　　あいてとのまんなか　までつよくなるぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Win a match and\nyou'll rise halfway\nto your foe's level!",
+   "status": "done"
   },
   {
    "id": "oldman_tips_002",
@@ -3244,8 +3244,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "ゆうどう格　うまく　つかえ！　ちりょくがあがりやすいぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Use your lures well,\nmind! It's a quick\nway to raise INT!",
+   "status": "done"
   },
   {
    "id": "oldman_tips_003",
@@ -3258,8 +3258,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "ちりょくがひいでてるものがひとりほしい。てき格おいかえすぞ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "You'll want one with\nhigh INT. They can\nturn foes away.",
+   "status": "done"
   },
   {
    "id": "oldman_tips_004",
@@ -3272,8 +3272,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "けいりゃくせんもんのものがいないと、　　くるしいな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Without an expert\nin trickery, you're\nin for a hard time.",
+   "status": "done"
   },
   {
    "id": "oldman_tips_005",
@@ -3286,8 +3286,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "こうかん格せいこう　させるとみりょくが　あがりやすい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Pull off your trades, and\nyour CHA will rise easily.",
+   "status": "done"
   },
   {
    "id": "oldman_tips_006",
@@ -3300,8 +3300,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "よわいアイテムは　　うってしまえ。　　　そのほうが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sell off your\nweak items, I say.\nYou're better off...",
+   "status": "done"
   },
   {
    "id": "oldman_tips_007",
@@ -3314,8 +3314,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "みりょくがひいでた　ものは、かいふくの　わざ格つかう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Those gifted with\nCHA can use the\nart of healing.",
+   "status": "done"
   },
   {
    "id": "oldman_tips_008",
@@ -3328,8 +3328,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "みかたになるしゅぞくしか、さそえない。　き格つけるがいい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "You can only recruit\ntribes that side\nwith you. Mind that.",
+   "status": "done"
   },
   {
    "id": "oldman_tips_009",
@@ -3342,8 +3342,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "えんぐんにはなるべくさんどうするがよい　めいせいがあがる。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Agree to send aid\nwhen you can. It\nraises your fame.",
+   "status": "done"
   },
   {
    "id": "oldman_tips_010",
@@ -3356,8 +3356,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "めいせいがたかいと　えんぐんにきてくれるにんずうもあがるぞ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "The greater your\nfame, the more will\ncome to your aid.",
+   "status": "done"
   },
   {
    "id": "oldman_tips_011",
@@ -3370,8 +3370,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "なかまのいけん格　　きかないと、しんらいされんぞ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Heed your friends'\nviews, or they'll\nnever trust you.",
+   "status": "done"
   },
   {
    "id": "oldman_tips_012",
@@ -3384,8 +3384,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "せんとうにかつと、　なかまのしきも　　　あがるじゃろうな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Win your battles,\nand your friends'\nmorale will rise, eh.",
+   "status": "done"
   },
   {
    "id": "oldman_tips_013",
@@ -3398,8 +3398,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "えんかい格するよりもこうどうでひきいよ。かねもかからぬしな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Lead by deeds, not\nby feasts. It costs\nyou nothing, too.",
+   "status": "done"
   },
   {
    "id": "oldman_tips_014",
@@ -3412,8 +3412,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "てきにはさまれるな！そうなるまえに　　　ゆうどうしないと…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Never get caught\nbetween foes! Lure\nthem off before...",
+   "status": "done"
   },
   {
    "id": "oldman_tips_015",
@@ -3426,8 +3426,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "ひまがあったら　　　さがすことじゃな。　ギンはあるほどよい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Got time? Then go\nsearching. The more\nsilver, the better.",
+   "status": "done"
   },
   {
    "id": "oldman_tips_016",
@@ -3440,8 +3440,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "まいかい、てきのＨＰ格かんさつせよ。　　おもわぬもうけが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Check the enemy's\nHP every turn. You\nmay get a windfall...",
+   "status": "done"
   },
   {
    "id": "oldman_tips_017",
@@ -3454,8 +3454,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "せめられたらまもる。じかんがくれば　　　てきもひいてくれる。",
-   "en": "",
-   "status": "untranslated"
+   "en": "If attacked, defend.\nIn time the enemy\nwill pull back.",
+   "status": "done"
   },
   {
    "id": "oldman_tips_018",
@@ -3468,8 +3468,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "おいつめないとにげられる。これはじぶんらもおなじじゃな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Corner them, or they'll\nget away. Same\ngoes for you, mind.",
+   "status": "done"
   },
   {
    "id": "oldman_tips_019",
@@ -3482,8 +3482,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "たたかいは、とつげきがキホン。よわったものはやすませよ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "A Charge is the\nbasis of battle.\nRest your wounded.",
+   "status": "done"
   },
   {
    "id": "oldman_tips_020",
@@ -3496,8 +3496,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "よわいものは、まもりにてっする！とどめはそいつにささせる！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let the weak defend,\nand leave the\nlast blow to them!",
+   "status": "done"
   },
   {
    "id": "oldman_tips_021",
@@ -3510,8 +3510,8 @@
    "box": "oldman_tips",
    "encoding": "drawtext",
    "jp": "いまはてきでも、あとでみかたになるかもしれぬ。きらぬほうが…",
-   "en": "",
-   "status": "untranslated"
+   "en": "Today's foe may\nyet be a friend. Best\nnot to kill them...",
+   "status": "done"
   },
   {
    "id": "informant_000",
@@ -3524,8 +3524,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "だれもしらない　　　ひみつのじょうほうがあるんだがね…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I've secret information\nthat nobody\nknows, you see...",
+   "status": "done"
   },
   {
    "id": "informant_001",
@@ -3538,8 +3538,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "ヒッヒッヒッ　　　　たにんに　　　　　　おしえるんじゃないよ",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hee hee hee... Don't you\ngo telling anyone else.",
+   "status": "done"
   },
   {
    "id": "informant_002",
@@ -3552,8 +3552,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "じょうほうは　　　　ちからなり　　　　　じゃよ…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Information is\npower, you know...",
+   "status": "done"
   },
   {
    "id": "informant_003",
@@ -3566,8 +3566,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "きちょうなアイテム　　　　　　　格　　　うってやろうかの。",
-   "en": "",
-   "status": "untranslated"
+   "en": "A rare item, this:\n\nShall I sell it to you?",
+   "status": "done"
   },
   {
    "id": "informant_004",
@@ -3580,8 +3580,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "そいつは　　　　　　ゆうこうに　　　　　つかいなされ。ヒヒッ",
-   "en": "",
-   "status": "untranslated"
+   "en": "Put that one to good\nuse, eh. Hee hee.",
+   "status": "done"
   },
   {
    "id": "informant_005",
@@ -3594,8 +3594,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "ヒッヒッヒッ　　　　おぬしたち　　　　　そんしたの…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hee hee hee... You\nfolks have missed out...",
+   "status": "done"
   },
   {
    "id": "informant_006",
@@ -3608,8 +3608,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "おぬしたちのアイテム　　　　　　格　　　うってくれんかの。",
-   "en": "",
-   "status": "untranslated"
+   "en": "That item of yours:\n\nWould you sell it to me?",
+   "status": "done"
   },
   {
    "id": "informant_007",
@@ -3622,8 +3622,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "ありがとうよ！　　　またこのつぎも　　　よいとりひき格な。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Thank you kindly!\nLet's do good\nbusiness again, eh.",
+   "status": "done"
   },
   {
    "id": "informant_008",
@@ -3636,8 +3636,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "そうか…だめかの…。よいとりひきじゃと　おもっていたがの…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "No? A pity... I thought\nit a fine bargain, too...",
+   "status": "done"
   },
   {
    "id": "informant_009",
@@ -3650,8 +3650,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "なんとまた！　　　　おぬしたち　かねが　たりんようじゃの…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "What's this, now!\nYou don't seem to\nhave the silver...",
+   "status": "done"
   },
   {
    "id": "informant_010",
@@ -3664,8 +3664,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "だったら、　　　　　なまえ格つけかえて　やろうかの？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Then, shall I\ngive someone a\nnew name, eh?",
+   "status": "done"
   },
   {
    "id": "informant_011",
@@ -3678,8 +3678,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "あたらしいなまえは　だいじにするのが　　よいおこないじゃ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Treasure that new\nname. That's the\nproper thing to do!",
+   "status": "done"
   },
   {
    "id": "informant_012",
@@ -3692,8 +3692,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "いいなまえ格　　　　おもいついたら　　　またよんどくれ…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Call me again when\nyou've thought\nof a good name...",
+   "status": "done"
   },
   {
    "id": "informant_013",
@@ -3706,8 +3706,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "では、おまえたち格　きたえてやるが、　　どうするかの？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Well then, I could\ntrain you lot.\nWhat do you say?",
+   "status": "done"
   },
   {
    "id": "informant_014",
@@ -3720,8 +3720,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "いいこころがけじゃ。そうび格はずして、　かかってきなされ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "That's the spirit!\nTake off your gear\nand come at me!",
+   "status": "done"
   },
   {
    "id": "informant_015",
@@ -3734,8 +3734,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "これからも、　　　　しょうじんすること格おこたるんじゃないよ",
-   "en": "",
-   "status": "untranslated"
+   "en": "And from now on,\ndon't you slack\nin your training.",
+   "status": "done"
   },
   {
    "id": "informant_016",
@@ -3748,8 +3748,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "ちからなきものは、　やがてほろびる…。　じょうしきじゃな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "The powerless perish\nin time... That's\ncommon sense, eh.",
+   "status": "done"
   },
   {
    "id": "informant_017",
@@ -3762,8 +3762,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "アイテムすべて格、　あつめたようだな。　なかまになってやろう",
-   "en": "",
-   "status": "untranslated"
+   "en": "So you've gathered\nevery item. I'll\njoin you, then.",
+   "status": "done"
   },
   {
    "id": "informant_018",
@@ -3776,8 +3776,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "よかろう。　　　　　さっそく　　　　　　しゅっぱつじゃ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Very well. Let's\nbe off at once, eh.",
+   "status": "done"
   },
   {
    "id": "informant_019",
@@ -3790,8 +3790,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "なんじゃ…。　　　　わしのちから格、　　みくびっておるぞ…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "What's this...\nYou're making light\nof my strength...",
+   "status": "done"
   },
   {
    "id": "informant_020",
@@ -3804,8 +3804,8 @@
    "box": "informant",
    "encoding": "drawtext",
    "jp": "おしいのう。　　　　なかまになって　　　やりたいのじゃが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "A shame. I'd have\nliked to join you, too...",
+   "status": "done"
   },
   {
    "id": "informant_deals_000",
@@ -3818,8 +3818,8 @@
    "box": "informant_deals",
    "encoding": "drawtext",
    "jp": "よいかいもの格した　さっそく　　　　　　そうびしてみよう",
-   "en": "",
-   "status": "untranslated"
+   "en": "That was a good buy.\nI'll try it on right away.",
+   "status": "done"
   },
   {
    "id": "informant_deals_001",
@@ -3832,8 +3832,8 @@
    "box": "informant_deals",
    "encoding": "drawtext",
    "jp": "しまった！　　　　　このアイテムは　　　にせものだ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Damn! This item's a fake!",
+   "status": "done"
   },
   {
    "id": "informant_deals_002",
@@ -3846,8 +3846,8 @@
    "box": "informant_deals",
    "encoding": "drawtext",
    "jp": "なにか　　　　　　　うさんくさい　　　　じょうほうだぞ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "This information\nsmells fishy somehow.",
+   "status": "done"
   },
   {
    "id": "informant_deals_003",
@@ -3860,8 +3860,8 @@
    "box": "informant_deals",
    "encoding": "drawtext",
    "jp": "わかったぞ　　　　　そういうことか　　　やってみよう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I see! So that's how it\nis. Let's give it a try.",
+   "status": "done"
   },
   {
    "id": "informant_deals_004",
@@ -3874,8 +3874,8 @@
    "box": "informant_deals",
    "encoding": "drawtext",
    "jp": "あおくつめたいほしのほうこうに　　　　　すすむがいい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Go toward the star that\nshines blue and cold.",
+   "status": "done"
   },
   {
    "id": "informant_deals_005",
@@ -3888,8 +3888,8 @@
    "box": "informant_deals",
    "encoding": "drawtext",
    "jp": "ほくとうのほうがくになにかあるかも　　　しれんな…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "There may be something\nto the northeast...",
+   "status": "done"
   },
   {
    "id": "informant_deals_006",
@@ -3902,8 +3902,8 @@
    "box": "informant_deals",
    "encoding": "drawtext",
    "jp": "ひののぼるところに　めあてのものが　　　あるはずじゃ…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "What you seek\nshould be where\nthe sun rises, eh...",
+   "status": "done"
   },
   {
    "id": "informant_deals_007",
@@ -3916,8 +3916,8 @@
    "box": "informant_deals",
    "encoding": "drawtext",
    "jp": "こころして　　　　　なんとうへの　　　　みち格すすめ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Take heed, and\nfollow the road\nto the southeast!",
+   "status": "done"
   },
   {
    "id": "informant_deals_008",
@@ -3930,8 +3930,8 @@
    "box": "informant_deals",
    "encoding": "drawtext",
    "jp": "まだあたたかい　　　つち格さがせ。　　　そこにあるものは…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Seek the earth\nthat's still warm.\nWhat lies there is...",
+   "status": "done"
   },
   {
    "id": "informant_deals_009",
@@ -3944,8 +3944,8 @@
    "box": "informant_deals",
    "encoding": "drawtext",
    "jp": "おぬしのもとめるものそれは、なんせいに　あるぞよ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Aye, what you seek\nlies to the southwest.",
+   "status": "done"
   },
   {
    "id": "informant_deals_010",
@@ -3958,8 +3958,8 @@
    "box": "informant_deals",
    "encoding": "drawtext",
    "jp": "あかくもえるたいようそこに、なんじらの　もとむものが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "The sun, burning\nred... There lies the\nthing you seek...",
+   "status": "done"
   },
   {
    "id": "informant_deals_011",
@@ -3972,8 +3972,8 @@
    "box": "informant_deals",
    "encoding": "drawtext",
    "jp": "ここから、ほくせいにむかうのじゃ！　　　そこにきっと…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Off to the\nnorthwest with\nyou! Surely, there...",
+   "status": "done"
   },
   {
    "id": "informant_deals_012",
@@ -3986,8 +3986,8 @@
    "box": "informant_deals",
    "encoding": "drawtext",
    "jp": "このふきん格　　　　くまなく　　　　　　さんさくせよ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Search every last\ncorner of this area.",
+   "status": "done"
   }
  ]
 }

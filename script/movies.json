@@ -1,0 +1,1638 @@
+{
+ "source": "MOVIE/*.STR (burned-in captions)",
+ "fps": 15,
+ "entries": [
+  {
+   "id": "OPEN_01",
+   "movie": "OPEN",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 75,
+   "area": [
+    0,
+    30,
+    200,
+    40
+   ],
+   "start": 48,
+   "end": 131,
+   "rect": [
+    7,
+    44,
+    173,
+    22
+   ],
+   "jp": "蓮華の花咲く幻の古都…",
+   "en": "The phantom city of old,\nwhere the lotus blooms...",
+   "status": "done"
+  },
+  {
+   "id": "OPEN_02",
+   "movie": "OPEN",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 110,
+   "area": [
+    100,
+    150,
+    220,
+    50
+   ],
+   "start": 78,
+   "end": 131,
+   "rect": [
+    128,
+    162,
+    171,
+    28
+   ],
+   "jp": "～アストランの伝説より",
+   "en": "~ From the legend of Astran",
+   "status": "done"
+  },
+  {
+   "id": "OPEN_03",
+   "movie": "OPEN",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 250,
+   "area": [
+    120,
+    118,
+    70,
+    30
+   ],
+   "start": 171,
+   "end": 277,
+   "rect": [
+    120,
+    118,
+    69,
+    28
+   ],
+   "jp": "ファルカタ",
+   "en": "FALCATA",
+   "status": "done"
+  },
+  {
+   "id": "OPEN_04",
+   "movie": "OPEN",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 330,
+   "area": [
+    100,
+    120,
+    220,
+    50
+   ],
+   "start": 300,
+   "end": 368,
+   "rect": [
+    103,
+    129,
+    216,
+    41
+   ],
+   "jp": "太陽の覇権争いし\n二柱の神あり…",
+   "en": "Two gods there were, who fought\nfor dominion over the sun...",
+   "status": "done"
+  },
+  {
+   "id": "OPEN_05",
+   "movie": "OPEN",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 405,
+   "area": [
+    0,
+    60,
+    170,
+    80
+   ],
+   "start": 375,
+   "end": 443,
+   "rect": [
+    8,
+    81,
+    130,
+    48
+   ],
+   "jp": "勝は天の支配者に\n負けるは死者の\n支配者に",
+   "en": "The victor, to be lord of heaven.\nThe vanquished, to be\nlord of the dead.",
+   "status": "done"
+  },
+  {
+   "id": "OPEN_06",
+   "movie": "OPEN",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 1395,
+   "area": [
+    80,
+    80,
+    220,
+    40
+   ],
+   "start": 1340,
+   "end": 1449,
+   "rect": [
+    101,
+    93,
+    170,
+    13
+   ],
+   "jp": "よみがえる戦士たちの魂・・・",
+   "en": "The souls of warriors,\nawakening once more...",
+   "status": "done"
+  },
+  {
+   "id": "OPEN_07",
+   "movie": "OPEN",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 1545,
+   "area": [
+    0,
+    120,
+    200,
+    50
+   ],
+   "start": 1501,
+   "end": 1569,
+   "rect": [
+    16,
+    132,
+    167,
+    31
+   ],
+   "jp": "あまたの戦つらなれど\n神世も天の理に…",
+   "en": "Though wars beyond number follow,\neven the age of gods\nobeys the law of heaven...",
+   "status": "done"
+  },
+  {
+   "id": "OPEN_08",
+   "movie": "OPEN",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 1725,
+   "area": [
+    80,
+    80,
+    160,
+    80
+   ],
+   "start": 1695,
+   "end": 1764,
+   "rect": [
+    97,
+    94,
+    127,
+    51
+   ],
+   "jp": "はるかな古の時代\n失われたキオク…",
+   "en": "A distant, ancient age.\n\nA memory lost...",
+   "status": "done"
+  },
+  {
+   "id": "LNK1_01",
+   "movie": "LNK1",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 40,
+   "area": [
+    60,
+    90,
+    200,
+    60
+   ],
+   "start": 9,
+   "end": 63,
+   "rect": [
+    68,
+    96,
+    184,
+    48
+   ],
+   "jp": "第一章\nミクトランの使者",
+   "en": "Chapter 1\nThe Envoy from Mictlan",
+   "status": "done"
+  },
+  {
+   "id": "MAP2_01",
+   "movie": "MAP2",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 145,
+   "area": [
+    90,
+    85,
+    130,
+    70
+   ],
+   "start": 121,
+   "end": 169,
+   "rect": [
+    117,
+    91,
+    90,
+    54
+   ],
+   "jp": "第二章\n大国の影",
+   "en": "Chapter 2\nShadow of a Great Nation",
+   "status": "done"
+  },
+  {
+   "id": "MAP3_01",
+   "movie": "MAP3",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 200,
+   "area": [
+    45,
+    90,
+    235,
+    55
+   ],
+   "start": 155,
+   "end": 292,
+   "rect": [
+    59,
+    95,
+    203,
+    47
+   ],
+   "jp": "第三章\nミクトランテクトリ",
+   "en": "Chapter 3\nMictlantecuhtli",
+   "status": "done"
+  },
+  {
+   "id": "MAP4_01",
+   "movie": "MAP4",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 110,
+   "area": [
+    0,
+    0,
+    320,
+    240
+   ],
+   "start": 84,
+   "end": 155,
+   "rect": [
+    78,
+    81,
+    164,
+    74
+   ],
+   "jp": "第四章\n\n統王ザッハーク",
+   "en": "Chapter 4\n\nHigh King Zahhak",
+   "status": "done"
+  },
+  {
+   "id": "MAP5_01",
+   "movie": "MAP5",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 100,
+   "area": [
+    90,
+    85,
+    140,
+    70
+   ],
+   "start": 39,
+   "end": 155,
+   "rect": [
+    94,
+    88,
+    125,
+    58
+   ],
+   "jp": "最終章\n歴史の中で",
+   "en": "Final Chapter\nIn the Midst of History",
+   "status": "done"
+  },
+  {
+   "id": "END1_01",
+   "movie": "END1",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 30,
+   "area": [
+    0,
+    0,
+    320,
+    176
+   ],
+   "start": 9,
+   "end": 52,
+   "rect": [
+    40,
+    72,
+    239,
+    32
+   ],
+   "jp": "アストランは敗れ、ミクトランの\n太陽の年代に入った。",
+   "en": "Astran was defeated, and the age\nof the Mictlan sun began.",
+   "status": "done"
+  },
+  {
+   "id": "END1_02",
+   "movie": "END1",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 75,
+   "area": [
+    0,
+    0,
+    320,
+    176
+   ],
+   "start": 53,
+   "end": 96,
+   "rect": [
+    58,
+    63,
+    205,
+    49
+   ],
+   "jp": "生き残った戦士達は外壁の外\n死者の領域に落ちのび、\nさまようのだった。",
+   "en": "The surviving warriors escaped\nbeyond the outer wall, into the realm\nof the dead, and wandered there.",
+   "status": "done"
+  },
+  {
+   "id": "END1_03",
+   "movie": "END1",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 130,
+   "area": [
+    0,
+    120,
+    320,
+    56
+   ],
+   "start": 114,
+   "end": 157,
+   "rect": [
+    58,
+    144,
+    204,
+    15
+   ],
+   "jp": "…暗闇に浮かぶ黄水晶の森…",
+   "en": "...A forest of citrine, afloat in the dark...",
+   "status": "done"
+  },
+  {
+   "id": "END1_04",
+   "movie": "END1",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 185,
+   "area": [
+    0,
+    120,
+    320,
+    56
+   ],
+   "start": 157,
+   "end": 201,
+   "rect": [
+    65,
+    144,
+    190,
+    15
+   ],
+   "jp": "戦士達がたどり着いたのは",
+   "en": "The place the warriors reached at last",
+   "status": "done"
+  },
+  {
+   "id": "END1_05",
+   "movie": "END1",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 230,
+   "area": [
+    0,
+    115,
+    320,
+    61
+   ],
+   "start": 203,
+   "end": 245,
+   "rect": [
+    61,
+    136,
+    199,
+    32
+   ],
+   "jp": "伝説の都市「サマンガーン」\nであった。",
+   "en": "was Samangan,\nthe city of legend.",
+   "status": "done"
+  },
+  {
+   "id": "END2_01",
+   "movie": "END2",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 60,
+   "area": [
+    0,
+    120,
+    320,
+    56
+   ],
+   "start": 39,
+   "end": 81,
+   "rect": [
+    50,
+    122,
+    220,
+    37
+   ],
+   "jp": "国を追われ、行き着いた都市も",
+   "en": "Driven from their homeland,\nthey reached this city. It, too,",
+   "status": "done"
+  },
+  {
+   "id": "END2_02",
+   "movie": "END2",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 110,
+   "area": [
+    0,
+    115,
+    320,
+    61
+   ],
+   "start": 83,
+   "end": 125,
+   "rect": [
+    18,
+    115,
+    285,
+    53
+   ],
+   "jp": "暗黒に呑まれ、アストランと同じ運命を\nたどろうとしている。",
+   "en": "is swallowed by darkness, about\nto meet the same fate as Astran.",
+   "status": "done"
+  },
+  {
+   "id": "END2_03",
+   "movie": "END2",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 170,
+   "area": [
+    0,
+    115,
+    320,
+    61
+   ],
+   "start": 144,
+   "end": 186,
+   "rect": [
+    59,
+    115,
+    204,
+    53
+   ],
+   "jp": "アストラン勢は、混乱の中で\n中心部の廃虚に逃げ込み",
+   "en": "Amid the chaos, the band from Astran\nflees into the ruins at the city's heart",
+   "status": "done"
+  },
+  {
+   "id": "END2_04",
+   "movie": "END2",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 215,
+   "area": [
+    0,
+    120,
+    320,
+    56
+   ],
+   "start": 188,
+   "end": 230,
+   "rect": [
+    66,
+    122,
+    188,
+    37
+   ],
+   "jp": "戦況をうかがうことになる",
+   "en": "to see which way the battle turns.",
+   "status": "done"
+  },
+  {
+   "id": "END3_01",
+   "movie": "END3",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 50,
+   "area": [
+    0,
+    115,
+    320,
+    61
+   ],
+   "start": 24,
+   "end": 66,
+   "rect": [
+    17,
+    136,
+    285,
+    32
+   ],
+   "jp": "―カゲは闇の部隊。暗闇を見通しあらゆ\nる手段で標的を始末する。",
+   "en": "-- The Shadow is a unit of the dark. It sees through\nany gloom, and kills its mark by any means.",
+   "status": "done"
+  },
+  {
+   "id": "END3_02",
+   "movie": "END3",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 90,
+   "area": [
+    0,
+    115,
+    320,
+    61
+   ],
+   "start": 68,
+   "end": 111,
+   "rect": [
+    42,
+    136,
+    237,
+    32
+   ],
+   "jp": "捕らえられ、引き出された小隊が\n見た物は―",
+   "en": "Captured and dragged out into the open,\nthe little band beheld--",
+   "status": "done"
+  },
+  {
+   "id": "END3_03",
+   "movie": "END3",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 130,
+   "area": [
+    0,
+    115,
+    320,
+    61
+   ],
+   "start": 113,
+   "end": 155,
+   "rect": [
+    87,
+    136,
+    138,
+    32
+   ],
+   "jp": "死者の国の王\nミクトランであった。",
+   "en": "the king of the land of the dead,\nMictlan.",
+   "status": "done"
+  },
+  {
+   "id": "END4_01",
+   "movie": "END4",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 40,
+   "area": [
+    0,
+    50,
+    320,
+    25
+   ],
+   "start": 9,
+   "end": 105,
+   "rect": [
+    78,
+    56,
+    157,
+    15
+   ],
+   "jp": "辺境統合戦は終結した。",
+   "en": "The war to unify the frontier was over.",
+   "status": "done"
+  },
+  {
+   "id": "END4_02",
+   "movie": "END4",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 90,
+   "area": [
+    0,
+    75,
+    320,
+    50
+   ],
+   "start": 59,
+   "end": 105,
+   "rect": [
+    51,
+    83,
+    224,
+    32
+   ],
+   "jp": "その力は統王の元に集結し、\n一糸の強い力にまとめ上げられた。",
+   "en": "The frontier's might gathered under the High King,\ndrawn together into one strong thread.",
+   "status": "done"
+  },
+  {
+   "id": "END4_03",
+   "movie": "END4",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 180,
+   "area": [
+    0,
+    115,
+    320,
+    61
+   ],
+   "start": 139,
+   "end": 210,
+   "rect": [
+    28,
+    136,
+    267,
+    32
+   ],
+   "jp": "光の軍を名乗る北方の凶暴な軍事国家\nタフムーラスを迎える統合軍",
+   "en": "The Unified Army awaits Tahmuras, the brutal\nnorthern war-state that calls itself the Army of Light.",
+   "status": "done"
+  },
+  {
+   "id": "END5_01",
+   "movie": "END5",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 55,
+   "area": [
+    40,
+    95,
+    240,
+    45
+   ],
+   "start": 29,
+   "end": 85,
+   "rect": [
+    65,
+    101,
+    196,
+    35
+   ],
+   "jp": "北方の凶暴な軍事国家\nタフムーラスは",
+   "en": "Tahmuras,\nthe brutal war-state of the north,",
+   "status": "done"
+  },
+  {
+   "id": "END5_02",
+   "movie": "END5",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 140,
+   "area": [
+    40,
+    95,
+    240,
+    45
+   ],
+   "start": 103,
+   "end": 160,
+   "rect": [
+    75,
+    100,
+    175,
+    36
+   ],
+   "jp": "辺境統合軍によって\n打ち破られた・・・",
+   "en": "was broken\nby the Unified Army of the frontier...",
+   "status": "done"
+  },
+  {
+   "id": "END5_03",
+   "movie": "END5",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 212,
+   "area": [
+    40,
+    95,
+    260,
+    45
+   ],
+   "start": 179,
+   "end": 235,
+   "rect": [
+    46,
+    101,
+    235,
+    36
+   ],
+   "jp": "戦乱は治まり\nジャムの勢力はとりこまれ",
+   "en": "The fighting ceased,\nJam's forces were absorbed,",
+   "status": "done"
+  },
+  {
+   "id": "END5_04",
+   "movie": "END5",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 290,
+   "area": [
+    40,
+    85,
+    270,
+    65
+   ],
+   "start": 254,
+   "end": 329,
+   "rect": [
+    46,
+    91,
+    235,
+    56
+   ],
+   "jp": "巨大帝国\nアルヤナ・ワエージャフが\n誕生する",
+   "en": "and the vast empire of\nAiryana Vaejah\nwas born.",
+   "status": "done"
+  },
+  {
+   "id": "END5_05",
+   "movie": "END5",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 570,
+   "area": [
+    0,
+    0,
+    320,
+    240
+   ],
+   "start": 540,
+   "end": 596,
+   "rect": [
+    72,
+    102,
+    175,
+    36
+   ],
+   "jp": "多数の民族を抱えた\nモザイク国家は",
+   "en": "This mosaic of a nation,\nhome to so many peoples,",
+   "status": "done"
+  },
+  {
+   "id": "END5_06",
+   "movie": "END5",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 700,
+   "area": [
+    35,
+    85,
+    250,
+    65
+   ],
+   "start": 652,
+   "end": 735,
+   "rect": [
+    43,
+    89,
+    234,
+    58
+   ],
+   "jp": "多数の問題を抱えながらも\n復興に向けて\n動き出している・・",
+   "en": "has begun to move\ntoward recovery,\nfor all its many troubles...",
+   "status": "done"
+  },
+  {
+   "id": "END6_01",
+   "movie": "END6",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 55,
+   "area": [
+    60,
+    90,
+    200,
+    50
+   ],
+   "start": 29,
+   "end": 85,
+   "rect": [
+    69,
+    100,
+    172,
+    35
+   ],
+   "jp": "光の英雄\nジャムシードにより",
+   "en": "By Jamshid,\nhero of the light,",
+   "status": "done"
+  },
+  {
+   "id": "END6_02",
+   "movie": "END6",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 140,
+   "area": [
+    50,
+    75,
+    215,
+    85
+   ],
+   "start": 104,
+   "end": 160,
+   "rect": [
+    58,
+    80,
+    194,
+    76
+   ],
+   "jp": "蛮行と邪教がはびこる\n暗黒の地に\n正義の鉄槌が\n振り下ろされた",
+   "en": "the iron hammer of justice\nwas brought down\non a land of darkness, rife with\nsavagery and heathen faiths.",
+   "status": "done"
+  },
+  {
+   "id": "END6_03",
+   "movie": "END6",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 212,
+   "area": [
+    50,
+    85,
+    215,
+    65
+   ],
+   "start": 179,
+   "end": 235,
+   "rect": [
+    58,
+    90,
+    194,
+    56
+   ],
+   "jp": "光をあがめず\n善悪の区別がつかない\n愚か者は死滅し",
+   "en": "The fools who would not\nrevere the light, who could not\ntell good from evil, perished,",
+   "status": "done"
+  },
+  {
+   "id": "END6_04",
+   "movie": "END6",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 290,
+   "area": [
+    40,
+    85,
+    250,
+    65
+   ],
+   "start": 253,
+   "end": 329,
+   "rect": [
+    40,
+    90,
+    234,
+    56
+   ],
+   "jp": "栄華を誇る巨大帝国\nアルヤナ・ワエージャフが\n誕生する",
+   "en": "and the vast, glorious empire of\nAiryana Vaejah\nwas born.",
+   "status": "done"
+  },
+  {
+   "id": "END6_05",
+   "movie": "END6",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 570,
+   "area": [
+    0,
+    0,
+    320,
+    240
+   ],
+   "start": 540,
+   "end": 596,
+   "rect": [
+    82,
+    101,
+    155,
+    36
+   ],
+   "jp": "蛮族どもの悪行は\n歴史に残り",
+   "en": "The barbarians' evil deeds\nwill go down in history,",
+   "status": "done"
+  },
+  {
+   "id": "END6_06",
+   "movie": "END6",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 700,
+   "area": [
+    60,
+    85,
+    200,
+    65
+   ],
+   "start": 652,
+   "end": 733,
+   "rect": [
+    64,
+    89,
+    181,
+    57
+   ],
+   "jp": "人類の記憶に\nぶざまな姿を\nさらすのである・・",
+   "en": "their shame laid bare\nin the memory\nof mankind...",
+   "status": "done"
+  },
+  {
+   "id": "END7_01",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 85,
+   "area": [
+    90,
+    90,
+    140,
+    50
+   ],
+   "start": 65,
+   "end": 107,
+   "rect": [
+    114,
+    90,
+    116,
+    50
+   ],
+   "jp": "エピローグ",
+   "en": "Epilogue",
+   "status": "done"
+  },
+  {
+   "id": "END7_02",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 183,
+   "area": [
+    0,
+    0,
+    320,
+    240
+   ],
+   "start": 166,
+   "end": 194,
+   "rect": [
+    44,
+    84,
+    235,
+    76
+   ],
+   "jp": "戦乱は治まり\nここに巨大帝国\nアルヤナ・ワエージャフが\n誕生する",
+   "en": "The fighting ceased,\nand here the vast empire of\nAiryana Vaejah\nwas born.",
+   "status": "done"
+  },
+  {
+   "id": "END7_03",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 212,
+   "area": [
+    0,
+    0,
+    320,
+    240
+   ],
+   "start": 201,
+   "end": 239,
+   "rect": [
+    93,
+    72,
+    135,
+    76
+   ],
+   "jp": "幻の古都\nアストランは\n辺境の\n一都市であった",
+   "en": "Astran,\nthe phantom city of old,\nwas merely one more city\non the frontier.",
+   "status": "done"
+  },
+  {
+   "id": "END7_04",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 258,
+   "area": [
+    0,
+    0,
+    320,
+    240
+   ],
+   "start": 240,
+   "end": 273,
+   "rect": [
+    64,
+    82,
+    193,
+    75
+   ],
+   "jp": "かつて戦いに敗れ\n落ちのびた兵士が\nアストランテクトリと\nなのり",
+   "en": "Long ago, a soldier\nbeaten in war and put to flight\ntook the name\nAstrantecuhtli,",
+   "status": "done"
+  },
+  {
+   "id": "END7_05",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 292,
+   "area": [
+    0,
+    0,
+    320,
+    240
+   ],
+   "start": 274,
+   "end": 313,
+   "rect": [
+    83,
+    81,
+    155,
+    76
+   ],
+   "jp": "土民を支配し\n理想の共和国を\n作った\n歴史があったのだ",
+   "en": "ruled the native people,\nand built his ideal republic.\nSuch was\nits history.",
+   "status": "done"
+  },
+  {
+   "id": "END7_06",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 335,
+   "area": [
+    60,
+    90,
+    230,
+    45
+   ],
+   "start": 318,
+   "end": 356,
+   "rect": [
+    64,
+    96,
+    195,
+    36
+   ],
+   "jp": "四方を山に囲まれ\n外界との接触を断たれ",
+   "en": "Ringed by mountains on all sides,\ncut off from the outside world,",
+   "status": "done"
+  },
+  {
+   "id": "END7_07",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 378,
+   "area": [
+    85,
+    85,
+    150,
+    65
+   ],
+   "start": 357,
+   "end": 391,
+   "rect": [
+    93,
+    93,
+    136,
+    56
+   ],
+   "jp": "平和ではあるが\n狭い土地のため\n血が濃くなり",
+   "en": "it was at peace, yet the land\nwas small, and its people\ngrew inbred.",
+   "status": "done"
+  },
+  {
+   "id": "END7_08",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 422,
+   "area": [
+    40,
+    85,
+    245,
+    65
+   ],
+   "start": 392,
+   "end": 426,
+   "rect": [
+    43,
+    91,
+    236,
+    58
+   ],
+   "jp": "育たずに死ぬ子ども\n競争もなく\n弱者のみで構成された社会",
+   "en": "Children died before they were grown.\nWithout competition, it was\na society of only the weak.",
+   "status": "done"
+  },
+  {
+   "id": "END7_09",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 452,
+   "area": [
+    0,
+    0,
+    320,
+    240
+   ],
+   "start": 427,
+   "end": 464,
+   "rect": [
+    83,
+    82,
+    155,
+    76
+   ],
+   "jp": "文化の停滞に悩み\nゆるやかに\n滅びの道を進む\n老いた国であった",
+   "en": "Ailing, its culture at a standstill,\nit was an aged country\nwalking slowly down\nthe road to ruin.",
+   "status": "done"
+  },
+  {
+   "id": "END7_10",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 500,
+   "area": [
+    0,
+    0,
+    320,
+    240
+   ],
+   "start": 474,
+   "end": 514,
+   "rect": [
+    49,
+    82,
+    215,
+    75
+   ],
+   "jp": "戦乱は\n新しい文化をもたらした\nいわば第二のテクトリ\nだったのである",
+   "en": "War brought\na new culture to it.\nWar was, so to speak,\na second Tecuhtli.",
+   "status": "done"
+  },
+  {
+   "id": "END7_11",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 540,
+   "area": [
+    0,
+    0,
+    320,
+    240
+   ],
+   "start": 522,
+   "end": 558,
+   "rect": [
+    79,
+    91,
+    154,
+    36
+   ],
+   "jp": "歴史は\n戦乱の歴史である",
+   "en": "History is\nthe history of war.",
+   "status": "done"
+  },
+  {
+   "id": "END7_12",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 572,
+   "area": [
+    0,
+    0,
+    320,
+    240
+   ],
+   "start": 559,
+   "end": 593,
+   "rect": [
+    59,
+    82,
+    194,
+    76
+   ],
+   "jp": "人は\nいきとしいける者は\n同族と\n戦わなくてはならない",
+   "en": "Man,\nand every living thing,\nmust fight\nits own kind,",
+   "status": "done"
+  },
+  {
+   "id": "END7_13",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 615,
+   "area": [
+    0,
+    0,
+    320,
+    240
+   ],
+   "start": 594,
+   "end": 632,
+   "rect": [
+    69,
+    101,
+    174,
+    36
+   ],
+   "jp": "より強い種を\n生み出すためである",
+   "en": "that a stronger breed\nmay be born.",
+   "status": "done"
+  },
+  {
+   "id": "END7_14",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 655,
+   "area": [
+    0,
+    0,
+    320,
+    240
+   ],
+   "start": 640,
+   "end": 676,
+   "rect": [
+    40,
+    77,
+    234,
+    75
+   ],
+   "jp": "アルヤナ・ワエージャフは\n栄え\n人はこの世の\n天国を見ただろう",
+   "en": "Airyana Vaejah\nflourished,\nand its people must have seen\nheaven on earth.",
+   "status": "done"
+  },
+  {
+   "id": "END7_15",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 697,
+   "area": [
+    80,
+    95,
+    150,
+    45
+   ],
+   "start": 677,
+   "end": 711,
+   "rect": [
+    94,
+    95,
+    130,
+    42
+   ],
+   "jp": "しかし\nそれも歴史の常",
+   "en": "But then, as is ever\nthe way of history,",
+   "status": "done"
+  },
+  {
+   "id": "END7_16",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 722,
+   "area": [
+    85,
+    95,
+    130,
+    45
+   ],
+   "start": 712,
+   "end": 745,
+   "rect": [
+    99,
+    95,
+    112,
+    43
+   ],
+   "jp": "内部腐敗から\n分裂にいたり",
+   "en": "rot from within\ntore it apart,",
+   "status": "done"
+  },
+  {
+   "id": "END7_17",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 762,
+   "area": [
+    85,
+    95,
+    150,
+    45
+   ],
+   "start": 746,
+   "end": 780,
+   "rect": [
+    92,
+    102,
+    134,
+    36
+   ],
+   "jp": "蛮族の進入\n新王朝の成立で",
+   "en": "barbarians poured in,\na new dynasty arose,",
+   "status": "done"
+  },
+  {
+   "id": "END7_18",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 805,
+   "area": [
+    20,
+    95,
+    270,
+    45
+   ],
+   "start": 781,
+   "end": 822,
+   "rect": [
+    30,
+    101,
+    251,
+    36
+   ],
+   "jp": "わずか１００年を待たずして\n崩壊したのである",
+   "en": "and the empire crumbled,\nnot even a hundred years old.",
+   "status": "done"
+  },
+  {
+   "id": "END7_19",
+   "movie": "END7",
+   "box": "movie",
+   "speaker": "Narrator",
+   "ref": 1605,
+   "area": [
+    0,
+    0,
+    320,
+    240
+   ],
+   "start": 1559,
+   "end": 1651,
+   "rect": [
+    55,
+    96,
+    214,
+    34
+   ],
+   "jp": "株式会社ガスト",
+   "en": "GUST Co., Ltd.",
+   "status": "done"
+  },
+  {
+   "id": "IVN2_01",
+   "movie": "IVN2",
+   "box": "movie",
+   "speaker": "Zahhak",
+   "ref": 40,
+   "area": [
+    0,
+    160,
+    320,
+    60
+   ],
+   "start": 20,
+   "end": 64,
+   "rect": [
+    108,
+    177,
+    99,
+    11
+   ],
+   "jp": "ここがサマンガーン",
+   "en": "This is Samangan, right here.",
+   "status": "done"
+  },
+  {
+   "id": "IVN2_02",
+   "movie": "IVN2",
+   "box": "movie",
+   "speaker": "Zahhak",
+   "ref": 90,
+   "area": [
+    0,
+    160,
+    320,
+    60
+   ],
+   "start": 70,
+   "end": 114,
+   "rect": [
+    62,
+    171,
+    190,
+    24
+   ],
+   "jp": "近くにトゥラーンが来ている\n周りの村々を荒らしているらしいが。",
+   "en": "Turan's come up close by.\nBeen tearing up the villages, I hear.",
+   "status": "done"
+  },
+  {
+   "id": "IVN2_03",
+   "movie": "IVN2",
+   "box": "movie",
+   "speaker": "Zahhak",
+   "ref": 130,
+   "area": [
+    0,
+    160,
+    320,
+    60
+   ],
+   "start": 115,
+   "end": 159,
+   "rect": [
+    80,
+    171,
+    149,
+    24
+   ],
+   "jp": "俺はこの軍を仲間にしたい。\n味方は一人でもほしいからな。",
+   "en": "I want this army on my side.\nI need every last ally I can get.",
+   "status": "done"
+  },
+  {
+   "id": "IVN2_04",
+   "movie": "IVN2",
+   "box": "movie",
+   "speaker": "Zahhak",
+   "ref": 180,
+   "area": [
+    0,
+    160,
+    320,
+    60
+   ],
+   "start": 160,
+   "end": 204,
+   "rect": [
+    46,
+    171,
+    224,
+    24
+   ],
+   "jp": "しかしやつらは人にしたがうことを知らぬ。\n力で屈するしかない。",
+   "en": "But they've never learned to follow anyone.\nI'll have to break 'em by force.",
+   "status": "done"
+  },
+  {
+   "id": "IVN2_05",
+   "movie": "IVN2",
+   "box": "movie",
+   "speaker": "Zahhak",
+   "ref": 230,
+   "area": [
+    0,
+    160,
+    320,
+    60
+   ],
+   "start": 205,
+   "end": 249,
+   "rect": [
+    80,
+    171,
+    153,
+    24
+   ],
+   "jp": "こいつらをまとめて統合する。\n問題はここだ。",
+   "en": "I'll round 'em all up and unify 'em.\nBut the problem's right here.",
+   "status": "done"
+  },
+  {
+   "id": "IVN2_06",
+   "movie": "IVN2",
+   "box": "movie",
+   "speaker": "Zahhak",
+   "ref": 270,
+   "area": [
+    0,
+    160,
+    320,
+    60
+   ],
+   "start": 255,
+   "end": 299,
+   "rect": [
+    78,
+    171,
+    161,
+    24
+   ],
+   "jp": "北方の凶暴な軍事国家\nタフムーラスが攻め込んでくる。",
+   "en": "Tahmuras, that brutal war-state\nup north, is coming down on us.",
+   "status": "done"
+  },
+  {
+   "id": "IVN2_07",
+   "movie": "IVN2",
+   "box": "movie",
+   "speaker": "Zahhak",
+   "ref": 320,
+   "area": [
+    0,
+    160,
+    320,
+    60
+   ],
+   "start": 300,
+   "end": 344,
+   "rect": [
+    73,
+    170,
+    176,
+    25
+   ],
+   "jp": "ひきいるは自らを賢聖王となのる\nジャムシードという男だ。",
+   "en": "Leading 'em is a man called Jamshid.\nCalls himself the Holy Sage-King.",
+   "status": "done"
+  },
+  {
+   "id": "IVN2_08",
+   "movie": "IVN2",
+   "box": "movie",
+   "speaker": "Zahhak",
+   "ref": 370,
+   "area": [
+    0,
+    160,
+    320,
+    60
+   ],
+   "start": 345,
+   "end": 389,
+   "rect": [
+    19,
+    176,
+    281,
+    12
+   ],
+   "jp": "正義の名の下に他国を攻めとっていく仕事熱心なやつ。",
+   "en": "Grabs country after country in the name\nof justice. Loves his work, that one.",
+   "status": "done"
+  },
+  {
+   "id": "IVN2_09",
+   "movie": "IVN2",
+   "box": "movie",
+   "speaker": "Zahhak",
+   "ref": 410,
+   "area": [
+    0,
+    160,
+    320,
+    60
+   ],
+   "start": 390,
+   "end": 434,
+   "rect": [
+    95,
+    176,
+    130,
+    12
+   ],
+   "jp": "俺と同じだ。ははははは",
+   "en": "Same as me. Hahahahaha!",
+   "status": "done"
+  }
+ ]
+}

@@ -27,8 +27,8 @@
    "box": "cell_tactics_prompt",
    "encoding": "u16",
    "jp": "作戦を決めてください",
-   "en": "",
-   "status": "untranslated"
+   "en": "Choose your tactics",
+   "status": "done"
   },
   {
    "id": "tactics_opts_00",
@@ -41,8 +41,8 @@
    "box": "cell_tactics_opts",
    "encoding": "u16",
    "jp": "フルパワー",
-   "en": "",
-   "status": "untranslated"
+   "en": "Full Power",
+   "status": "done"
   },
   {
    "id": "tactics_opts_01",
@@ -55,8 +55,8 @@
    "box": "cell_tactics_opts",
    "encoding": "u16",
    "jp": "とつげき　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Charge",
+   "status": "done"
   },
   {
    "id": "tactics_opts_02",
@@ -69,8 +69,8 @@
    "box": "cell_tactics_opts",
    "encoding": "u16",
    "jp": "カウンター",
-   "en": "",
-   "status": "untranslated"
+   "en": "Counter",
+   "status": "done"
   },
   {
    "id": "tactics_opts_03",
@@ -83,8 +83,8 @@
    "box": "cell_tactics_opts",
    "encoding": "u16",
    "jp": "かいふく　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Recover",
+   "status": "done"
   },
   {
    "id": "tactics_opts_04",
@@ -97,8 +97,8 @@
    "box": "cell_tactics_opts",
    "encoding": "u16",
    "jp": "退却　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Retreat",
+   "status": "done"
   },
   {
    "id": "ok_yn_00",
@@ -111,8 +111,8 @@
    "box": "cell_ok_yn",
    "encoding": "u16",
    "jp": "OK？Y／N",
-   "en": "",
-   "status": "untranslated"
+   "en": "OK? Y/N",
+   "status": "done"
   },
   {
    "id": "title_main_00",
@@ -125,8 +125,8 @@
    "box": "cell_title_main",
    "encoding": "u16",
    "jp": "続きから始める",
-   "en": "",
-   "status": "untranslated"
+   "en": "Continue",
+   "status": "done"
   },
   {
    "id": "title_main_01",
@@ -139,8 +139,8 @@
    "box": "cell_title_main",
    "encoding": "u16",
    "jp": "最初から始める",
-   "en": "",
-   "status": "untranslated"
+   "en": "New Game",
+   "status": "done"
   },
   {
    "id": "title_opts1_00",
@@ -153,8 +153,8 @@
    "box": "cell_title_opts1",
    "encoding": "u16",
    "jp": "セーブ　オン／オフ",
-   "en": "",
-   "status": "untranslated"
+   "en": "Save: On / Off",
+   "status": "done"
   },
   {
    "id": "title_opts1_01",
@@ -167,8 +167,8 @@
    "box": "cell_title_opts1",
    "encoding": "u16",
    "jp": "何人で遊びますか[78][00][78][00]",
-   "en": "",
-   "status": "untranslated"
+   "en": "How many players?",
+   "status": "done"
   },
   {
    "id": "title_opts1_02",
@@ -181,8 +181,8 @@
    "box": "cell_title_opts1",
    "encoding": "u16",
    "jp": "1　2　3　4人　",
-   "en": "",
-   "status": "untranslated"
+   "en": "1 2 3 4",
+   "status": "done"
   },
   {
    "id": "title_opts2_00",
@@ -195,8 +195,8 @@
    "box": "cell_title_opts2",
    "encoding": "u16",
    "jp": "サウンドシステム",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sound System",
+   "status": "done"
   },
   {
    "id": "title_opts2_01",
@@ -209,8 +209,8 @@
    "box": "cell_title_opts2",
    "encoding": "u16",
    "jp": "　　ステレオ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Stereo",
+   "status": "done"
   },
   {
    "id": "title_opts2_02",
@@ -223,8 +223,8 @@
    "box": "cell_title_opts2",
    "encoding": "u16",
    "jp": "　　モノラル　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mono",
+   "status": "done"
   },
   {
    "id": "confirm_00",
@@ -237,8 +237,8 @@
    "box": "cell_confirm",
    "encoding": "u16",
    "jp": "決定[78][00][78][00]　　　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Confirm?",
+   "status": "done"
   },
   {
    "id": "confirm_01",
@@ -251,8 +251,8 @@
    "box": "cell_confirm",
    "encoding": "u16",
    "jp": "すべてよろしいですか[78][00][78][00]",
-   "en": "",
-   "status": "untranslated"
+   "en": "Is everything OK?",
+   "status": "done"
   },
   {
    "id": "confirm_02",
@@ -265,8 +265,8 @@
    "box": "cell_confirm",
    "encoding": "u16",
    "jp": "　　　　　はい・いいえ",
-   "en": "",
-   "status": "untranslated"
+   "en": "Yes / No",
+   "status": "done"
   },
   {
    "id": "mc_err_1_00",
@@ -279,8 +279,8 @@
    "box": "cell_mc_err_1",
    "encoding": "xoff_u16",
    "jp": "メモリーカードが壊れています　",
-   "en": "",
-   "status": "untranslated",
+   "en": "The Memory Card is damaged.",
+   "status": "done",
    "xoff": 6
   },
   {
@@ -294,8 +294,8 @@
    "box": "cell_mc_err_1",
    "encoding": "xoff_u16",
    "jp": "メモリーカードを入れてください",
-   "en": "",
-   "status": "untranslated",
+   "en": "Please insert a Memory Card.",
+   "status": "done",
    "xoff": 0
   },
   {
@@ -309,8 +309,8 @@
    "box": "cell_mc_err_1",
    "encoding": "xoff_u16",
    "jp": "新しいメモリーカードです　　　",
-   "en": "",
-   "status": "untranslated",
+   "en": "This is a new Memory Card.",
+   "status": "done",
    "xoff": 18
   },
   {
@@ -324,8 +324,8 @@
    "box": "cell_mc_err_1",
    "encoding": "xoff_u16",
    "jp": "メモリーカードがいっぱいです　",
-   "en": "",
-   "status": "untranslated",
+   "en": "The Memory Card is full.",
+   "status": "done",
    "xoff": 6
   },
   {
@@ -339,8 +339,8 @@
    "box": "cell_mc_err_1",
    "encoding": "xoff_u16",
    "jp": "セーブファイルがありません　　",
-   "en": "",
-   "status": "untranslated",
+   "en": "There is no save file.",
+   "status": "done",
    "xoff": 12
   },
   {
@@ -354,8 +354,8 @@
    "box": "cell_mc_err_1",
    "encoding": "xoff_u16",
    "jp": "セーブファイルがあります　　　",
-   "en": "",
-   "status": "untranslated",
+   "en": "A save file exists.",
+   "status": "done",
    "xoff": 18
   },
   {
@@ -369,8 +369,8 @@
    "box": "cell_mc_err_1",
    "encoding": "xoff_u16",
    "jp": "ロード中です　　　　　　　　　",
-   "en": "",
-   "status": "untranslated",
+   "en": "Loading...",
+   "status": "done",
    "xoff": 54
   },
   {
@@ -384,8 +384,8 @@
    "box": "cell_mc_err_2",
    "encoding": "xoff_u16",
    "jp": "セーブできません　　　　　　　",
-   "en": "",
-   "status": "untranslated",
+   "en": "Cannot save.",
+   "status": "done",
    "xoff": 42
   },
   {
@@ -399,8 +399,8 @@
    "box": "cell_mc_err_2",
    "encoding": "xoff_u16",
    "jp": "ロードできません　　　　　　　",
-   "en": "",
-   "status": "untranslated",
+   "en": "Cannot load.",
+   "status": "done",
    "xoff": 42
   },
   {
@@ -414,8 +414,8 @@
    "box": "cell_mc_err_2",
    "encoding": "xoff_u16",
    "jp": "上書きしてもよろしいですか　　",
-   "en": "",
-   "status": "untranslated",
+   "en": "OK to overwrite?",
+   "status": "done",
    "xoff": 12
   },
   {
@@ -429,8 +429,8 @@
    "box": "cell_mc_err_2",
    "encoding": "xoff_u16",
    "jp": "フォーマットしてよろしいですか",
-   "en": "",
-   "status": "untranslated",
+   "en": "OK to format the card?",
+   "status": "done",
    "xoff": 0
   },
   {
@@ -444,8 +444,8 @@
    "box": "cell_mc_err_3",
    "encoding": "xoff_u16",
    "jp": "メモリーカード容量は4です　　",
-   "en": "",
-   "status": "untranslated",
+   "en": "Memory Card blocks: 4",
+   "status": "done",
    "xoff": 12
   },
   {
@@ -459,8 +459,8 @@
    "box": "cell_mc_err_3",
    "encoding": "xoff_u16",
    "jp": "はい　いいえ　　　　　　　　　",
-   "en": "",
-   "status": "untranslated",
+   "en": "Yes No",
+   "status": "done",
    "xoff": 54
   },
   {
@@ -474,8 +474,8 @@
    "box": "cell_name_kbd_buttons",
    "encoding": "u16",
    "jp": "進む",
-   "en": "",
-   "status": "untranslated"
+   "en": "Next",
+   "status": "done"
   },
   {
    "id": "name_kbd_buttons_01",
@@ -488,8 +488,8 @@
    "box": "cell_name_kbd_buttons",
    "encoding": "u16",
    "jp": "戻る",
-   "en": "",
-   "status": "untranslated"
+   "en": "Back",
+   "status": "done"
   },
   {
    "id": "name_kbd_buttons_02",
@@ -502,8 +502,8 @@
    "box": "cell_name_kbd_buttons",
    "encoding": "u16",
    "jp": "決定",
-   "en": "",
-   "status": "untranslated"
+   "en": "OK",
+   "status": "done"
   },
   {
    "id": "name_kbd_buttons_03",
@@ -516,8 +516,8 @@
    "box": "cell_name_kbd_buttons",
    "encoding": "u16",
    "jp": "取消",
-   "en": "",
-   "status": "untranslated"
+   "en": "Undo",
+   "status": "done"
   },
   {
    "id": "name_entry_prompts_00",
@@ -530,8 +530,8 @@
    "box": "cell_name_entry_prompts",
    "encoding": "u8",
    "jp": "名前を入れて！　　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Enter a name!",
+   "status": "done"
   },
   {
    "id": "name_entry_prompts_01",
@@ -544,8 +544,8 @@
    "box": "cell_name_entry_prompts",
    "encoding": "u8",
    "jp": "どの名前を書き換えますか？　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Which name will you change?",
+   "status": "done"
   },
   {
    "id": "name_entry_prompts_02",
@@ -558,8 +558,8 @@
    "box": "cell_name_entry_prompts",
    "encoding": "u8",
    "jp": "この名前はつかえません！！　",
-   "en": "",
-   "status": "untranslated"
+   "en": "That name can't be used!!",
+   "status": "done"
   }
  ]
 }

@@ -4,7 +4,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`        -> build/falcata_en.bin + .cue (checks the dump against `rom.sha1` first)
-- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Check:    `python -X utf8 tools/check.py`  (tests, text lint, art; the pre-commit hook runs this; `--story` adds the story-pass verdicts)
+- Text:     `python -X utf8 tools/batches.py fix FILE.tsv` (id<TAB>English, checked, then written to `script/`); reviews: `tools/review.py story NN`; art: `tools/gfx.py draw`, then `check`
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/falcata_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/debug/regen.py` (39 scenes + 4 saves -> `work/states/`; single scene: `emu.py ... --script tools/debug/warp.lua --var "SCENE='...'"`, strings: `tools/debug/view_strings.py`, saves: `tools/debug/save.py`); never ask the user to play to a scene
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)

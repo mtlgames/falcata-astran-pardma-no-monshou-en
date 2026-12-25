@@ -28,7 +28,7 @@ personality	px	118	work/qa/shots/char_status.png	10x2 (39B); 2 rows x 118px at b
 # --- EXE map dialogue & events (script/exe_map.json) ---
 advice	px	118	work/qa/shots/ch1_cmd.png	10x3 (59B); 3 rows x 118px white speech cloud; 800EEE1C header sets overlaid name (col,row)
 story_lines	px	118	work/qa/shots/ch1_cmd.png	10x3 (59B); 3 rows x 118px white speech cloud during map events
-event_items	px	118	work/qa/shots/all_items_event.png	10x3 (59B); 3 rows x 118px white speech cloud; overlaid item/char name
+event_items	px	178	work/qa/shots/all_items_event.png	15x2 (59B); 2 rows x 178px, three records on one panel (code 8002D540: cols 15, rows 2); item and force names drawn over row 1
 event_notes	px	96	work/qa/shots/ch1_cmd.png	8x2 (31B); 2 rows x 96px white speech cloud; overlaid char/force name at (0,0) on entries with leading blanks
 item_gain	px	118	work/qa/shots/ch1_cmd.png	10x3 (59B); 3 rows x 118px white speech cloud; overlaid item name
 item_loss	px	118	work/qa/shots/ch1_cmd.png	10x3 (59B); 3 rows x 118px white speech cloud; overlaid item name
@@ -75,6 +75,13 @@ battle_timeout	px	118	work/qa/shots/battle_tactics.png	10x3 (59B); 3 rows x 118p
 mess_page	px	252	work/qa/shots/ch1_story.png	256x65 (5 rows x 13px pitch); rows 1-4 <= 252px, row 5 <= 236px to clear bottom-right page arrow
 mess_page_last	px	252	work/qa/shots/ch5_story.png	256x61 (4 rows x 13px pitch); rows 1-3 <= 252px, row 4 <= 236px
 mess_tribe	px	124	work/qa/shots/ch1_story.png	128x84 (6 rows x 13px pitch) in MESS0/ME001.TIM (6 tribe descriptions)
+#
+# --- Words the code draws from FONT.TIM cells (script/labels.json); each entry has its own room in "max"
+label	px	84	work/qa/shots/char_status.png	24-84 px: window titles, menu choices, status and item panel labels (max per entry)
+notice	px	204	work/qa/shots/banquet.png	2 rows x 112px under the command window; one-line sentences 96-204 px (max per entry)
+#
+# --- Movie captions (script/movies.json), drawn over the picture at run time (D9)
+movie	px	300	work/qa/shots/end7_epilogue.png	320 px frame less 10 px each side; at most 4 rows x 13px; rect of the Japanese it covers is in movies.json
 #
 # --- EXE FONT.TIM cell lists (script/exe_cells.json) ---
 cell_tactics_prompt	px	120	work/qa/shots/battle_tactics.png	10 cells (120px) battle tactics prompt header

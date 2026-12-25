@@ -54,6 +54,10 @@ Group names in the table are readings of the lines, not proven labels.
 
 - **Inserted names**: runs of `　` inside a line (`　　　　　　を　いただきたい。`) are where code puts an item or character
   name. How (copied into the string, or a second DrawText over it) still has to be traced per table: phase 5.
+- **Where the English wants those names** is in `tbl/name_slots.json` (px, row), tested in `tests/test_translation.py`.
+  `advice`: a second DrawText placed by the header before each text (nine s16 at `800EEE1C`, stride 0x50: flags for force,
+  character and item, then col,row of each, in 12 px cells). `event_items`: 15 cells x 2 rows, not 10x3 (`8002D540`); the
+  force goes to row 0 and the item to row 1 after "found" (`8002D3FC`, `8002D404`, `8002D47C`).
 - **Names are game state**: 243 characters (`800DF980`, 0x44 bytes, name at +2), 100 forces (`800E3A0C`, 0x4C bytes, name
   at +0) and the header at `800DF4C4` are copied to the stack at boot and restored for a new game. The save and load
   routines (`800A86D4`, `800A8B1C`) use the same blocks, so names go into the memory card (guess: not seen in a save). An old Japanese save shows Japanese names unless they are fixed on load.

@@ -2170,8 +2170,8 @@
     84
    ],
    "jp": "平和な森の住人\n農耕の神を信仰し\n黒い神の再来を恐れている\n特殊能力をもっている者が多い",
-   "en": "",
-   "status": "untranslated"
+   "en": "People of a peaceful\nforest. They worship\na god of farming and\nfear the return of\nthe black god. Many\nhave special powers.",
+   "status": "done"
   },
   {
    "id": "ME001_1",
@@ -2188,8 +2188,8 @@
     84
    ],
    "jp": "いずこからか来た\n粗野な種族\n戦いを好み生命力の高さは一級である\n正確な射撃の名手でもある",
-   "en": "",
-   "status": "untranslated"
+   "en": "A rough race that came\nfrom who knows where.\nThey love battle, have\nfirst-rate vitality, and\nare crack shots as well.",
+   "status": "done"
   },
   {
    "id": "ME001_2",
@@ -2206,8 +2206,8 @@
     84
    ],
    "jp": "黄水晶の森と唱われる大都市の住人\n何度も他国の支配を受けており\n男も女も平均した戦力を持っている",
-   "en": "",
-   "status": "untranslated"
+   "en": "Citizens of the great\ncity hailed as the forest\nof citrine. Often under\nforeign rule. Men and\nwomen are equally\ncapable in battle.",
+   "status": "done"
   },
   {
    "id": "ME001_3",
@@ -2224,8 +2224,8 @@
     84
    ],
    "jp": "ザッハーク軍の兵士\n戦続きで、その気迫はトップクラスである\n光球の特殊攻撃を持ち\n一風変わった戦いを見せる",
-   "en": "",
-   "status": "untranslated"
+   "en": "Soldiers of Zahhak's\narmy. Constant war has\ngiven them top-class\nspirit. They attack with\norbs of light and fight\nin a style all their own.",
+   "status": "done"
   },
   {
    "id": "ME001_4",
@@ -2242,8 +2242,8 @@
     84
    ],
    "jp": "草原を支配する遊牧民\n基本の能力は辺境中最強である\n狩りの時と同じように\n気の弾丸を撃ち出し\n相手をしとめる",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nomads who rule the\nsteppe. Their basic\nabilities are the best\non the frontier. They\ndrop foes with shots of\nspirit, just as in the hunt.",
+   "status": "done"
   },
   {
    "id": "ME001_5",
@@ -2260,8 +2260,8 @@
     84
    ],
    "jp": "光の軍の戦士\n高度な知性と文明で\n世界を支配する\nその持つ光の矢は\n美しさと冷たさの\nシンボルである",
-   "en": "",
-   "status": "untranslated"
+   "en": "Warriors of the Army\nof Light. They rule the\nworld with high intellect\nand civilization. Their\narrows of light stand for\nbeauty, and coldness.",
+   "status": "done"
   },
   {
    "id": "ME101_p0",
@@ -2280,8 +2280,8 @@
    ],
    "max_rows": 5,
    "jp": "　司祭\n「神聖なテクトリの朝に感謝を。とうもろこしの芽と子豚に祝福を。\n本日集まってもらったのは、不吉な噂を確かめるために里狩りを行うためであります。",
-   "en": "",
-   "status": "untranslated"
+   "en": "High Priestess:\nWe give thanks for this morning of the holy Tecuhtli.\nBlessings upon the corn shoots and the piglets.\nI have gathered you to search the countryside, that\nwe may learn the truth of an ill-omened rumor.",
+   "status": "done"
   },
   {
    "id": "ME101_p1",
@@ -2300,8 +2300,8 @@
    ],
    "max_rows": 5,
    "jp": "…古い太陽の時代、戦にやぶれたミクトランが再び蘇り、この地に戻ってくると言い残しました。今年は天が一巡してその不吉な予言に示された年なのです。",
-   "en": "",
-   "status": "untranslated"
+   "en": "...In the age of the old sun, Mictlan, beaten in\nwar, swore to rise again and return to this land.\nThis year the heavens complete their circle. It\nis the very year named in that dark prophecy.",
+   "status": "done"
   },
   {
    "id": "ME101_p2",
@@ -2320,8 +2320,8 @@
    ],
    "max_rows": 5,
    "jp": "聞いたことのない獣の叫び声のような物が三夜も続いて聞こえるのです。\nアストランの外壁近くを調べてください。恐れることはありません。神殿の祈りが暗い森を照らすでしょう。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "For three nights we have heard cries,\nlike those of some unknown beast.\nPlease search the land near Astran's\nouter wall. Have no fear: the prayers of\nthe temple shall light the dark forest.",
+   "status": "done"
   },
   {
    "id": "ME102_p0",
@@ -2340,8 +2340,8 @@
    ],
    "max_rows": 5,
    "jp": "「正体の分からない野営の後が見つかりました…ミクトランの軍勢が魔物の群をつれて現れるという予言は実現しようとしている…」",
-   "en": "",
-   "status": "untranslated"
+   "en": "The remains of a camp have been found, and\nnone can say whose it was... The prophecy\nthat the hosts of Mictlan will come, leading\na pack of monsters, is about to be fulfilled...",
+   "status": "done"
   },
   {
    "id": "ME103_p0",
@@ -2360,8 +2360,8 @@
    ],
    "max_rows": 5,
    "jp": "ミクトランの軍が到着した…。\n我々は神々に戦をしてもらうよりも、貢ぎ物を出してお許しをこう方が良いと思う。",
-   "en": "",
-   "status": "untranslated"
+   "en": "The army of Mictlan has arrived...\nRather than have the gods go to war\nfor us, I believe it better to offer Mictlan\ntribute, and beg their forgiveness.",
+   "status": "done"
   },
   {
    "id": "ME103_p1",
@@ -2380,8 +2380,8 @@
    ],
    "max_rows": 5,
    "jp": "銀をもっていって、あちら方の友好の印となる物をもらってきて下さい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Take silver to them, and bring back\nsome token of their friendship.",
+   "status": "done"
   },
   {
    "id": "ME104_p0",
@@ -2400,8 +2400,8 @@
    ],
    "max_rows": 5,
    "jp": "使者「…焼けた…ほしい…畑と…草原　家…」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Envoy: ...Burned... Want...\nFields, and... Grassland. Homes...",
+   "status": "done"
   },
   {
    "id": "ME105_p0",
@@ -2420,8 +2420,8 @@
    ],
    "max_rows": 5,
    "jp": "「ミクトランは我らが貢ぎ物を快く思っているようです。谷の南側はもういっぱいになっておるから、暗い森と草原を差し出して、しばらくの間はそこにいてもらおう。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan seems pleased with our tribute. The\nsouth of the valley is already full, so let us\noffer them the dark forest and the grassland,\nand have them stay there for a time.",
+   "status": "done"
   },
   {
    "id": "ME106_p0",
@@ -2440,8 +2440,8 @@
    ],
    "max_rows": 5,
    "jp": "農民「司祭様！今、村があいつらに包囲されて、焼き討ちだ！」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Farmer: High Priestess! They've surrounded\nthe village! They're burning it down right now!",
+   "status": "done"
   },
   {
    "id": "ME106_p1",
@@ -2460,8 +2460,8 @@
    ],
    "max_rows": 5,
    "jp": "司祭「…なんと言うことでしょう。ミクトランテクトリは満足されなかったようじゃ」",
-   "en": "",
-   "status": "untranslated"
+   "en": "High Priestess: ...How can this be? It seems\nthat Mictlantecuhtli was not satisfied.",
+   "status": "done"
   },
   {
    "id": "ME107_p0",
@@ -2480,8 +2480,8 @@
    ],
    "max_rows": 5,
    "jp": "「ミクトランは予言通りアストランをご所望の様じゃ！アストランテクトリは今、我に戦えとご宣託された！さあ、若衆よ、天の理に従い、太陽の覇権を勝ち取るのじゃ。\nミクトランをこの地からお払いせよ！」",
-   "en": "",
-   "status": "untranslated"
+   "en": "As foretold, Mictlan desires Astran\nitself! Now Astrantecuhtli bids us fight!\nGo, young ones. Obey the law of heaven, and win\ndominion over the sun! Drive Mictlan from this land!",
+   "status": "done"
   },
   {
    "id": "ME108_p0",
@@ -2500,8 +2500,8 @@
    ],
    "max_rows": 5,
    "jp": "「…ああ、我らがテクトリはご助力賜らなかったようだ。\n…アストランは敗れた。\n天はミクトランがご支配なされる様じゃ…」",
-   "en": "",
-   "status": "untranslated"
+   "en": "...Ahh, it seems our Tecuhtli did not grant us his aid.\n...Astran has fallen.\nThe heavens shall be ruled by Mictlan now...",
+   "status": "done"
   },
   {
    "id": "ME109_p0",
@@ -2520,8 +2520,8 @@
    ],
    "max_rows": 5,
    "jp": "サマンガーンはやはり良い都だ。\n攻め込んで良かったな。\nネズミのカレーもうまいし、山羊の脳のシチューもうまい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Samangan really is a fine city.\nI'm glad we invaded.\nThe mouse curry's good, and\nso is the goat brain stew.",
+   "status": "done"
   },
   {
    "id": "ME109_p1",
@@ -2540,8 +2540,8 @@
    ],
    "max_rows": 5,
    "jp": "兄王は南門の奥で戦利品を数えるのに忙しいそうじゃ。\n我らも宝探しの許可は受けておるから、せいぜい探すことにしよう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "They say my brother the king is busy counting his\nspoils, deep inside the south gate. We've leave to\nhunt for treasure too, so let's make the most of it.",
+   "status": "done"
   },
   {
    "id": "ME109_p2",
@@ -2560,8 +2560,8 @@
    ],
    "max_rows": 5,
    "jp": "わが国は貧しい故、傭兵で食いつなぐしかないからなあ。\n他の軍についたやつらはどうしてるかな。\n死んじまったかな…",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ours is a poor country, so we've no choice but\nto scrape by as mercenaries. I wonder how the\nones who joined the other armies are doing.\nMaybe they're dead...",
+   "status": "done"
   },
   {
    "id": "ME110_p0",
@@ -2580,8 +2580,8 @@
    ],
    "max_rows": 5,
    "jp": "東門のやつらはサボってやがんな。\nおれらもちょっとネズミでも狩ってくるか。\n今夜はそれで一杯…",
-   "en": "",
-   "status": "untranslated"
+   "en": "Those bums at the east gate are slacking off.\nMaybe we should go catch some mice, too.\nThey'd go down great with a drink tonight...",
+   "status": "done"
   },
   {
    "id": "ME110_p1",
@@ -2600,8 +2600,8 @@
    ],
    "max_rows": 5,
    "jp": "…そうだ、聞いたか？\n南の商店街は今封鎖されているけど、あそこの宝物殿には宝物が山積みになっていたらしい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "...Oh yeah, did you hear?\nThe market street to the south is sealed\noff now, but they say the treasure\nhouse there was piled high with loot.",
+   "status": "done"
   },
   {
    "id": "ME110_p2",
@@ -2620,8 +2620,8 @@
    ],
    "max_rows": 5,
    "jp": "もう拾われちまっただろうけど、まだ何か残ってるんじゃないかな。拾いにいきたいなあ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "It's probably all been picked up by now, but there\nmight still be something left. Man, I want to go look.",
+   "status": "done"
   },
   {
    "id": "ME110_p3",
@@ -2640,8 +2640,8 @@
    ],
    "max_rows": 4,
    "jp": "お前はどこの隊だ？\n見かけない服装だが…\n？ん、どこかで見たような…",
-   "en": "",
-   "status": "untranslated"
+   "en": "What unit are you lot from?\nI don't know those clothes...\nHuh? Wait, something about this looks familiar...",
+   "status": "done"
   },
   {
    "id": "ME201_p0",
@@ -2660,8 +2660,8 @@
    ],
    "max_rows": 5,
    "jp": "「サマンガーンは根の国ではなかったのか？」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Wasn't Samangan supposed to be the underworld?",
+   "status": "done"
   },
   {
    "id": "ME201_p1",
@@ -2680,8 +2680,8 @@
    ],
    "max_rows": 5,
    "jp": "「このような地があるとは…」",
-   "en": "",
-   "status": "untranslated"
+   "en": "To think there was a land like this...",
+   "status": "done"
   },
   {
    "id": "ME201_p2",
@@ -2700,8 +2700,8 @@
    ],
    "max_rows": 5,
    "jp": "「アストランと同じ、あ、こっちに向かってくる。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "It's just like Astran...\nAh, someone's coming this way.",
+   "status": "done"
   },
   {
    "id": "ME201_p3",
@@ -2720,8 +2720,8 @@
    ],
    "max_rows": 4,
    "jp": "警備兵「ルミンはお前達か？よそ者は捕らえる\nおとなしくしろ！」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Guard: Are you the vagrants?\nWe're rounding up all outsiders.\nCome quietly!",
+   "status": "done"
   },
   {
    "id": "ME202_p0",
@@ -2740,8 +2740,8 @@
    ],
    "max_rows": 5,
    "jp": "「ずいぶん乱暴なやつらだな。\nそこまでせんでもいいものを。\n…あと、いいわすれたが…」",
-   "en": "",
-   "status": "untranslated"
+   "en": "What a rough bunch.\nThey didn't have to go that far.\n...Oh, and one thing I forgot to say...",
+   "status": "done"
   },
   {
    "id": "ME202_p1",
@@ -2760,8 +2760,8 @@
    ],
    "max_rows": 5,
    "jp": "「！何だお前は　…昼間の奴か！」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Wha--!? Who are you? ...You're\nthe one from earlier today!",
+   "status": "done"
   },
   {
    "id": "ME202_p2",
@@ -2780,8 +2780,8 @@
    ],
    "max_rows": 5,
    "jp": "「まあ、警備兵には気をつけるんだな\n先輩として忠告しておく。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Well, just watch out for the guards.\nTake it from an old hand.",
+   "status": "done"
   },
   {
    "id": "ME202_p3",
@@ -2800,8 +2800,8 @@
    ],
    "max_rows": 4,
    "jp": "「何の先輩だよ」",
-   "en": "",
-   "status": "untranslated"
+   "en": "An old hand at what?",
+   "status": "done"
   },
   {
    "id": "ME203_p0",
@@ -2820,8 +2820,8 @@
    ],
    "max_rows": 5,
    "jp": "「太陽が乗っ取られたというのにサマンガーンの人間は気楽なもんだな！」",
-   "en": "",
-   "status": "untranslated"
+   "en": "The sun's been stolen, and the people of\nSamangan don't have a care in the world!",
+   "status": "done"
   },
   {
    "id": "ME203_p1",
@@ -2840,8 +2840,8 @@
    ],
    "max_rows": 5,
    "jp": "「？何いってんだ？　…まずい、ヘンな奴だ。\n話題を変えよう。これは助言だ。警備兵に捕まると収容所につれていかれるんだが、お前達の仲間も一緒にいるはずだ。収容所は警備兵を捕まえると良い。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Huh? What are you talking about? ...Uh-oh, a\nweirdo. Better change the subject. Here's a\ntip. If the guards catch you, they take you to\na prison camp. Your friends should be there,\ntoo. To find the camp, just catch a guard.",
+   "status": "done"
   },
   {
    "id": "ME203_p2",
@@ -2860,8 +2860,8 @@
    ],
    "max_rows": 5,
    "jp": "「それは本当？他にも落ち延びた仲間が一緒かも……」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Is that true? Then others who\nfled Astran may be there as well...",
+   "status": "done"
   },
   {
    "id": "ME203_p3",
@@ -2880,8 +2880,8 @@
    ],
    "max_rows": 4,
    "jp": "「警備兵に捕まった仲間が大勢いるらしい。\nいって助けなくては。\nあいつらを捕まえて場所を聞こう。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "It sounds like the guards have caught a lot of\nour friends. We've got to go and save them.\nLet's catch some guards and\nmake them tell us where it is.",
+   "status": "done"
   },
   {
    "id": "ME204_p0",
@@ -2900,8 +2900,8 @@
    ],
    "max_rows": 5,
    "jp": "　ダスターン\n「うまく逃げてきたぜ。よくやった。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Dastan:\nEverybody got out fine. Nice work.",
+   "status": "done"
   },
   {
    "id": "ME204_p1",
@@ -2920,8 +2920,8 @@
    ],
    "max_rows": 5,
    "jp": "「お前らの仲間を助けるつもりはなかったが」",
-   "en": "",
-   "status": "untranslated"
+   "en": "We never meant to save your friends, you know.",
+   "status": "done"
   },
   {
    "id": "ME204_p2",
@@ -2940,8 +2940,8 @@
    ],
    "max_rows": 5,
    "jp": "「フフ　これからも世話になるかもな。\nお、これも助言なんだが、お前達の逃がした連中の中にターズという悪者がいてな、こいつが悪くて人の物を盗む悪者なんだ。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Heh. I may need your help again sometime.\nOh, and here's another tip. In that bunch you\nlet out, there's a bad guy called Taz. He's so\nbad, he goes around stealing people's things.",
+   "status": "done"
   },
   {
    "id": "ME204_p3",
@@ -2960,8 +2960,8 @@
    ],
    "max_rows": 4,
    "jp": "「…ああ、そう。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "...Oh. Is that so.",
+   "status": "done"
   },
   {
    "id": "ME205_p0",
@@ -2980,8 +2980,8 @@
    ],
    "max_rows": 5,
    "jp": "その仲間にカーヴェという奴がいるんだが……\nイナカモノがここで生きるのに必要なことをたくさん知っているぞ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "One of his friends is a guy called Kaveh...\nHe knows all kinds of things a country\nbumpkin needs to survive around here.",
+   "status": "done"
   },
   {
    "id": "ME205_p1",
@@ -3000,8 +3000,8 @@
    ],
    "max_rows": 5,
    "jp": "仲間にするといい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "You should get him to join you.",
+   "status": "done"
   },
   {
    "id": "ME206_p0",
@@ -3020,8 +3020,8 @@
    ],
    "max_rows": 5,
    "jp": "「おお、助かったか。どこのどなたか存ぜぬが感謝します。\n…おや、あなた方はずいぶん古い言葉づかいですな。まるで百年も前のお人の様だ…」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Oh, am I saved? I don't know who you\npeople are, but you have my thanks.\n...My, what old-fashioned speech you have. It's\nas if you were people from a hundred years ago...",
+   "status": "done"
   },
   {
    "id": "ME206_p1",
@@ -3040,8 +3040,8 @@
    ],
    "max_rows": 5,
    "jp": "バカにするつもりか。\nミクトランに国を追われ、ルミンになっても、我々はパードマの誇りを忘れはしない！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Do you mean to mock us?\nMictlan drove us from our country\nand made vagrants of us, but we will\nnever forget the pride of Pardma!",
+   "status": "done"
   },
   {
    "id": "ME206_p2",
@@ -3060,8 +3060,8 @@
    ],
    "max_rows": 5,
    "jp": "ミクトランという名前は聞いたことがないがあなた方の国を滅ぼした程の勢力なら、いずれ噂が伝わってくるでしょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I have never heard the name Mictlan. But if they\nare strong enough to destroy your country,\nword of them is sure to reach us before long.",
+   "status": "done"
   },
   {
    "id": "ME206_p3",
@@ -3080,8 +3080,8 @@
    ],
    "max_rows": 4,
    "jp": "私は世を忍ぶ落ち武者の身。良ければご一緒いたしましょう。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "I am a fugitive from a lost battle, hiding from\nthe world. If you'll have me, I shall go with you.",
+   "status": "done"
   },
   {
    "id": "ME207_p0",
@@ -3100,8 +3100,8 @@
    ],
    "max_rows": 5,
    "jp": "「このままでは捕まってしまう。しばらく身を隠して作戦を。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "At this rate, we'll be caught. We should\nhide for a while and make a plan.",
+   "status": "done"
   },
   {
    "id": "ME207_p1",
@@ -3120,8 +3120,8 @@
    ],
    "max_rows": 5,
    "jp": "「奴等と正面からやりあっても、らちがあかん。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fighting them head-on won't get us anywhere.",
+   "status": "done"
   },
   {
    "id": "ME208_p0",
@@ -3140,8 +3140,8 @@
    ],
    "max_rows": 5,
    "jp": "おや？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Oh?",
+   "status": "done"
   },
   {
    "id": "ME208_p1",
@@ -3160,8 +3160,8 @@
    ],
    "max_rows": 5,
    "jp": "君たちは…",
-   "en": "",
-   "status": "untranslated"
+   "en": "Say, you're...",
+   "status": "done"
   },
   {
    "id": "ME208_p2",
@@ -3180,8 +3180,8 @@
    ],
    "max_rows": 5,
    "jp": "…？\nその紋章は、…どこかで見たような…\nどこだったかな",
-   "en": "",
-   "status": "untranslated"
+   "en": "...?\nThat crest... I've seen it somewhere before...\nNow where was it?",
+   "status": "done"
   },
   {
    "id": "ME208_p3",
@@ -3200,8 +3200,8 @@
    ],
    "max_rows": 4,
    "jp": "記念碑か？\n…ねうち物なんだろうな。\nいいなあ",
-   "en": "",
-   "status": "untranslated"
+   "en": "Was it on a monument?\n...It must be worth a lot.\nLucky you.",
+   "status": "done"
   },
   {
    "id": "ME209_p0",
@@ -3220,8 +3220,8 @@
    ],
    "max_rows": 5,
    "jp": "お！これは珍しい",
-   "en": "",
-   "status": "untranslated"
+   "en": "Oh! Now this is unusual.",
+   "status": "done"
   },
   {
    "id": "ME209_p1",
@@ -3240,8 +3240,8 @@
    ],
    "max_rows": 5,
    "jp": "どこの者か知らんが\nサマンガーンでは見かけぬ顔立ちだ",
-   "en": "",
-   "status": "untranslated"
+   "en": "I don't know where you're from,\nbut you don't see faces like yours in Samangan.",
+   "status": "done"
   },
   {
    "id": "ME209_p2",
@@ -3260,8 +3260,8 @@
    ],
    "max_rows": 5,
    "jp": "いや、どこかで見たような…",
-   "en": "",
-   "status": "untranslated"
+   "en": "No, wait. I've seen them somewhere...",
+   "status": "done"
   },
   {
    "id": "ME209_p3",
@@ -3280,8 +3280,8 @@
    ],
    "max_rows": 4,
    "jp": "どこかの壁画か…？",
-   "en": "",
-   "status": "untranslated"
+   "en": "On some mural, maybe...?",
+   "status": "done"
   },
   {
    "id": "ME210_p0",
@@ -3300,8 +3300,8 @@
    ],
    "max_rows": 5,
    "jp": "お前たち、なんて身なりをしてるんだ。\nそれじゃまるで光の使者だぜ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "What the heck are you people wearing?\nYou look just like envoys of the light!",
+   "status": "done"
   },
   {
    "id": "ME210_p1",
@@ -3320,8 +3320,8 @@
    ],
    "max_rows": 5,
    "jp": "はっはっは",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hahaha!",
+   "status": "done"
   },
   {
    "id": "ME301_p0",
@@ -3340,8 +3340,8 @@
    ],
    "max_rows": 5,
    "jp": "「あ、来ましたよ。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ah, here he comes.",
+   "status": "done"
   },
   {
    "id": "ME301_p1",
@@ -3360,8 +3360,8 @@
    ],
    "max_rows": 5,
    "jp": "　情報屋\n「穴蔵でご苦労。ドジョウのようじゃの。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Informant:\nWell, well, cooped up in a cellar.\nLike loaches in the mud, you are.",
+   "status": "done"
   },
   {
    "id": "ME301_p2",
@@ -3380,8 +3380,8 @@
    ],
    "max_rows": 5,
    "jp": "「周りの様子は？ずいぶん静かなようだが。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "How do things look out there? It seems very quiet.",
+   "status": "done"
   },
   {
    "id": "ME301_p3",
@@ -3400,8 +3400,8 @@
    ],
    "max_rows": 4,
    "jp": "「警備が厳しいからの。皆家に閉じこもっておる。焼け出された者は広場で野宿じゃ。近衛兵がいるところをみると、統王自ら攻め込んできた様じゃな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Security's tight, you see. Everyone's shut up\nindoors. Those who got burned out are sleeping\nin the square. There are royal guards about, so it\nseems the High King himself has led the attack.",
+   "status": "done"
   },
   {
    "id": "ME302_p0",
@@ -3420,8 +3420,8 @@
    ],
    "max_rows": 5,
    "jp": "　発表がないから隠密の作戦であろう。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nothing's been announced, so\nit must be a secret operation.",
+   "status": "done"
   },
   {
    "id": "ME302_p1",
@@ -3440,8 +3440,8 @@
    ],
    "max_rows": 5,
    "jp": "「ミクトランテクトリ！？」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlantecuhtli!?",
+   "status": "done"
   },
   {
    "id": "ME302_p2",
@@ -3460,8 +3460,8 @@
    ],
    "max_rows": 5,
    "jp": "「……、そうだな、そう思っていいだろう、うん。\n城は焼け落ちているから、城下のどこかにおるな。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "...Hm, well, yes. You could see it that way, aye.\nThe castle's burned down, so he'll\nbe somewhere in the town below it.",
+   "status": "done"
   },
   {
    "id": "ME302_p3",
@@ -3480,8 +3480,8 @@
    ],
    "max_rows": 4,
    "jp": "「すぐ近くに来ていると！」",
-   "en": "",
-   "status": "untranslated"
+   "en": "You mean he's that close!?",
+   "status": "done"
   },
   {
    "id": "ME303_p0",
@@ -3500,8 +3500,8 @@
    ],
    "max_rows": 5,
    "jp": "「恐ろしい…」",
-   "en": "",
-   "status": "untranslated"
+   "en": "How terrifying...",
+   "status": "done"
   },
   {
    "id": "ME303_p1",
@@ -3520,8 +3520,8 @@
    ],
    "max_rows": 5,
    "jp": "「いや、弱気ではいかん！今こそ我らの国を取り戻すのだ。行って…お願いするのだ。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "No, we can't lose heart! Now is\nthe time to take back our country!\nWe'll go to him and... beg him for it.",
+   "status": "done"
   },
   {
    "id": "ME303_p2",
@@ -3540,8 +3540,8 @@
    ],
    "max_rows": 5,
    "jp": "「会いたいなら自分で探すことだ。ワシは知らぬ。勝手にせい。\n…警備兵の話でも盗み聞きする事じゃ。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "If you want to meet him, find him yourselves.\nIt's no business of mine. Suit yourselves, eh?\n...But the guards do talk, you\nsee. A little eavesdropping, now...",
+   "status": "done"
   },
   {
    "id": "ME304_p0",
@@ -3560,8 +3560,8 @@
    ],
    "max_rows": 5,
    "jp": "「テクトリは神殿の東におられる。そこまでは四重の門があるから、攻め込んで突入するしかない。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "The Tecuhtli is to the east of the temple.\nThere are four gates on the way, so all\nwe can do is attack and break through.",
+   "status": "done"
   },
   {
    "id": "ME305_p0",
@@ -3580,8 +3580,8 @@
    ],
    "max_rows": 5,
    "jp": "「王はおられますか？」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Is His Majesty within?",
+   "status": "done"
   },
   {
    "id": "ME305_p1",
@@ -3600,8 +3600,8 @@
    ],
    "max_rows": 5,
    "jp": "「アストランの使者が参りました。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "We have come as envoys of Astran.",
+   "status": "done"
   },
   {
    "id": "ME305_p2",
@@ -3620,8 +3620,8 @@
    ],
    "max_rows": 5,
    "jp": "「…人の気配がない。\n引き払った後か？」",
-   "en": "",
-   "status": "untranslated"
+   "en": "...There's no sign of anyone.\nHave they already moved out?",
+   "status": "done"
   },
   {
    "id": "ME306_p0",
@@ -3640,8 +3640,8 @@
    ],
    "max_rows": 5,
    "jp": "「おい、狙われてるのはお前達か？\n統王の暗殺部隊が動いていると聞いたが、まさかな。\n奴等に狙われたら終わりだぞ。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hey, are you the ones they're after?\nI heard the High King's assassins\nwere on the move, but surely not...\nOnce they're after you, you're done for.",
+   "status": "done"
   },
   {
    "id": "ME307_p0",
@@ -3660,8 +3660,8 @@
    ],
    "max_rows": 5,
    "jp": "なにが？",
-   "en": "",
-   "status": "untranslated"
+   "en": "What do you mean?",
+   "status": "done"
   },
   {
    "id": "ME307_p1",
@@ -3680,8 +3680,8 @@
    ],
    "max_rows": 5,
    "jp": "流れ者の仲間だろう？\n同じ身なりをした者が捕まっていたぞ。\n収容所に行けば会うことになるだろうがな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "You're with those drifters, right?\nSome people dressed just like you got caught.\nGo to the prison camp and I guess you'll meet 'em.",
+   "status": "done"
   },
   {
    "id": "ME307_p2",
@@ -3700,8 +3700,8 @@
    ],
    "max_rows": 5,
    "jp": "どこだ！それは？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Where!? Where is it?",
+   "status": "done"
   },
   {
    "id": "ME307_p3",
@@ -3720,8 +3720,8 @@
    ],
    "max_rows": 4,
    "jp": "なんだ。\nそんな物そこらじゅうにあるじゃないか。\n探せばすぐに見つかるが…",
-   "en": "",
-   "status": "untranslated"
+   "en": "What, that?\nThere's camps like that all over the place.\nLook around and you'll find one soon enough...",
+   "status": "done"
   },
   {
    "id": "ME308_p0",
@@ -3740,8 +3740,8 @@
    ],
    "max_rows": 5,
    "jp": "この都市は難攻不落。\nかつていくども攻められたが一回も落ちたことはなかった。",
-   "en": "",
-   "status": "untranslated"
+   "en": "This city's impregnable.\nIt was attacked time and again,\nbut it had never once fallen.",
+   "status": "done"
   },
   {
    "id": "ME308_p1",
@@ -3760,8 +3760,8 @@
    ],
    "max_rows": 5,
    "jp": "最もはげしかったのが１５０年前のタフムーラス軍との戦いだったときく。\n攻城戦は半年も続いたが、それでも持ちこたえたそうだ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "The worst was the battle with the army\nof Tahmuras, 150 years ago, or so I hear.\nThe siege went on for half a year,\nand they say the city still held out.",
+   "status": "done"
   },
   {
    "id": "ME308_p2",
@@ -3780,8 +3780,8 @@
    ],
    "max_rows": 5,
    "jp": "光の使者をなのるふとどきの軍は、その忌まわしき魔導の力、金をあがめる性悪な…",
-   "en": "",
-   "status": "untranslated"
+   "en": "An outrageous army, calling themselves\nenvoys of the light. With their hateful\nsorcery, and their wicked worship of gold...",
+   "status": "done"
   },
   {
    "id": "ME308_p3",
@@ -3800,8 +3800,8 @@
    ],
    "max_rows": 4,
    "jp": "…なんかお前達に似てないか？\nまあいい。\n…サマンガーンが１日で落ちるとは…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "...Hey, don't they sound kind of like you?\nWell, whatever.\n...To think Samangan would fall in a single day...",
+   "status": "done"
   },
   {
    "id": "ME309_p0",
@@ -3820,8 +3820,8 @@
    ],
    "max_rows": 5,
    "jp": "なんだ？\nお前達も宝探しか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "What's this?\nAre you hunting for treasure, too?",
+   "status": "done"
   },
   {
    "id": "ME309_p1",
@@ -3840,8 +3840,8 @@
    ],
    "max_rows": 5,
    "jp": "それならこの辺には何もないぞ。\n前に店がたくさんあった所だから、まっさきにあらされちまった。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Then there's nothing for you around here.\nThere used to be a lot of shops,\nso it got looted first of all.",
+   "status": "done"
   },
   {
    "id": "ME309_p2",
@@ -3860,8 +3860,8 @@
    ],
    "max_rows": 5,
    "jp": "もうすこし早く来るんだったな。\nそうすればすごいお宝が見つかったのに。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Should've come here a little sooner myself.\nThen I'd have found some amazing treasure.",
+   "status": "done"
   },
   {
    "id": "ME309_p3",
@@ -3880,8 +3880,8 @@
    ],
    "max_rows": 4,
    "jp": "伝説の宝玉とかな…",
-   "en": "",
-   "status": "untranslated"
+   "en": "Like the legendary jewel...",
+   "status": "done"
   },
   {
    "id": "ME310_p0",
@@ -3900,8 +3900,8 @@
    ],
    "max_rows": 5,
    "jp": "あーあ、攻められちまったな。\nこうもあっさりとおちるとは、サマンガーンもいいかせぎ場所じゃないって事よ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ahh, they got us good.\nIf it falls this easy, then I guess Samangan's\nno great place to make a living, either.",
+   "status": "done"
   },
   {
    "id": "ME310_p1",
@@ -3920,8 +3920,8 @@
    ],
    "max_rows": 5,
    "jp": "この頃、周りにどっかから来た無法者が住み着いていてさ、何かやばいと思ってたんだ。\nあいつらも追われて流されてきたんだろうよ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Lately these outlaws came in from\nsomewhere and settled all around\nhere. I figured something bad was up.\nI bet they got chased out and drifted here, too.",
+   "status": "done"
   },
   {
    "id": "ME310_p2",
@@ -3940,8 +3940,8 @@
    ],
    "max_rows": 5,
    "jp": "おれらも追い出されたら、どこかの国に流れていくしかないな。\nいや、早いとこ仲間をつのって出ていった方がいいかな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "If we get kicked out too, we'll just\nhave to drift off to some other country.\nNo, maybe we'd better round up\nsome friends and get out early.",
+   "status": "done"
   },
   {
    "id": "ME310_p3",
@@ -3960,8 +3960,8 @@
    ],
    "max_rows": 4,
    "jp": "とりあえず近くの村をおそってとっちまおう。\nお前らもうまくやれよ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "For now, we'll hit a village nearby and take it over.\nGood luck to you lot, too.",
+   "status": "done"
   },
   {
    "id": "ME401_p0",
@@ -3980,8 +3980,8 @@
    ],
    "max_rows": 5,
    "jp": "つれて参りました。妖しき技を持つ者どもです",
-   "en": "",
-   "status": "untranslated"
+   "en": "I have brought them, sire. These\nare the ones with the uncanny arts.",
+   "status": "done"
   },
   {
    "id": "ME401_p1",
@@ -4000,8 +4000,8 @@
    ],
    "max_rows": 5,
    "jp": "ずいぶんと暴れたらしいな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I hear you raised some serious hell.",
+   "status": "done"
   },
   {
    "id": "ME401_p2",
@@ -4020,8 +4020,8 @@
    ],
    "max_rows": 5,
    "jp": "お前達は何者だ？サマンガーンの者か？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Who the hell are you? You from Samangan?",
+   "status": "done"
   },
   {
    "id": "ME401_p3",
@@ -4040,8 +4040,8 @@
    ],
    "max_rows": 4,
    "jp": "アストランと言う所から来たという話です。",
-   "en": "",
-   "status": "untranslated"
+   "en": "They say they come from a place called Astran.",
+   "status": "done"
   },
   {
    "id": "ME402_p0",
@@ -4060,8 +4060,8 @@
    ],
    "max_rows": 5,
    "jp": "は？何だ？　そんな地名あったか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Huh? What the hell? Is there\neven a place called that?",
+   "status": "done"
   },
   {
    "id": "ME402_p1",
@@ -4080,8 +4080,8 @@
    ],
    "max_rows": 5,
    "jp": "ミクトランという軍隊に国を追われ、そこの王に会うためにここまで来たといっていますが、その地名はタフムーラスの神話の物です。",
-   "en": "",
-   "status": "untranslated"
+   "en": "They claim that an army called Mictlan\ndrove them from their country, and that\nthey came here to meet its king. But those\nnames are from the myths of Tahmuras.",
+   "status": "done"
   },
   {
    "id": "ME402_p2",
@@ -4100,8 +4100,8 @@
    ],
    "max_rows": 5,
    "jp": "この者どもは我々を混乱させようとしているテロリストか、そうでなければただの変わり者。\nいずれにしても処刑するのが適切かと。",
-   "en": "",
-   "status": "untranslated"
+   "en": "They are either terrorists out to\nconfuse us, or else mere eccentrics.\nIn either case, I believe execution would be fitting.",
+   "status": "done"
   },
   {
    "id": "ME402_p3",
@@ -4120,8 +4120,8 @@
    ],
    "max_rows": 4,
    "jp": "…そうだな。……？？？、アストラン？",
-   "en": "",
-   "status": "untranslated"
+   "en": "...Yeah, I guess. ......??? Astran?",
+   "status": "done"
   },
   {
    "id": "ME403_p0",
@@ -4140,8 +4140,8 @@
    ],
    "max_rows": 5,
    "jp": "ああ、あの太陽をめぐって戦うというあれか。\nそんなバカなうそつくか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Oh, that thing where they fight over the sun.\nWho'd tell a lie that stupid?",
+   "status": "done"
   },
   {
    "id": "ME403_p1",
@@ -4160,8 +4160,8 @@
    ],
    "max_rows": 5,
    "jp": "…この妙な雰囲気は、ほんきだぞ。」",
-   "en": "",
-   "status": "untranslated"
+   "en": "...There's something weird about\nthis bunch. They really mean it.",
+   "status": "done"
   },
   {
    "id": "ME403_p2",
@@ -4180,8 +4180,8 @@
    ],
    "max_rows": 5,
    "jp": "あっちの方からの難民でしょうか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Could they be refugees from that region?",
+   "status": "done"
   },
   {
    "id": "ME403_p3",
@@ -4200,8 +4200,8 @@
    ],
    "max_rows": 4,
    "jp": "おそらくな。しかし、魔法を使うとはすごい。\n大したもんだ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Probably. But using magic, now that's something.\nI'm impressed.",
+   "status": "done"
   },
   {
    "id": "ME404_p0",
@@ -4220,8 +4220,8 @@
    ],
    "max_rows": 5,
    "jp": "同じ技を持つ者がこの仲間に多くいるようです",
-   "en": "",
-   "status": "untranslated"
+   "en": "It seems that many of their\ncompanions have the same arts.",
+   "status": "done"
   },
   {
    "id": "ME404_p1",
@@ -4240,8 +4240,8 @@
    ],
    "max_rows": 5,
    "jp": "危険ではあります。",
-   "en": "",
-   "status": "untranslated"
+   "en": "They are dangerous, to be sure.",
+   "status": "done"
   },
   {
    "id": "ME404_p2",
@@ -4260,8 +4260,8 @@
    ],
    "max_rows": 5,
    "jp": "おい、よく聞けよ。俺の名はザッハーク。蛇王と呼ばれている。\n今このあたりの国を回って統合しているのだが思うようにいかぬ",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hey, listen up. My name's Zahhak.\nThey call me the Serpent King.\nI'm going around the countries in these parts and\nunifying 'em, but it's not going the way I want.",
+   "status": "done"
   },
   {
    "id": "ME404_p3",
@@ -4280,8 +4280,8 @@
    ],
    "max_rows": 4,
    "jp": "辺境の者もなかなか手強い。\n東方のトゥラーンにもなかなか攻めこめんのだ",
-   "en": "",
-   "status": "untranslated"
+   "en": "These frontier folk are damn tough.\nI can't even get a good attack\nin on Turan, over in the east.",
+   "status": "done"
   },
   {
    "id": "ME405_p0",
@@ -4300,8 +4300,8 @@
    ],
    "max_rows": 5,
    "jp": "おれはこいつに勝ちたいんだよ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Their king's the guy I want to beat.",
+   "status": "done"
   },
   {
    "id": "ME405_p1",
@@ -4320,8 +4320,8 @@
    ],
    "max_rows": 5,
    "jp": "こんなやつらに俺らの国をとられたらくやしいだろう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "You'd hate it too, wouldn't you, if a\nbunch like that took our countries?",
+   "status": "done"
   },
   {
    "id": "ME405_p2",
@@ -4340,8 +4340,8 @@
    ],
    "max_rows": 5,
    "jp": "…手は早急にうたねばならん。\n　ついてこい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "...We've got to make our move, and fast.\nCome with me.",
+   "status": "done"
   },
   {
    "id": "ME406_p0",
@@ -4360,8 +4360,8 @@
    ],
    "max_rows": 5,
    "jp": "久しぶりだな！\nアフラーなんたらよ\nもう帰っちまったと思ったぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Long time no see!\nAfra-something-or-other!\nI figured you'd have gone home by now!",
+   "status": "done"
   },
   {
    "id": "ME406_p1",
@@ -4380,8 +4380,8 @@
    ],
    "max_rows": 5,
    "jp": "ふん。\n異境の者どもよく聞けい！\n我は草原の王アフラースィヤフ。\n我にしたがう者は直ちに参じるがよい。\n刃向かう者はグリフィンのエサにしてくれる！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hmph.\nHear me well, you people of foreign lands!\nI am Afrasiab, King of the Steppe.\nLet all who would follow me come forth at once.\nAll who oppose me shall be fed to my griffins!",
+   "status": "done"
   },
   {
    "id": "ME406_p2",
@@ -4400,8 +4400,8 @@
    ],
    "max_rows": 5,
    "jp": "いいぞ！バカ王\n今日こそ俺の子分にいれてやる！\nだからさっさと降伏しちまえ\nむだに消耗させんな\nこのウマ野郎！",
-   "en": "",
-   "status": "untranslated"
+   "en": "That's the spirit, you idiot king!\nToday's the day I make you my henchman!\nSo hurry up and surrender already.\nDon't make me waste my men, you horse's ass!",
+   "status": "done"
   },
   {
    "id": "ME406_p3",
@@ -4420,8 +4420,8 @@
    ],
    "max_rows": 4,
    "jp": "キサマのやじなど何ともおもわん。\n者どもみよ！あの身なりを！\n洗面ガメをかぶっておるぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Your jeers mean nothing whatsoever to me.\nLook, my men! See how they are dressed!\nThey are wearing washbasins on their heads!",
+   "status": "done"
   },
   {
    "id": "ME407_p0",
@@ -4440,8 +4440,8 @@
    ],
    "max_rows": 5,
    "jp": "おい、そこの！\nお前達はハスの連中の仲間だろ！\nおとなしくさがっておれ！\nやられちまうぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hey, you there!\nYou are with that lotus bunch, are you not!\nKeep quiet and stay back!\nYou will get yourselves killed!",
+   "status": "done"
   },
   {
    "id": "ME407_p1",
@@ -4460,8 +4460,8 @@
    ],
    "max_rows": 5,
    "jp": "おう！\nあすとらんのはた！\nひさしぶり",
-   "en": "",
-   "status": "untranslated"
+   "en": "Oh!\nFlag of... As-tran!\nLong time!",
+   "status": "done"
   },
   {
    "id": "ME407_p2",
@@ -4480,8 +4480,8 @@
    ],
    "max_rows": 5,
    "jp": "お？お前達、\nイナカモノがなにしてんだよ！\n仕事のじゃますんなよ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Huh? Hey, you.\nWhat are you bumpkins doing here!\nDon't get in the way of our work.",
+   "status": "done"
   },
   {
    "id": "ME407_p3",
@@ -4500,8 +4500,8 @@
    ],
    "max_rows": 4,
    "jp": "あれ、\nお前達もいたのか！\n戦なんだぞ！\nみんな出かせぎに来とってからに…",
-   "en": "",
-   "status": "untranslated"
+   "en": "Oh, you lot are here too!\nThere's a war on, you know!\nAnd here you all come, out to earn a bit o' coin...",
+   "status": "done"
   },
   {
    "id": "ME408_p0",
@@ -4520,8 +4520,8 @@
    ],
    "max_rows": 5,
    "jp": "従軍書記のサーラティと申します。\n以後よろしく。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I am Sarathi, the army's chronicler.\nPleased to make your acquaintance.",
+   "status": "done"
   },
   {
    "id": "ME408_p1",
@@ -4540,8 +4540,8 @@
    ],
    "max_rows": 5,
    "jp": "あなた方は、どこの出身ですか？\nその格好、なまり、エンブレムも北方の人の物によくにていますな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Where do you all come from?\nYour dress, your accent and your emblem are\nall very like those of the northern people.",
+   "status": "done"
   },
   {
    "id": "ME408_p2",
@@ -4560,8 +4560,8 @@
    ],
    "max_rows": 5,
    "jp": "植物のエンブレムは北の辺境にある小さな国々の物のようですし、戦い方までそっくりです。\nしかも、時代をかんじるというか…、\nお古いというか…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "A plant for an emblem is the custom of the\nsmall countries on the northern frontier, and\neven your way of fighting is just like theirs.\nWhat's more, there is something of another age\nabout you. Something, well, antiquated...",
+   "status": "done"
   },
   {
    "id": "ME408_p3",
@@ -4580,8 +4580,8 @@
    ],
    "max_rows": 4,
    "jp": "、失礼。\n私の史書では、１５０年前に攻め込んできた\n北方の民のことが書かれています。\nあなた方はその時の民に似ているようですな…",
-   "en": "",
-   "status": "untranslated"
+   "en": "Oh, forgive me.\nMy histories tell of a people from the\nnorth who invaded 150 years ago.\nYou seem to resemble the people of that time...",
+   "status": "done"
   },
   {
    "id": "ME409_p0",
@@ -4600,8 +4600,8 @@
    ],
    "max_rows": 5,
    "jp": "！お前達は、アストランの子ではないのか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "! Are you not children of Astran?",
+   "status": "done"
   },
   {
    "id": "ME409_p1",
@@ -4620,8 +4620,8 @@
    ],
    "max_rows": 5,
    "jp": "ああ、司祭様か！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Oh! High Priestess, is it you!?",
+   "status": "done"
   },
   {
    "id": "ME409_p2",
@@ -4640,8 +4640,8 @@
    ],
    "max_rows": 5,
    "jp": "ミクトランにしたがって戦っておる。\nお前達はぶじに逃げおおせたのかや？",
-   "en": "",
-   "status": "untranslated"
+   "en": "I fight in obedience to Mictlan.\nDid you all make your escape unharmed?",
+   "status": "done"
   },
   {
    "id": "ME409_p3",
@@ -4660,8 +4660,8 @@
    ],
    "max_rows": 4,
    "jp": "…はい。サマンガーンにおりました。\n姫さま、世の中は大きくありました。\nミクトランも、アストランも……",
-   "en": "",
-   "status": "untranslated"
+   "en": "...Yes. We were in Samangan.\nPrincess, the world was so very large.\nMictlan, and Astran too...",
+   "status": "done"
   },
   {
    "id": "ME410_p0",
@@ -4680,8 +4680,8 @@
    ],
    "max_rows": 5,
    "jp": "…私たちは、大きな流れの中にあります。",
-   "en": "",
-   "status": "untranslated"
+   "en": "...We are caught up in a great current.",
+   "status": "done"
   },
   {
    "id": "ME410_p1",
@@ -4700,8 +4700,8 @@
    ],
    "max_rows": 5,
    "jp": "大きな、避けられない、戦いの中にあります。\nこの戦いは、早くけりをつけなくてはなりません。",
-   "en": "",
-   "status": "untranslated"
+   "en": "We are in the midst of a great\nbattle that cannot be avoided.\nWe must bring this battle to an end, and soon.",
+   "status": "done"
   },
   {
    "id": "ME410_p2",
@@ -4720,8 +4720,8 @@
    ],
    "max_rows": 5,
    "jp": "どちらかの王が倒れれば終わります。\nその後は北方の国々に備えなくては。\n私たちといっしょに戦いましょう！",
-   "en": "",
-   "status": "untranslated"
+   "en": "It will end when one of the two kings falls.\nAfter that, we must prepare\nfor the countries of the north.\nPlease, fight together with us!",
+   "status": "done"
   },
   {
    "id": "ME410_p3",
@@ -4740,8 +4740,8 @@
    ],
    "max_rows": 4,
    "jp": "…わからぬ。\nミクトランに倒されて世界は闇に\n落ちたのじゃ…",
-   "en": "",
-   "status": "untranslated"
+   "en": "...I do not understand.\nMictlan struck us down, and the world\nfell into darkness...",
+   "status": "done"
   },
   {
    "id": "ME501_p0",
@@ -4760,8 +4760,8 @@
    ],
    "max_rows": 5,
    "jp": "ご免！　タフムーラス軍将　フラワグと申す。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Pardon the intrusion! I am Fravag,\na general of the army of Tahmuras.",
+   "status": "done"
   },
   {
    "id": "ME501_p1",
@@ -4780,8 +4780,8 @@
    ],
    "max_rows": 5,
    "jp": "！",
-   "en": "",
-   "status": "untranslated"
+   "en": "!",
+   "status": "done"
   },
   {
    "id": "ME501_p2",
@@ -4800,8 +4800,8 @@
    ],
    "max_rows": 5,
    "jp": "敵将が一人で！何の用だ！？",
-   "en": "",
-   "status": "untranslated"
+   "en": "An enemy general, all alone! What do you want!?",
+   "status": "done"
   },
   {
    "id": "ME501_p3",
@@ -4820,8 +4820,8 @@
    ],
    "max_rows": 4,
    "jp": "…昼間あなた方の軍旗を見た。紅蓮華の紋章はわが家に古くより伝わる物。なぜあなた方が同じ物を持っているのかな？",
-   "en": "",
-   "status": "untranslated"
+   "en": "...I saw your war banner earlier today.\nThe red lotus crest has been handed\ndown in my family since ancient times.\nWhy is it that you bear the same one?",
+   "status": "done"
   },
   {
    "id": "ME502_p0",
@@ -4840,8 +4840,8 @@
    ],
    "max_rows": 5,
    "jp": "パードマの紋章はアストランの印。\n国を失えど、この旗の元に一致して戦うのが\n我らの誇り。",
-   "en": "",
-   "status": "untranslated"
+   "en": "The crest of Pardma is the mark of Astran.\nThough we have lost our country, to fight as one\nunder this banner is our pride.",
+   "status": "done"
   },
   {
    "id": "ME502_p1",
@@ -4860,8 +4860,8 @@
    ],
    "max_rows": 5,
    "jp": "……その古い名は我々の地方に伝わる民話の物\nあなた方が知っているはずの無いことだが…",
-   "en": "",
-   "status": "untranslated"
+   "en": "......That old name comes from\na folktale told in our region.\nThere is no way that you could know it...",
+   "status": "done"
   },
   {
    "id": "ME502_p2",
@@ -4880,8 +4880,8 @@
    ],
    "max_rows": 5,
    "jp": "少し私の話を聞いて欲しい。\n私の家は元々カーブルの地を治める領主だった\n五代前の主人がスィヤーマクという。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I would like you to hear my story.\nMy family were once the lords\nwho ruled the land of Kabul.\nThe head of the house five generations\nago was named Siyamak.",
+   "status": "done"
   },
   {
    "id": "ME502_p3",
@@ -4900,8 +4900,8 @@
    ],
    "max_rows": 4,
    "jp": "戦に敗れて戦死し、それで家は廃された。\nが、落ち延びて国を興したという伝説がある。\nもちろんおとぎ話だと思っていたよ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "He was beaten in war and killed, and so the\nhouse was abolished. But there is a legend\nthat he escaped and founded a country.\nOf course, I always took it for a fairy tale.",
+   "status": "done"
   },
   {
    "id": "ME503_p0",
@@ -4920,8 +4920,8 @@
    ],
    "max_rows": 5,
    "jp": "…その旗を見たときは驚いたよ。まさか自分の紋章が敵の一小隊にひらめいているとは。",
-   "en": "",
-   "status": "untranslated"
+   "en": "...I was astonished when I saw that banner.\nTo think that my own crest would be\nflying over one small unit of the enemy.",
+   "status": "done"
   },
   {
    "id": "ME503_p1",
@@ -4940,8 +4940,8 @@
    ],
    "max_rows": 5,
    "jp": "うれしいような複雑な気分だ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I am glad, in a way, and yet my feelings are mixed.",
+   "status": "done"
   },
   {
    "id": "ME503_p2",
@@ -4960,8 +4960,8 @@
    ],
    "max_rows": 5,
    "jp": "…本当の話？",
-   "en": "",
-   "status": "untranslated"
+   "en": "...Is that a true story?",
+   "status": "done"
   },
   {
    "id": "ME503_p3",
@@ -4980,8 +4980,8 @@
    ],
    "max_rows": 4,
    "jp": "アストランは昔、いづこから降臨した英雄神と聞いている。\nそのような俗の者の言い伝えなのだろうか…",
-   "en": "",
-   "status": "untranslated"
+   "en": "We were taught that Astran was a hero god, who\ndescended long ago from some unknown place.\nCould that be no more than a tale\ntold among common folk...?",
+   "status": "done"
   },
   {
    "id": "ME504_p0",
@@ -5000,8 +5000,8 @@
    ],
    "max_rows": 5,
    "jp": "その民話は詩人の作だ。人気があるからいまだに伝わっているが、作者も分かっている。",
-   "en": "",
-   "status": "untranslated"
+   "en": "The tale of Astran is the work of a\npoet. It is popular, so it is still told\ntoday, but we even know who wrote it.",
+   "status": "done"
   },
   {
    "id": "ME504_p1",
@@ -5020,8 +5020,8 @@
    ],
    "max_rows": 5,
    "jp": "ご先祖はその民話を持って流れていったのだろうか…",
-   "en": "",
-   "status": "untranslated"
+   "en": "I wonder if my ancestor drifted to\nyour land, carrying that tale with him...",
+   "status": "done"
   },
   {
    "id": "ME505_p0",
@@ -5040,8 +5040,8 @@
    ],
    "max_rows": 5,
    "jp": "まずい！囲まれている！\n…あんなのが５つも６つも同時に動いてるぞ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "This is bad! We're surrounded!\n...Five or six of those things\nare moving at the same time.",
+   "status": "done"
   },
   {
    "id": "ME505_p1",
@@ -5060,8 +5060,8 @@
    ],
    "max_rows": 5,
    "jp": "動けんなあ。\nあいつら気配をわざと感じさせながら近づいて来るぞ。\nまたやられて終わりか。\nこんなのばっかしだな…",
-   "en": "",
-   "status": "untranslated"
+   "en": "We can't move.\nThey're letting us sense them\non purpose as they close in.\nSo we get beaten again, and that's that?\nIt's always the same with us...",
+   "status": "done"
   },
   {
    "id": "ME505_p2",
@@ -5080,8 +5080,8 @@
    ],
    "max_rows": 5,
    "jp": "ふふふ\nご苦労。私を甘く見てもらっては困るな。\nいっしょに来てもらおう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Heh heh heh.\nWell done. But I'd thank you\nnot to underestimate me.\nYou will come with me.",
+   "status": "done"
   },
   {
    "id": "ME505_p3",
@@ -5100,8 +5100,8 @@
    ],
    "max_rows": 4,
    "jp": "…あ〜あ\n　やっぱり捕まりよった。\n　知らぬぞ",
-   "en": "",
-   "status": "untranslated"
+   "en": "...Ohh, dear.\nSo you went and got caught after all, eh?\nWell, it's no concern of mine.",
+   "status": "done"
   },
   {
    "id": "ME506_p0",
@@ -5120,8 +5120,8 @@
    ],
    "max_rows": 5,
    "jp": "我は光の使者タフムーラスの子\n賢聖王ジャムシードである！\n我はこの地に真の正義と法をもたらさん。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I am the envoy of the light, child of Tahmuras,\nthe Holy Sage-King Jamshid!\nI shall bring true justice and law to this land.",
+   "status": "done"
   },
   {
    "id": "ME506_p1",
@@ -5140,8 +5140,8 @@
    ],
    "max_rows": 5,
    "jp": "我が王、あの者どもをごらんあれ！\n光を知らぬ者どもです。\nこの未開の地に文明を！",
-   "en": "",
-   "status": "untranslated"
+   "en": "My king, behold those wretches!\nThey know nothing of the light.\nBring civilization to this savage land!",
+   "status": "done"
   },
   {
    "id": "ME506_p2",
@@ -5160,8 +5160,8 @@
    ],
    "max_rows": 5,
    "jp": "長年我らを悩ませ続けた盗賊集団を今日こそ討ちとり、世界の平和を勝ち取りましょう！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Today, at last, let us strike down the band\nof thieves that has plagued us for so\nmany years, and win peace for the world!",
+   "status": "done"
   },
   {
    "id": "ME506_p3",
@@ -5180,8 +5180,8 @@
    ],
    "max_rows": 4,
    "jp": "サマンガーンの者どもは皆殺しです！",
-   "en": "",
-   "status": "untranslated"
+   "en": "We shall slaughter every last\none of that Samangan rabble!",
+   "status": "done"
   },
   {
    "id": "ME507_p0",
@@ -5200,8 +5200,8 @@
    ],
    "max_rows": 5,
    "jp": "みなのもの、よく聞けい！\nあれが正義の名の下に侵略をつづける\nタフムーラスの子孫どもだ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hear me well, all of you!\nThose are the descendants of Tahmuras,\nwho keep invading in the name of justice!",
+   "status": "done"
   },
   {
    "id": "ME507_p1",
@@ -5220,8 +5220,8 @@
    ],
    "max_rows": 5,
    "jp": "我らが祖先のうらみ、今こそはらすがよい！\nサマンガーンにて再びタフムーラスを討ち破るのだ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Now is the time to avenge our ancestors!\nHere in Samangan, we'll crush Tahmuras once again!",
+   "status": "done"
   },
   {
    "id": "ME507_p2",
@@ -5240,8 +5240,8 @@
    ],
    "max_rows": 5,
    "jp": "おや、何かいってるぞ？\n何いってんだかわかんねーよ。\n我らの発音にあわせろよ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Huh? Are they yapping about something?\nCan't make out a damn word of it.\nLearn to talk like us, will ya!",
+   "status": "done"
   },
   {
    "id": "ME507_p3",
@@ -5260,8 +5260,8 @@
    ],
    "max_rows": 4,
    "jp": "我々のような有能な者が勝ち、歴史を作るのだ\n\nかかれ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "It is capable people like us who\nwin, and who make history!\nAttack!",
+   "status": "done"
   },
   {
    "id": "ME508_p0",
@@ -5280,8 +5280,8 @@
    ],
    "max_rows": 5,
    "jp": "我々と共に！\n我らはアストランの戦士ではありませんか。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Come with us!\nAre we not warriors of Astran?",
+   "status": "done"
   },
   {
    "id": "ME508_p1",
@@ -5300,8 +5300,8 @@
    ],
    "max_rows": 5,
    "jp": "…お前はアストランの戦士なのですね？",
-   "en": "",
-   "status": "untranslated"
+   "en": "...You are a warrior of Astran, are you not?",
+   "status": "done"
   },
   {
    "id": "ME508_p2",
@@ -5320,8 +5320,8 @@
    ],
    "max_rows": 5,
    "jp": "そうです！\n我らと共に、…ミクトランと戦うのです！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Yes!\nStand with us... and fight Mictlan!",
+   "status": "done"
   }
  ]
 }

@@ -1,0 +1,18 @@
+{
+ "source": "PSX.EXE 800131F4 (cells) and 800135B4 (characters typed), 20 columns x 12 rows",
+ "note": "One string of 20 characters per row; a space is an empty key. Buttons Next, Back, OK, Undo (name_kbd_buttons_00-03) keep columns 9-10, 12-13, 15-16, 18-19 of the last row.",
+ "rows": [
+  "ABCDEFGHI abcdefghi ",
+  "JKLMNOPQR jklmnopqr ",
+  "STUVWXYZ  stuvwxyz  ",
+  "0123456789.,'-!?&:()",
+  "                    ",
+  "                    ",
+  "                    ",
+  "                    ",
+  "                    ",
+  "                    ",
+  "                    ",
+  "                    "
+ ]
+}

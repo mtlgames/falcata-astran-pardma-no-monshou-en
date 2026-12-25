@@ -1,0 +1,33 @@
+{
+ "note": "Where the game draws a name over a finished line: x in px from the start of the text, row from 0. For advice the build writes them into the header of each text (nine s16 at 800EEE1C, stride 0x50: force, char and item flags, then col,row of each; col = x / 12). For event_items they go into the code at 8002D3FC, 8002D404 and 8002D47C; for the informant see docs/re/text.md.",
+ "slots": {
+  "advice_003": {"force": [0, 1]},
+  "advice_004": {"force": [0, 1]},
+  "advice_005": {"force": [0, 1]},
+  "advice_006": {"char": [0, 1], "force": [24, 2]},
+  "advice_007": {"char": [0, 1], "force": [24, 2]},
+  "advice_008": {"char": [0, 1], "force": [24, 2]},
+  "advice_009": {"item": [0, 1], "force": [36, 2]},
+  "advice_010": {"item": [0, 1], "force": [36, 2]},
+  "advice_011": {"item": [0, 1], "force": [36, 2]},
+  "advice_012": {"char": [0, 1], "force": [24, 2]},
+  "advice_013": {"char": [0, 1]},
+  "advice_014": {"char": [0, 1]},
+  "advice_015": {"force": [0, 1]},
+  "advice_016": {"force": [0, 1]},
+  "advice_017": {"force": [0, 1]},
+  "advice_018": {"force": [0, 1]},
+  "advice_019": {"force": [0, 1]},
+  "advice_020": {"force": [0, 1]},
+  "advice_021": {"force": [0, 2]},
+  "advice_022": {"force": [0, 2]},
+  "advice_023": {"force": [0, 1]},
+  "event_items_000": {"force": [0, 0], "item": [38, 1]},
+  "event_items_003": {"force": [0, 0]},
+  "event_items_006": {"force": [0, 0]},
+  "event_items_009": {"force": [0, 0]},
+  "event_items_012": {"force": [0, 0]},
+  "informant_003": {"item": [0, 1]},
+  "informant_006": {"item": [0, 1]}
+ }
+}

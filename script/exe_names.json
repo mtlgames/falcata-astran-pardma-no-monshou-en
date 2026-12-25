@@ -20,8 +20,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "フワル　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hvar",
+   "status": "done"
   },
   {
    "id": "char_names_001",
@@ -34,8 +34,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "マーフ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mah",
+   "status": "done"
   },
   {
    "id": "char_names_002",
@@ -48,8 +48,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アータル　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Atar",
+   "status": "done"
   },
   {
    "id": "char_names_003",
@@ -62,8 +62,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ワータ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Vata",
+   "status": "done"
   },
   {
    "id": "char_names_004",
@@ -76,8 +76,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アシ　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ashi",
+   "status": "done"
   },
   {
    "id": "char_names_005",
@@ -90,8 +90,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アナーヒター　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Anahita",
+   "status": "done"
   },
   {
    "id": "char_names_006",
@@ -104,8 +104,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "サエーナ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Saena",
+   "status": "done"
   },
   {
    "id": "char_names_007",
@@ -118,8 +118,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ホーム　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hom",
+   "status": "done"
   },
   {
    "id": "char_names_008",
@@ -132,8 +132,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カラ　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kara",
+   "status": "done"
   },
   {
    "id": "char_names_009",
@@ -146,8 +146,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ワラ　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Vara",
+   "status": "done"
   },
   {
    "id": "char_names_010",
@@ -160,8 +160,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カマク　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kamak",
+   "status": "done"
   },
   {
    "id": "char_names_011",
@@ -174,8 +174,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ラクシュ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Rakhsh",
+   "status": "done"
   },
   {
    "id": "char_names_012",
@@ -188,8 +188,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ノウザル　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nowzar",
+   "status": "done"
   },
   {
    "id": "char_names_013",
@@ -202,8 +202,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ギーブ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Giv",
+   "status": "done"
   },
   {
    "id": "char_names_014",
@@ -216,8 +216,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "トゥース　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tus",
+   "status": "done"
   },
   {
    "id": "char_names_015",
@@ -230,8 +230,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ダスターン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Dastan",
+   "status": "done"
   },
   {
    "id": "char_names_016",
@@ -244,8 +244,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ターズ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Taz",
+   "status": "done"
   },
   {
    "id": "char_names_017",
@@ -258,8 +258,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ガンダルワ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Gandarewa",
+   "status": "done"
   },
   {
    "id": "char_names_018",
@@ -272,8 +272,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アカ・マナフ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Aka Manah",
+   "status": "done"
   },
   {
    "id": "char_names_019",
@@ -286,8 +286,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ドゥルジ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Druj",
+   "status": "done"
   },
   {
    "id": "char_names_020",
@@ -300,8 +300,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "タローマティ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Taromaiti",
+   "status": "done"
   },
   {
    "id": "char_names_021",
@@ -314,8 +314,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アハリマン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ahriman",
+   "status": "done"
   },
   {
    "id": "char_names_022",
@@ -328,8 +328,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ザッハーク　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zahhak",
+   "status": "done"
   },
   {
    "id": "char_names_023",
@@ -342,8 +342,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "マルダース　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mardas",
+   "status": "done"
   },
   {
    "id": "char_names_024",
@@ -356,8 +356,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アフラースィヤフ",
-   "en": "",
-   "status": "untranslated"
+   "en": "Afrasiab",
+   "status": "done"
   },
   {
    "id": "char_names_025",
@@ -370,8 +370,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ガルスィーワズ　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Garsivaz",
+   "status": "done"
   },
   {
    "id": "char_names_026",
@@ -384,8 +384,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ファランギース　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Farangis",
+   "status": "done"
   },
   {
    "id": "char_names_027",
@@ -398,8 +398,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ツァコル　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tzacol",
+   "status": "done"
   },
   {
    "id": "char_names_028",
@@ -412,8 +412,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ジャムシード　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Jamshid",
+   "status": "done"
   },
   {
    "id": "char_names_029",
@@ -426,8 +426,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "スラエータオナ　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Thraetaona",
+   "status": "done"
   },
   {
    "id": "char_names_030",
@@ -440,8 +440,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "マヌーチェフル　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Manuchehr",
+   "status": "done"
   },
   {
    "id": "char_names_031",
@@ -454,8 +454,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "サーム　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sam",
+   "status": "done"
   },
   {
    "id": "char_names_032",
@@ -468,8 +468,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ザール　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zal",
+   "status": "done"
   },
   {
    "id": "char_names_033",
@@ -482,8 +482,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アウシュダール　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Aushedar",
+   "status": "done"
   },
   {
    "id": "char_names_034",
@@ -496,8 +496,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "メヘラーブ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mehrab",
+   "status": "done"
   },
   {
    "id": "char_names_035",
@@ -510,8 +510,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "サルブ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sarv",
+   "status": "done"
   },
   {
    "id": "char_names_036",
@@ -524,8 +524,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カーヴェ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kaveh",
+   "status": "done"
   },
   {
    "id": "char_names_037",
@@ -538,8 +538,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "スピドゥル　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Spidur",
+   "status": "done"
   },
   {
    "id": "char_names_038",
@@ -552,8 +552,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "サルム　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Salm",
+   "status": "done"
   },
   {
    "id": "char_names_039",
@@ -566,8 +566,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "トゥール　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tur",
+   "status": "done"
   },
   {
    "id": "char_names_040",
@@ -580,8 +580,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "イーラジ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Iraj",
+   "status": "done"
   },
   {
    "id": "char_names_041",
@@ -594,8 +594,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カイ・コバード　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kay Kobad",
+   "status": "done"
   },
   {
    "id": "char_names_042",
@@ -608,8 +608,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カイ・カーウース",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kay Kavus",
+   "status": "done"
   },
   {
    "id": "char_names_043",
@@ -622,8 +622,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カイ・ホスロー　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kay Khosrow",
+   "status": "done"
   },
   {
    "id": "char_names_044",
@@ -636,8 +636,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "スリタ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Thrita",
+   "status": "done"
   },
   {
    "id": "char_names_045",
@@ -650,8 +650,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "クルサースパ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Keresaspa",
+   "status": "done"
   },
   {
    "id": "char_names_046",
@@ -664,8 +664,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ロスタム　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Rostam",
+   "status": "done"
   },
   {
    "id": "char_names_047",
@@ -678,8 +678,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "トラープ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Torap",
+   "status": "done"
   },
   {
    "id": "char_names_048",
@@ -692,8 +692,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ピーラーン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Piran",
+   "status": "done"
   },
   {
    "id": "char_names_049",
@@ -706,8 +706,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "パシャング　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Pashang",
+   "status": "done"
   },
   {
    "id": "char_names_050",
@@ -720,8 +720,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ウルワークシャヤ",
-   "en": "",
-   "status": "untranslated"
+   "en": "Urvakhshaya",
+   "status": "done"
   },
   {
    "id": "char_names_051",
@@ -734,8 +734,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ザム　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zam",
+   "status": "done"
   },
   {
    "id": "char_names_052",
@@ -748,8 +748,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "マシャヤグ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mashyag",
+   "status": "done"
   },
   {
    "id": "char_names_053",
@@ -762,8 +762,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "フーシャング　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hushang",
+   "status": "done"
   },
   {
    "id": "char_names_054",
@@ -776,8 +776,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カーブラ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kabra",
+   "status": "done"
   },
   {
    "id": "char_names_055",
@@ -790,8 +790,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "マーザン　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mazan",
+   "status": "done"
   },
   {
    "id": "char_names_056",
@@ -804,8 +804,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ハオマ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Haoma",
+   "status": "done"
   },
   {
    "id": "char_names_057",
@@ -818,8 +818,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ハリーファ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Khalifa",
+   "status": "done"
   },
   {
    "id": "char_names_058",
@@ -832,8 +832,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ヨーナム　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Yonam",
+   "status": "done"
   },
   {
    "id": "char_names_059",
@@ -846,8 +846,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ニハラート　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Niharat",
+   "status": "done"
   },
   {
    "id": "char_names_060",
@@ -860,8 +860,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アーマーン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Aman",
+   "status": "done"
   },
   {
    "id": "char_names_061",
@@ -874,8 +874,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "エトリン　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Etrin",
+   "status": "done"
   },
   {
    "id": "char_names_062",
@@ -888,8 +888,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ムルジャン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Murjan",
+   "status": "done"
   },
   {
    "id": "char_names_063",
@@ -902,8 +902,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アウマース　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Aumas",
+   "status": "done"
   },
   {
    "id": "char_names_064",
@@ -916,8 +916,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ハートマ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hatma",
+   "status": "done"
   },
   {
    "id": "char_names_065",
@@ -930,8 +930,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "サラフ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Salaf",
+   "status": "done"
   },
   {
    "id": "char_names_066",
@@ -944,8 +944,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アフアロム　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ahualom",
+   "status": "done"
   },
   {
    "id": "char_names_067",
@@ -958,8 +958,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アフル　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Aful",
+   "status": "done"
   },
   {
    "id": "char_names_068",
@@ -972,8 +972,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "エスラ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Esra",
+   "status": "done"
   },
   {
    "id": "char_names_069",
@@ -986,8 +986,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アスカール　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Askar",
+   "status": "done"
   },
   {
    "id": "char_names_070",
@@ -1000,8 +1000,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アムエル　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Amuel",
+   "status": "done"
   },
   {
    "id": "char_names_071",
@@ -1014,8 +1014,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カイナーク　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kainak",
+   "status": "done"
   },
   {
    "id": "char_names_072",
@@ -1028,8 +1028,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "イスヤート　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Isyat",
+   "status": "done"
   },
   {
    "id": "char_names_073",
@@ -1042,8 +1042,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アーナース　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Anas",
+   "status": "done"
   },
   {
    "id": "char_names_074",
@@ -1056,8 +1056,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カナントール　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanantor",
+   "status": "done"
   },
   {
    "id": "char_names_075",
@@ -1070,8 +1070,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カルフース　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kalfus",
+   "status": "done"
   },
   {
    "id": "char_names_076",
@@ -1084,8 +1084,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "コルタース　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kortas",
+   "status": "done"
   },
   {
    "id": "char_names_077",
@@ -1098,8 +1098,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ナルキースプ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Narkisp",
+   "status": "done"
   },
   {
    "id": "char_names_078",
@@ -1112,8 +1112,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ディヨース　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Diyos",
+   "status": "done"
   },
   {
    "id": "char_names_079",
@@ -1126,8 +1126,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ハダルサート　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hadarsat",
+   "status": "done"
   },
   {
    "id": "char_names_080",
@@ -1140,8 +1140,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ミトレネス　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mithrenes",
+   "status": "done"
   },
   {
    "id": "char_names_081",
@@ -1154,8 +1154,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "トラキール　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Trakir",
+   "status": "done"
   },
   {
    "id": "char_names_082",
@@ -1168,8 +1168,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アイキノ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Aikino",
+   "status": "done"
   },
   {
    "id": "char_names_083",
@@ -1182,8 +1182,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アイギル　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Aigil",
+   "status": "done"
   },
   {
    "id": "char_names_084",
@@ -1196,8 +1196,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "イザウル　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Izaur",
+   "status": "done"
   },
   {
    "id": "char_names_085",
@@ -1210,8 +1210,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アイセル　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Aisel",
+   "status": "done"
   },
   {
    "id": "char_names_086",
@@ -1224,8 +1224,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アイナー　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Einar",
+   "status": "done"
   },
   {
    "id": "char_names_087",
@@ -1238,8 +1238,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "イルパナス　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ilpanas",
+   "status": "done"
   },
   {
    "id": "char_names_088",
@@ -1252,8 +1252,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アル・バイ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Al-Bay",
+   "status": "done"
   },
   {
    "id": "char_names_089",
@@ -1266,8 +1266,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "エルアルブ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "El-Arb",
+   "status": "done"
   },
   {
    "id": "char_names_090",
@@ -1280,8 +1280,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ダッラ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Dalla",
+   "status": "done"
   },
   {
    "id": "char_names_091",
@@ -1294,8 +1294,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ディワール　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Diwar",
+   "status": "done"
   },
   {
    "id": "char_names_092",
@@ -1308,8 +1308,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "テデーレス　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tederes",
+   "status": "done"
   },
   {
    "id": "char_names_093",
@@ -1322,8 +1322,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "テムシェント　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Temouchent",
+   "status": "done"
   },
   {
    "id": "char_names_094",
@@ -1336,8 +1336,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ドラハム　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Draham",
+   "status": "done"
   },
   {
    "id": "char_names_095",
@@ -1350,8 +1350,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ハジュア　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hajua",
+   "status": "done"
   },
   {
    "id": "char_names_096",
@@ -1364,8 +1364,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アシュハ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ashuha",
+   "status": "done"
   },
   {
    "id": "char_names_097",
@@ -1378,8 +1378,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "マトハル　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mathar",
+   "status": "done"
   },
   {
    "id": "char_names_098",
@@ -1392,8 +1392,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ラスン　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Rasun",
+   "status": "done"
   },
   {
    "id": "char_names_099",
@@ -1406,8 +1406,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アヴァナク　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Avanak",
+   "status": "done"
   },
   {
    "id": "char_names_100",
@@ -1420,8 +1420,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ヴァルミヒラート",
-   "en": "",
-   "status": "untranslated"
+   "en": "Valmihirat",
+   "status": "done"
   },
   {
    "id": "char_names_101",
@@ -1434,8 +1434,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ケルテイン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kertein",
+   "status": "done"
   },
   {
    "id": "char_names_102",
@@ -1448,8 +1448,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "チェンバーズ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chambers",
+   "status": "done"
   },
   {
    "id": "char_names_103",
@@ -1462,8 +1462,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アーギーラ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Agila",
+   "status": "done"
   },
   {
    "id": "char_names_104",
@@ -1476,8 +1476,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アルムバート　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Armbart",
+   "status": "done"
   },
   {
    "id": "char_names_105",
@@ -1490,8 +1490,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "コオテペク　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Coatepec",
+   "status": "done"
   },
   {
    "id": "char_names_106",
@@ -1504,8 +1504,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "チルムバート　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chilmbart",
+   "status": "done"
   },
   {
    "id": "char_names_107",
@@ -1518,8 +1518,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "コーウォル　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kowol",
+   "status": "done"
   },
   {
    "id": "char_names_108",
@@ -1532,8 +1532,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ヌエヴァ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nueva",
+   "status": "done"
   },
   {
    "id": "char_names_109",
@@ -1546,8 +1546,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "エアハーナ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Erhana",
+   "status": "done"
   },
   {
    "id": "char_names_110",
@@ -1560,8 +1560,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ココナート　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Cocconato",
+   "status": "done"
   },
   {
    "id": "char_names_111",
@@ -1574,8 +1574,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "フリア　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Furia",
+   "status": "done"
   },
   {
    "id": "char_names_112",
@@ -1588,8 +1588,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "エスカロナ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Escalona",
+   "status": "done"
   },
   {
    "id": "char_names_113",
@@ -1602,8 +1602,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ジョーラム　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Joram",
+   "status": "done"
   },
   {
    "id": "char_names_114",
@@ -1616,8 +1616,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "チャムバ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chamba",
+   "status": "done"
   },
   {
    "id": "char_names_115",
@@ -1630,8 +1630,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "プリエタ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Prieta",
+   "status": "done"
   },
   {
    "id": "char_names_116",
@@ -1644,8 +1644,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "エルストン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Elston",
+   "status": "done"
   },
   {
    "id": "char_names_117",
@@ -1658,8 +1658,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ツァルカ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tsalka",
+   "status": "done"
   },
   {
    "id": "char_names_118",
@@ -1672,8 +1672,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "グアス　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Guas",
+   "status": "done"
   },
   {
    "id": "char_names_119",
@@ -1686,8 +1686,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "エトルーン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Etrun",
+   "status": "done"
   },
   {
    "id": "char_names_120",
@@ -1700,8 +1700,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "コルウィン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Corwin",
+   "status": "done"
   },
   {
    "id": "char_names_121",
@@ -1714,8 +1714,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ディアマンティノ",
-   "en": "",
-   "status": "untranslated"
+   "en": "Diamantino",
+   "status": "done"
   },
   {
    "id": "char_names_122",
@@ -1728,8 +1728,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "サーサラーン　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sasaran",
+   "status": "done"
   },
   {
    "id": "char_names_123",
@@ -1742,8 +1742,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "オーシーラ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Osira",
+   "status": "done"
   },
   {
    "id": "char_names_124",
@@ -1756,8 +1756,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "サインシャンド　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sainshand",
+   "status": "done"
   },
   {
    "id": "char_names_125",
@@ -1770,8 +1770,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ティアラコト　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tiarakot",
+   "status": "done"
   },
   {
    "id": "char_names_126",
@@ -1784,8 +1784,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アシハバート　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ashkhabad",
+   "status": "done"
   },
   {
    "id": "char_names_127",
@@ -1798,8 +1798,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "オーステッラート",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ostellato",
+   "status": "done"
   },
   {
    "id": "char_names_128",
@@ -1812,8 +1812,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "サヴァラー　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Savala",
+   "status": "done"
   },
   {
    "id": "char_names_129",
@@ -1826,8 +1826,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "テシオ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tesio",
+   "status": "done"
   },
   {
    "id": "char_names_130",
@@ -1840,8 +1840,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ガラパーヴァ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Garapava",
+   "status": "done"
   },
   {
    "id": "char_names_131",
@@ -1854,8 +1854,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "オフィラー　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ophira",
+   "status": "done"
   },
   {
    "id": "char_names_132",
@@ -1868,8 +1868,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "サーヴィル　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Savil",
+   "status": "done"
   },
   {
    "id": "char_names_133",
@@ -1882,8 +1882,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "テッツァオ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tezzao",
+   "status": "done"
   },
   {
    "id": "char_names_134",
@@ -1896,8 +1896,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ラルワース　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Lulworth",
+   "status": "done"
   },
   {
    "id": "char_names_135",
@@ -1910,8 +1910,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "サムシェード　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Samshed",
+   "status": "done"
   },
   {
    "id": "char_names_136",
@@ -1924,8 +1924,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "トイラーノ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Toirano",
+   "status": "done"
   },
   {
    "id": "char_names_137",
@@ -1938,8 +1938,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ドゥアルティーナ",
-   "en": "",
-   "status": "untranslated"
+   "en": "Duartina",
+   "status": "done"
   },
   {
    "id": "char_names_138",
@@ -1952,8 +1952,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "スピティ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Spiti",
+   "status": "done"
   },
   {
    "id": "char_names_139",
@@ -1966,8 +1966,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カアサパ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Caazapa",
+   "status": "done"
   },
   {
    "id": "char_names_140",
@@ -1980,8 +1980,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "サラスナ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sarasna",
+   "status": "done"
   },
   {
    "id": "char_names_141",
@@ -1994,8 +1994,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "イサルカーン　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Isalkhan",
+   "status": "done"
   },
   {
    "id": "char_names_142",
@@ -2008,8 +2008,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "スウヴェード　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Souved",
+   "status": "done"
   },
   {
    "id": "char_names_143",
@@ -2022,8 +2022,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カーイ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kai",
+   "status": "done"
   },
   {
    "id": "char_names_144",
@@ -2036,8 +2036,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ナジヴァラード　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nagyvarad",
+   "status": "done"
   },
   {
    "id": "char_names_145",
@@ -2050,8 +2050,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ファルネーセ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Farnese",
+   "status": "done"
   },
   {
    "id": "char_names_146",
@@ -2064,8 +2064,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カイバーン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kaiban",
+   "status": "done"
   },
   {
    "id": "char_names_147",
@@ -2078,8 +2078,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ナシュタールード",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nashtarud",
+   "status": "done"
   },
   {
    "id": "char_names_148",
@@ -2092,8 +2092,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ガエータ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Gaeta",
+   "status": "done"
   },
   {
    "id": "char_names_149",
@@ -2106,8 +2106,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "イーデール　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Edale",
+   "status": "done"
   },
   {
    "id": "char_names_150",
@@ -2120,8 +2120,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カーグレーブ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Cargrave",
+   "status": "done"
   },
   {
    "id": "char_names_151",
@@ -2134,8 +2134,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ナジルハート　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nazirhat",
+   "status": "done"
   },
   {
    "id": "char_names_152",
@@ -2148,8 +2148,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "イトラック　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Itrak",
+   "status": "done"
   },
   {
    "id": "char_names_153",
@@ -2162,8 +2162,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カザティコ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Casatico",
+   "status": "done"
   },
   {
    "id": "char_names_154",
@@ -2176,8 +2176,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "スティエンタ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Stienta",
+   "status": "done"
   },
   {
    "id": "char_names_155",
@@ -2190,8 +2190,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "イプサラ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ipsala",
+   "status": "done"
   },
   {
    "id": "char_names_156",
@@ -2204,8 +2204,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ボディラーマ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bodirama",
+   "status": "done"
   },
   {
    "id": "char_names_157",
@@ -2218,8 +2218,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アルハムザ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Alhamza",
+   "status": "done"
   },
   {
    "id": "char_names_158",
@@ -2232,8 +2232,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "キヴァト　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kivat",
+   "status": "done"
   },
   {
    "id": "char_names_159",
@@ -2246,8 +2246,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "セイティーヤ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Seitiya",
+   "status": "done"
   },
   {
    "id": "char_names_160",
@@ -2260,8 +2260,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "エルアミル　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "El-Amir",
+   "status": "done"
   },
   {
    "id": "char_names_161",
@@ -2274,8 +2274,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "キシャンガル　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kishangarh",
+   "status": "done"
   },
   {
    "id": "char_names_162",
@@ -2288,8 +2288,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "セイラン　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Seiran",
+   "status": "done"
   },
   {
    "id": "char_names_163",
@@ -2302,8 +2302,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "セトラース　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Setras",
+   "status": "done"
   },
   {
    "id": "char_names_164",
@@ -2316,8 +2316,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ノンヴァイラ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nonvaira",
+   "status": "done"
   },
   {
    "id": "char_names_165",
@@ -2330,8 +2330,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "イラプアト　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Irapuato",
+   "status": "done"
   },
   {
    "id": "char_names_166",
@@ -2344,8 +2344,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "キシュナハト　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kishnahat",
+   "status": "done"
   },
   {
    "id": "char_names_167",
@@ -2358,8 +2358,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "セレストゥン　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Celestun",
+   "status": "done"
   },
   {
    "id": "char_names_168",
@@ -2372,8 +2372,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "パースィオ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Pasio",
+   "status": "done"
   },
   {
    "id": "char_names_169",
@@ -2386,8 +2386,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "オーモル　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Omor",
+   "status": "done"
   },
   {
    "id": "char_names_170",
@@ -2400,8 +2400,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "キーラーン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kiran",
+   "status": "done"
   },
   {
    "id": "char_names_171",
@@ -2414,8 +2414,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ハヴァス　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Havas",
+   "status": "done"
   },
   {
    "id": "char_names_172",
@@ -2428,8 +2428,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "パヴァン　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Pavan",
+   "status": "done"
   },
   {
    "id": "char_names_173",
@@ -2442,8 +2442,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "クアド　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kuad",
+   "status": "done"
   },
   {
    "id": "char_names_174",
@@ -2456,8 +2456,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "エルクスターフ　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Elkstaff",
+   "status": "done"
   },
   {
    "id": "char_names_175",
@@ -2470,8 +2470,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ハザト　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hazat",
+   "status": "done"
   },
   {
    "id": "char_names_176",
@@ -2484,8 +2484,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ヴァーミア　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Vermia",
+   "status": "done"
   },
   {
    "id": "char_names_177",
@@ -2498,8 +2498,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "クヴァトラ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kvatra",
+   "status": "done"
   },
   {
    "id": "char_names_178",
@@ -2512,8 +2512,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "バーチャード　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Burchard",
+   "status": "done"
   },
   {
    "id": "char_names_179",
@@ -2526,8 +2526,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ルドワ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ludwa",
+   "status": "done"
   },
   {
    "id": "char_names_180",
@@ -2540,8 +2540,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "クジャラート　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Gujarat",
+   "status": "done"
   },
   {
    "id": "char_names_181",
@@ -2554,8 +2554,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ケマルパシャ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kemalpasha",
+   "status": "done"
   },
   {
    "id": "char_names_182",
@@ -2568,8 +2568,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "タジカバート　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tajikabad",
+   "status": "done"
   },
   {
    "id": "char_names_183",
@@ -2582,8 +2582,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ダナヴァーク　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Danavak",
+   "status": "done"
   },
   {
    "id": "char_names_184",
@@ -2596,8 +2596,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ナゾのジジィ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Odd Geezer",
+   "status": "done"
   },
   {
    "id": "char_names_185",
@@ -2610,8 +2610,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ターザグ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tazag",
+   "status": "done"
   },
   {
    "id": "char_names_186",
@@ -2624,8 +2624,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ナリーマーン　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nariman",
+   "status": "done"
   },
   {
    "id": "char_names_187",
@@ -2638,8 +2638,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ルーダーベ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Rudabeh",
+   "status": "done"
   },
   {
    "id": "char_names_188",
@@ -2652,8 +2652,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "スーダーベ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sudabeh",
+   "status": "done"
   },
   {
    "id": "char_names_189",
@@ -2666,8 +2666,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "オリシャナ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Orishana",
+   "status": "done"
   },
   {
    "id": "char_names_190",
@@ -2680,8 +2680,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "メグ　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Meg",
+   "status": "done"
   },
   {
    "id": "char_names_191",
@@ -2694,8 +2694,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アールマティ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Armaiti",
+   "status": "done"
   },
   {
    "id": "char_names_192",
@@ -2708,8 +2708,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "クシャスラ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Khshathra",
+   "status": "done"
   },
   {
    "id": "char_names_193",
@@ -2722,8 +2722,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ハルワタート　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Haurvatat",
+   "status": "done"
   },
   {
    "id": "char_names_194",
@@ -2736,8 +2736,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アムルタート　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ameretat",
+   "status": "done"
   },
   {
    "id": "char_names_195",
@@ -2750,8 +2750,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ナシャーグ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nashag",
+   "status": "done"
   },
   {
    "id": "char_names_196",
@@ -2764,8 +2764,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "マシュヤーナグ　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mashyanag",
+   "status": "done"
   },
   {
    "id": "char_names_197",
@@ -2778,8 +2778,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "フラワーギー　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fravagi",
+   "status": "done"
   },
   {
    "id": "char_names_198",
@@ -2792,8 +2792,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アスバーン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Asban",
+   "status": "done"
   },
   {
    "id": "char_names_199",
@@ -2806,8 +2806,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アーテミート　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Artemit",
+   "status": "done"
   },
   {
    "id": "char_names_200",
@@ -2820,8 +2820,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "イルクート　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Irkut",
+   "status": "done"
   },
   {
    "id": "char_names_201",
@@ -2834,8 +2834,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カナルサート　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanarsat",
+   "status": "done"
   },
   {
    "id": "char_names_202",
@@ -2848,8 +2848,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "コルヒール　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Korhil",
+   "status": "done"
   },
   {
    "id": "char_names_203",
@@ -2862,8 +2862,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "クルタームナート",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kurtamnat",
+   "status": "done"
   },
   {
    "id": "char_names_204",
@@ -2876,8 +2876,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "サトナフ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Satnaf",
+   "status": "done"
   },
   {
    "id": "char_names_205",
@@ -2890,8 +2890,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アシュヒー　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ashuhi",
+   "status": "done"
   },
   {
    "id": "char_names_206",
@@ -2904,8 +2904,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "エーレマ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Erema",
+   "status": "done"
   },
   {
    "id": "char_names_207",
@@ -2918,8 +2918,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "テテ　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tete",
+   "status": "done"
   },
   {
    "id": "char_names_208",
@@ -2932,8 +2932,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "シャハルナーズ　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shahrnaz",
+   "status": "done"
   },
   {
    "id": "char_names_209",
@@ -2946,8 +2946,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アルワナーズ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Arnavaz",
+   "status": "done"
   },
   {
    "id": "char_names_210",
@@ -2960,8 +2960,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "シンパオ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Simpao",
+   "status": "done"
   },
   {
    "id": "char_names_211",
@@ -2974,8 +2974,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "チャーパル　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chapar",
+   "status": "done"
   },
   {
    "id": "char_names_212",
@@ -2988,8 +2988,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アマルゴ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Amargo",
+   "status": "done"
   },
   {
    "id": "char_names_213",
@@ -3002,8 +3002,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "チャプティコ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chaptico",
+   "status": "done"
   },
   {
    "id": "char_names_214",
@@ -3016,8 +3016,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アイシュ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Aish",
+   "status": "done"
   },
   {
    "id": "char_names_215",
@@ -3030,8 +3030,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アンジャ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Anja",
+   "status": "done"
   },
   {
    "id": "char_names_216",
@@ -3044,8 +3044,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アイパヴァ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Aipava",
+   "status": "done"
   },
   {
    "id": "char_names_217",
@@ -3058,8 +3058,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "イアンカ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ianca",
+   "status": "done"
   },
   {
    "id": "char_names_218",
@@ -3072,8 +3072,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "タハミーネ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tahmineh",
+   "status": "done"
   },
   {
    "id": "char_names_219",
@@ -3086,8 +3086,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "シアルコート　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sialkot",
+   "status": "done"
   },
   {
    "id": "char_names_220",
@@ -3100,8 +3100,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "シクーティミ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chicoutimi",
+   "status": "done"
   },
   {
    "id": "char_names_221",
@@ -3114,8 +3114,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "トラス　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Toras",
+   "status": "done"
   },
   {
    "id": "char_names_222",
@@ -3128,8 +3128,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ナーゴ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nago",
+   "status": "done"
   },
   {
    "id": "char_names_223",
@@ -3142,8 +3142,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "シタラ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sitara",
+   "status": "done"
   },
   {
    "id": "char_names_224",
@@ -3156,8 +3156,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "アティアーラ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Atiara",
+   "status": "done"
   },
   {
    "id": "char_names_225",
@@ -3170,8 +3170,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "シターレ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sitare",
+   "status": "done"
   },
   {
    "id": "char_names_226",
@@ -3184,8 +3184,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "シートラー　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sitra",
+   "status": "done"
   },
   {
    "id": "char_names_227",
@@ -3198,8 +3198,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カシータ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Casita",
+   "status": "done"
   },
   {
    "id": "char_names_228",
@@ -3212,8 +3212,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "シノン　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chinon",
+   "status": "done"
   },
   {
    "id": "char_names_229",
@@ -3226,8 +3226,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ネルヴィ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nervi",
+   "status": "done"
   },
   {
    "id": "char_names_230",
@@ -3240,8 +3240,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ネルドヴァ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Neldova",
+   "status": "done"
   },
   {
    "id": "char_names_231",
@@ -3254,8 +3254,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "カスガ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kasuga",
+   "status": "done"
   },
   {
    "id": "char_names_232",
@@ -3268,8 +3268,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "サイガ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Saiga",
+   "status": "done"
   },
   {
    "id": "char_names_233",
@@ -3282,8 +3282,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "イラティ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Irati",
+   "status": "done"
   },
   {
    "id": "char_names_234",
@@ -3296,8 +3296,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "キティ・ミル　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kitty Mil",
+   "status": "done"
   },
   {
    "id": "char_names_235",
@@ -3310,8 +3310,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "シュル・テト　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shul Tet",
+   "status": "done"
   },
   {
    "id": "char_names_236",
@@ -3324,8 +3324,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ミルタート　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mirtat",
+   "status": "done"
   },
   {
    "id": "char_names_237",
@@ -3338,8 +3338,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ターヴァナ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tavana",
+   "status": "done"
   },
   {
    "id": "char_names_238",
@@ -3352,8 +3352,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ウァシラ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Wasila",
+   "status": "done"
   },
   {
    "id": "char_names_239",
@@ -3366,8 +3366,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "サクティ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sakti",
+   "status": "done"
   },
   {
    "id": "char_names_240",
@@ -3380,8 +3380,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ターサーラ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tasara",
+   "status": "done"
   },
   {
    "id": "char_names_241",
@@ -3394,8 +3394,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ビアンコ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bianco",
+   "status": "done"
   },
   {
    "id": "char_names_242",
@@ -3408,8 +3408,8 @@
    "box": "char_names",
    "encoding": "drawtext",
    "jp": "ファンガラ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fangara",
+   "status": "done"
   },
   {
    "id": "force_names_000",
@@ -3422,8 +3422,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "シャクロー　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shaclaw",
+   "status": "done"
   },
   {
    "id": "force_names_001",
@@ -3436,8 +3436,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "グラン・ムーン　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Gran Moon",
+   "status": "done"
   },
   {
    "id": "force_names_002",
@@ -3450,8 +3450,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ガル・フレイム　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Gal Flame",
+   "status": "done"
   },
   {
    "id": "force_names_003",
@@ -3464,8 +3464,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ホークウィンド　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hawkwind",
+   "status": "done"
   },
   {
    "id": "force_names_004",
@@ -3478,8 +3478,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "アルドユニット　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ard Unit",
+   "status": "done"
   },
   {
    "id": "force_names_005",
@@ -3492,8 +3492,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "アーバーン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Auburn",
+   "status": "done"
   },
   {
    "id": "force_names_006",
@@ -3506,8 +3506,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトランＫ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan K",
+   "status": "done"
   },
   {
    "id": "force_names_007",
@@ -3520,8 +3520,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトラン３　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan 3",
+   "status": "done"
   },
   {
    "id": "force_names_008",
@@ -3534,8 +3534,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトラン４　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan 4",
+   "status": "done"
   },
   {
    "id": "force_names_009",
@@ -3548,8 +3548,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトラン５　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan 5",
+   "status": "done"
   },
   {
    "id": "force_names_010",
@@ -3562,8 +3562,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトラン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan",
+   "status": "done"
   },
   {
    "id": "force_names_011",
@@ -3576,8 +3576,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトラン２　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan 2",
+   "status": "done"
   },
   {
    "id": "force_names_012",
@@ -3590,8 +3590,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ガードＡ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Guard A",
+   "status": "done"
   },
   {
    "id": "force_names_013",
@@ -3604,8 +3604,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ガードＢ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Guard B",
+   "status": "done"
   },
   {
    "id": "force_names_014",
@@ -3618,8 +3618,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ガードＣ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Guard C",
+   "status": "done"
   },
   {
    "id": "force_names_015",
@@ -3632,8 +3632,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "シーフ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Thief",
+   "status": "done"
   },
   {
    "id": "force_names_016",
@@ -3646,8 +3646,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ロバー　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Robber",
+   "status": "done"
   },
   {
    "id": "force_names_017",
@@ -3660,8 +3660,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ダークイーグル　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Dark Eagle",
+   "status": "done"
   },
   {
    "id": "force_names_018",
@@ -3674,8 +3674,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "グレイロータス　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Gray Lotus",
+   "status": "done"
   },
   {
    "id": "force_names_019",
@@ -3688,8 +3688,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ブラッディエア　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bloody Air",
+   "status": "done"
   },
   {
    "id": "force_names_020",
@@ -3702,8 +3702,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ブラックムーン　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Black Moon",
+   "status": "done"
   },
   {
    "id": "force_names_021",
@@ -3716,8 +3716,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "カゲ　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shadow",
+   "status": "done"
   },
   {
    "id": "force_names_022",
@@ -3730,8 +3730,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ザッハークＫ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zahhak K",
+   "status": "done"
   },
   {
    "id": "force_names_023",
@@ -3744,8 +3744,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ザッハークＲ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zahhak R",
+   "status": "done"
   },
   {
    "id": "force_names_024",
@@ -3758,8 +3758,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "トゥラーンＫ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Turan K",
+   "status": "done"
   },
   {
    "id": "force_names_025",
@@ -3772,8 +3772,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "トゥラーン２　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Turan 2",
+   "status": "done"
   },
   {
    "id": "force_names_026",
@@ -3786,8 +3786,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "トゥラーン３　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Turan 3",
+   "status": "done"
   },
   {
    "id": "force_names_027",
@@ -3800,8 +3800,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "パードマ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Pardma",
+   "status": "done"
   },
   {
    "id": "force_names_028",
@@ -3814,8 +3814,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ＴＦ・ＫＩＮＧ　",
-   "en": "",
-   "status": "untranslated"
+   "en": "TF-KING",
+   "status": "done"
   },
   {
    "id": "force_names_029",
@@ -3828,8 +3828,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ＴＦ・ＨＥＲＯ　",
-   "en": "",
-   "status": "untranslated"
+   "en": "TF-HERO",
+   "status": "done"
   },
   {
    "id": "force_names_030",
@@ -3842,8 +3842,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ＴＦ・ＧＥＮＴ　",
-   "en": "",
-   "status": "untranslated"
+   "en": "TF-GENT",
+   "status": "done"
   },
   {
    "id": "force_names_031",
@@ -3856,8 +3856,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ＴＦ・ＪＵＳＴ　",
-   "en": "",
-   "status": "untranslated"
+   "en": "TF-JUST",
+   "status": "done"
   },
   {
    "id": "force_names_032",
@@ -3870,8 +3870,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ＴＦ・ＳＩＲ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "TF-SIR",
+   "status": "done"
   },
   {
    "id": "force_names_033",
@@ -3884,8 +3884,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ＴＦ・ＭＥＳＳ　",
-   "en": "",
-   "status": "untranslated"
+   "en": "TF-MESS",
+   "status": "done"
   },
   {
    "id": "force_names_034",
@@ -3898,8 +3898,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ＴＦ・ＡＮＧＥＲ",
-   "en": "",
-   "status": "untranslated"
+   "en": "TF-ANGER",
+   "status": "done"
   },
   {
    "id": "force_names_035",
@@ -3912,8 +3912,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ＴＦ・ＮＯＲＭ　",
-   "en": "",
-   "status": "untranslated"
+   "en": "TF-NORM",
+   "status": "done"
   },
   {
    "id": "force_names_036",
@@ -3926,8 +3926,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトランＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan X",
+   "status": "done"
   },
   {
    "id": "force_names_037",
@@ -3940,8 +3940,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトランＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan X",
+   "status": "done"
   },
   {
    "id": "force_names_038",
@@ -3954,8 +3954,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトランＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan X",
+   "status": "done"
   },
   {
    "id": "force_names_039",
@@ -3968,8 +3968,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトランＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan X",
+   "status": "done"
   },
   {
    "id": "force_names_040",
@@ -3982,8 +3982,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトランＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan X",
+   "status": "done"
   },
   {
    "id": "force_names_041",
@@ -3996,8 +3996,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトランＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan X",
+   "status": "done"
   },
   {
    "id": "force_names_042",
@@ -4010,8 +4010,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトランＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan X",
+   "status": "done"
   },
   {
    "id": "force_names_043",
@@ -4024,8 +4024,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトランＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan X",
+   "status": "done"
   },
   {
    "id": "force_names_044",
@@ -4038,8 +4038,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトランＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan X",
+   "status": "done"
   },
   {
    "id": "force_names_045",
@@ -4052,8 +4052,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトランＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan X",
+   "status": "done"
   },
   {
    "id": "force_names_046",
@@ -4066,8 +4066,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトランＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan X",
+   "status": "done"
   },
   {
    "id": "force_names_047",
@@ -4080,8 +4080,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトランＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan X",
+   "status": "done"
   },
   {
    "id": "force_names_048",
@@ -4094,8 +4094,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトランＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan X",
+   "status": "done"
   },
   {
    "id": "force_names_049",
@@ -4108,8 +4108,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトランＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan X",
+   "status": "done"
   },
   {
    "id": "force_names_050",
@@ -4122,8 +4122,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ミクトランＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan X",
+   "status": "done"
   },
   {
    "id": "force_names_051",
@@ -4136,8 +4136,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "シーフヘッド　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Head Thief",
+   "status": "done"
   },
   {
    "id": "force_names_052",
@@ -4150,8 +4150,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ティシュタル　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tishtar",
+   "status": "done"
   },
   {
    "id": "force_names_053",
@@ -4164,8 +4164,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ザッハークＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zahhak X",
+   "status": "done"
   },
   {
    "id": "force_names_054",
@@ -4178,8 +4178,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ザッハークＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zahhak X",
+   "status": "done"
   },
   {
    "id": "force_names_055",
@@ -4192,8 +4192,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ザッハークＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zahhak X",
+   "status": "done"
   },
   {
    "id": "force_names_056",
@@ -4206,8 +4206,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ザッハークＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zahhak X",
+   "status": "done"
   },
   {
    "id": "force_names_057",
@@ -4220,8 +4220,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ザッハークＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zahhak X",
+   "status": "done"
   },
   {
    "id": "force_names_058",
@@ -4234,8 +4234,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ザッハークＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zahhak X",
+   "status": "done"
   },
   {
    "id": "force_names_059",
@@ -4248,8 +4248,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ザッハークＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zahhak X",
+   "status": "done"
   },
   {
    "id": "force_names_060",
@@ -4262,8 +4262,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ザッハークＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zahhak X",
+   "status": "done"
   },
   {
    "id": "force_names_061",
@@ -4276,8 +4276,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ザッハークＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zahhak X",
+   "status": "done"
   },
   {
    "id": "force_names_062",
@@ -4290,8 +4290,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ザッハークＸ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zahhak X",
+   "status": "done"
   },
   {
    "id": "force_names_063",
@@ -4304,8 +4304,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ガード１　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Guard 1",
+   "status": "done"
   },
   {
    "id": "force_names_064",
@@ -4318,8 +4318,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ガード２　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Guard 2",
+   "status": "done"
   },
   {
    "id": "force_names_065",
@@ -4332,8 +4332,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ガード３　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Guard 3",
+   "status": "done"
   },
   {
    "id": "force_names_066",
@@ -4346,8 +4346,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ガード４　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Guard 4",
+   "status": "done"
   },
   {
    "id": "force_names_067",
@@ -4360,8 +4360,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ザッハークＬ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zahhak L",
+   "status": "done"
   },
   {
    "id": "force_names_068",
@@ -4374,8 +4374,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "ザッハークＧ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zahhak G",
+   "status": "done"
   },
   {
    "id": "force_names_069",
@@ -4388,8 +4388,8 @@
    "box": "force_names",
    "encoding": "drawtext",
    "jp": "トゥラーン４　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Turan 4",
+   "status": "done"
   },
   {
    "id": "type_names_000",
@@ -4402,8 +4402,8 @@
    "box": "type_names",
    "encoding": "drawtext",
    "jp": "ワイバーン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Wyvern",
+   "status": "done"
   },
   {
    "id": "type_names_001",
@@ -4416,8 +4416,8 @@
    "box": "type_names",
    "encoding": "drawtext",
    "jp": "シーフ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Thief",
+   "status": "done"
   },
   {
    "id": "type_names_002",
@@ -4430,8 +4430,8 @@
    "box": "type_names",
    "encoding": "drawtext",
    "jp": "ラフィアン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ruffian",
+   "status": "done"
   },
   {
    "id": "type_names_003",
@@ -4444,8 +4444,8 @@
    "box": "type_names",
    "encoding": "drawtext",
    "jp": "フットパッド　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Footpad",
+   "status": "done"
   },
   {
    "id": "type_names_004",
@@ -4458,8 +4458,8 @@
    "box": "type_names",
    "encoding": "drawtext",
    "jp": "ドラゴン　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Dragon",
+   "status": "done"
   },
   {
    "id": "type_names_005",
@@ -4472,8 +4472,8 @@
    "box": "type_names",
    "encoding": "drawtext",
    "jp": "ローディ　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Rowdy",
+   "status": "done"
   },
   {
    "id": "type_names_006",
@@ -4486,8 +4486,8 @@
    "box": "type_names",
    "encoding": "drawtext",
    "jp": "ガード　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Guard",
+   "status": "done"
   },
   {
    "id": "type_names_007",
@@ -4500,8 +4500,8 @@
    "box": "type_names",
    "encoding": "drawtext",
    "jp": "ヘイスト　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Heister",
+   "status": "done"
   },
   {
    "id": "type_names_008",
@@ -4514,8 +4514,8 @@
    "box": "type_names",
    "encoding": "drawtext",
    "jp": "ハイヤリング　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hireling",
+   "status": "done"
   },
   {
    "id": "type_names_009",
@@ -4528,8 +4528,8 @@
    "box": "type_names",
    "encoding": "drawtext",
    "jp": "バーバリアン　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Barbarian",
+   "status": "done"
   },
   {
    "id": "type_names_010",
@@ -4542,8 +4542,8 @@
    "box": "type_names",
    "encoding": "drawtext",
    "jp": "バーグレー　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Burglar",
+   "status": "done"
   },
   {
    "id": "type_names_011",
@@ -4556,8 +4556,8 @@
    "box": "type_names",
    "encoding": "drawtext",
    "jp": "アウトロー　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Outlaw",
+   "status": "done"
   },
   {
    "id": "type_names_012",
@@ -4570,8 +4570,8 @@
    "box": "type_names",
    "encoding": "drawtext",
    "jp": "バンデッド　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bandit",
+   "status": "done"
   },
   {
    "id": "type_names_013",
@@ -4584,8 +4584,8 @@
    "box": "type_names",
    "encoding": "drawtext",
    "jp": "オストリッチ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ostrich",
+   "status": "done"
   },
   {
    "id": "type_names_014",
@@ -4598,8 +4598,8 @@
    "box": "type_names",
    "encoding": "drawtext",
    "jp": "エクゼキューター",
-   "en": "",
-   "status": "untranslated"
+   "en": "Executioner",
+   "status": "done"
   },
   {
    "id": "type_names_015",
@@ -4612,8 +4612,8 @@
    "box": "type_names",
    "encoding": "drawtext",
    "jp": "スタリオン　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Stallion",
+   "status": "done"
   },
   {
    "id": "item_names_000",
@@ -4626,8 +4626,8 @@
    "box": "item_names",
    "encoding": "drawtext",
    "jp": "ブレスレット",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bracelet",
+   "status": "done"
   },
   {
    "id": "item_names_001",
@@ -4640,8 +4640,8 @@
    "box": "item_names",
    "encoding": "drawtext",
    "jp": "ストンアクス",
-   "en": "",
-   "status": "untranslated"
+   "en": "Stone Axe",
+   "status": "done"
   },
   {
    "id": "item_names_002",
@@ -4654,8 +4654,8 @@
    "box": "item_names",
    "encoding": "drawtext",
    "jp": "プレカタール",
-   "en": "",
-   "status": "untranslated"
+   "en": "Pre-Katar",
+   "status": "done"
   },
   {
    "id": "item_names_003",
@@ -4668,8 +4668,8 @@
    "box": "item_names",
    "encoding": "drawtext",
    "jp": "トライデント",
-   "en": "",
-   "status": "untranslated"
+   "en": "Trident",
+   "status": "done"
   },
   {
    "id": "item_names_004",
@@ -4682,8 +4682,8 @@
    "box": "item_names",
    "encoding": "drawtext",
    "jp": "ムーンリング",
-   "en": "",
-   "status": "untranslated"
+   "en": "Moon Ring",
+   "status": "done"
   },
   {
    "id": "item_names_005",
@@ -4696,8 +4696,8 @@
    "box": "item_names",
    "encoding": "drawtext",
    "jp": "カラーリング",
-   "en": "",
-   "status": "untranslated"
+   "en": "Color Ring",
+   "status": "done"
   },
   {
    "id": "item_names_006",
@@ -4710,8 +4710,8 @@
    "box": "item_names",
    "encoding": "drawtext",
    "jp": "ハリストーン",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hari Stone",
+   "status": "done"
   },
   {
    "id": "item_names_007",
@@ -4724,8 +4724,8 @@
    "box": "item_names",
    "encoding": "drawtext",
    "jp": "やけたロール",
-   "en": "",
-   "status": "untranslated"
+   "en": "Burnt Roll",
+   "status": "done"
   },
   {
    "id": "item_names_008",
@@ -4738,8 +4738,8 @@
    "box": "item_names",
    "encoding": "drawtext",
    "jp": "アクアマリン",
-   "en": "",
-   "status": "untranslated"
+   "en": "Aquamarine",
+   "status": "done"
   },
   {
    "id": "item_names_009",
@@ -4752,8 +4752,8 @@
    "box": "item_names",
    "encoding": "drawtext",
    "jp": "ルーンリング",
-   "en": "",
-   "status": "untranslated"
+   "en": "Rune Ring",
+   "status": "done"
   },
   {
    "id": "item_names_010",
@@ -4766,8 +4766,8 @@
    "box": "item_names",
    "encoding": "drawtext",
    "jp": "ラピスグラス",
-   "en": "",
-   "status": "untranslated"
+   "en": "Lapis Glass",
+   "status": "done"
   },
   {
    "id": "item_names_011",
@@ -4780,8 +4780,8 @@
    "box": "item_names",
    "encoding": "drawtext",
    "jp": "ベビーピアス",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tiny Stud",
+   "status": "done"
   },
   {
    "id": "item_names_012",
@@ -4794,8 +4794,8 @@
    "box": "item_names",
    "encoding": "drawtext",
    "jp": "きんのかざり",
-   "en": "",
-   "status": "untranslated"
+   "en": "Gold Charm",
+   "status": "done"
   },
   {
    "id": "item_names_013",
@@ -4808,8 +4808,8 @@
    "box": "item_names",
    "encoding": "drawtext",
    "jp": "オイルボトル",
-   "en": "",
-   "status": "untranslated"
+   "en": "Oil Bottle",
+   "status": "done"
   },
   {
    "id": "item_names_014",
@@ -4822,8 +4822,8 @@
    "box": "item_names",
    "encoding": "drawtext",
    "jp": "ハスのコイン",
-   "en": "",
-   "status": "untranslated"
+   "en": "Lotus Coin",
+   "status": "done"
   },
   {
    "id": "class_names_000",
@@ -4836,8 +4836,8 @@
    "box": "class_names",
    "encoding": "drawtext",
    "jp": "ソルジャー",
-   "en": "",
-   "status": "untranslated"
+   "en": "Soldier",
+   "status": "done"
   },
   {
    "id": "class_names_001",
@@ -4850,8 +4850,8 @@
    "box": "class_names",
    "encoding": "drawtext",
    "jp": "ミクトラン",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mictlan",
+   "status": "done"
   },
   {
    "id": "class_names_002",
@@ -4864,8 +4864,8 @@
    "box": "class_names",
    "encoding": "drawtext",
    "jp": "サマンガーン",
-   "en": "",
-   "status": "untranslated"
+   "en": "Samangan",
+   "status": "done"
   },
   {
    "id": "class_names_003",
@@ -4878,8 +4878,8 @@
    "box": "class_names",
    "encoding": "drawtext",
    "jp": "ザッハーク",
-   "en": "",
-   "status": "untranslated"
+   "en": "Zahhak",
+   "status": "done"
   },
   {
    "id": "class_names_004",
@@ -4892,8 +4892,8 @@
    "box": "class_names",
    "encoding": "drawtext",
    "jp": "トゥラーン",
-   "en": "",
-   "status": "untranslated"
+   "en": "Turan",
+   "status": "done"
   },
   {
    "id": "class_names_005",
@@ -4906,8 +4906,8 @@
    "box": "class_names",
    "encoding": "drawtext",
    "jp": "タフムーラス",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tahmuras",
+   "status": "done"
   },
   {
    "id": "class_names_006",
@@ -4920,8 +4920,8 @@
    "box": "class_names",
    "encoding": "drawtext",
    "jp": "モンク",
-   "en": "",
-   "status": "untranslated"
+   "en": "Monk",
+   "status": "done"
   },
   {
    "id": "class_names_007",
@@ -4934,8 +4934,8 @@
    "box": "class_names",
    "encoding": "drawtext",
    "jp": "プリースト",
-   "en": "",
-   "status": "untranslated"
+   "en": "Priest",
+   "status": "done"
   },
   {
    "id": "member_label_000",
@@ -4948,8 +4948,8 @@
    "box": "member_label",
    "encoding": "drawtext",
    "jp": "メンバー",
-   "en": "",
-   "status": "untranslated"
+   "en": "Member",
+   "status": "done"
   },
   {
    "id": "member_label_001",
@@ -4962,8 +4962,8 @@
    "box": "member_label",
    "encoding": "drawtext",
    "jp": "リーダー",
-   "en": "",
-   "status": "untranslated"
+   "en": "Leader",
+   "status": "done"
   }
  ]
 }

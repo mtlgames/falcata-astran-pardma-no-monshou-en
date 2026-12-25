@@ -2,29 +2,30 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate, not started. Phases 0-5 are done.
-- **Done:** emulator (PCSX-Redux qa-2), BIOS, disc tools, guard and pre-commit hook, boot route to the title menu; recon
-  (`docs/re/`): text engine, all 1,094 EXE strings in `tbl/text_tables.tsv`, story pictures and their paging, survey of every
-  TIM and movie, main loop, verified RAM map; phase 2 debug tool (`tools/debug/`): cold-boot warp (`warp.lua`, `scenes.tsv`,
-  `regen.py` — 39 scenes + 4 memory-card saves), PS1 save editor (`save.py`), and in-box string viewer (`string_viewer.lua`);
-  phase 3 identity build (`tools/build.py --identity`, `tests/test_identity.py`); phase 4 extract (`tools/extract.py`,
-  `script/exe_*.json`, `script/exe_cells.json`, `script/story_messages.json`, `tests/test_extract.py`, 100% roundtrip and
-  EXE coverage); phase 5 engine spike & marker build (`asm/vwf.asm`, `tools/font_en.py`, `fonts/vwf_8x12.png`,
-  `fonts/widths.tsv`, `tools/mess_render.py`, `tools/patch.py`, `tools/boxes_check.py`, `docs/boxes.tsv`, `tests/test_vwf.py`):
-  - Proven free RAM `801D4400`-`801E7000` (`watch.lua --var SPAN=1` across 9 states; battle stack nadir `801EB578`), bumped
-    `_start` BSS/heap start to `801E7000`, expanded `DrawText` to 60 slots x 64 double-buffered SPRTs with 1-byte proportional
-    ASCII VWF (`ETC/FONT.TIM` `y=84..119`, MIT font in `docs/fonts.md`) + 2-byte Shift-JIS fallback + `AddText` `count==0`
-    guard. Verified in PCSX-Redux `--debugger` (interpreter) mode, `romdiff.py` (`identical`, 0 out-of-range writes), and
-    `jp_left.py` (0 uncovered EXE strings).
-  - Built marker disc (`build/falcata_en.bin`, `tools/build.py --marker`), passed all 39 scenes + 4 saves (`regen.py` 43/43),
-    verified 95-glyph ASCII + double-space torture shot (`work/qa/shots/torture_sheet.png`) in both `MESS1` and `DrawText`,
-    measured all 73 text groups in-game into `docs/boxes.tsv` (caught tight budgets: `char_names` 64 px on advisor header,
-    `money_labels` 56 px before digits, `music_titles` 16 ASCII chars / 256 px inside sky frame, `mess_page` row 5 236 px
-    before `▼`), and passed `tools/boxes_check.py` (0 problems across 1,291 entries).
-  - Decided runtime overlay captions in `800167CC` for the 15 JP movies (177.45 MB total, D9 in `docs/decisions.md`).
-- **Next:** phase 6 translate in batches (copy `$SKILL/assets/batches.py` into `tools/batches.py` wired to our VWF pixel
-  limits and `docs/boxes.tsv`, build `glossary.md`, translate `script/*.json` + movie caption script, run reviewer & story
-  pass, and redraw graphics text from `docs/re/graphics.md`: `ETC/FONT.TIM` UI labels, `ETC/TITLE.TIM` ribbon, `ETC/FIN.TIM`,
-  `IVENT/IVN5.TIM`, plus cell-list & name-entry English support).
+- **Phase:** 7. Insert, fit, check, not started. Phases 0-6 are done.
+- **Done:**
+  - Phases 0-5: emulator, disc tools and hooks; recon (`docs/re/`); debug tool (`tools/debug/`: cold-boot warp to 39 scenes +
+    4 saves, save editor, string viewer); identity build; extract; engine (`asm/vwf.asm`: `DrawText` with 60 slots x 64
+    sprites, 1-byte ASCII VWF from `ETC/FONT.TIM` y 84-119; free RAM `801D4400`-`801E7000`; `tools/mess_render.py` for the
+    story pictures) and the measured boxes in `docs/boxes.tsv`.
+  - Phase 6, all 1,458 entries in English: `script/exe_*.json`, `story_messages.json`, `movies.json` (68 captions with
+    start, end and rect, from `tools/caption_times.py`), `labels.json` (99 words and sentences the code builds from font
+    cells, 23 of them notices the phase 1 survey had missed). Glossary, style reference and synopsis written.
+  - Reviews with `claude:claude-opus-5-6:high` (`tools/review.py`): one round over every line, three over every story
+    chapter, a fourth for names and menus. All 9 chapters are `ok` on the current text; 60 Minor points are in
+    `docs/polish.md`.
+  - Graphics (`tools/gfx.py`, `gfx/`): 309 font cells of menu words and keyboard keys, the title ribbon, "To be continued" and
+    the trial-version card. Looked at as before/after previews only (`work/gfx/`), never in the game.
+- **Next, phase 7** (details in `docs/re/graphics.md`, "What phase 7 changes in the code for the labels"):
+  1. `tools/build.py` calls `gfx.patch_font` (it leaves rows 7-9 to `font_en.patch_font_tim`) and `gfx.patch_picture`.
+  2. Point the code at the new cells: label constants, cell lists, 12 px pitch, keyboard and its output table, FIN sprite size.
+  3. Send the sentences through `DrawText` (D10); put names where `tbl/name_slots.json` says.
+  4. Movie captions as a runtime overlay in the player loop `800167CC` (D9), timed by `script/movies.json`.
+  5. Settle `docs/polish.md`: apply or reject, tick, and get a fresh story verdict for each changed chapter.
+  6. Write the phase 7 check into `docs/status.json`: `check.py`, `romdiff.py` with allowed ranges, control codes.
+- **Build now:** `tools/build.py` already inserts the English EXE strings and story pictures, and passes the boot smoke test;
+  labels, cell lists, sentences built in code, pictures and movie captions are still Japanese in it.
+- **Not checked yet:** no English line has been looked at on a game screen; widths are computed against the measured boxes.
+  16 label words in the font have no known use (list in `docs/re/graphics.md`).
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking.

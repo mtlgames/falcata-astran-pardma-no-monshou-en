@@ -1,0 +1,3654 @@
+{
+ "source": "PSX.EXE code that draws FONT.TIM cells (tools/debug/label_sites.py)",
+ "entries": [
+  {
+   "id": "label_head_cmd_0",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 36,
+   "rows": 1,
+   "code": "80047870",
+   "note": "command window title, x 8; the question follows at x 44 (68 for Party)",
+   "cells": [
+    [
+     0,
+     132
+    ],
+    [
+     168,
+     120
+    ]
+   ],
+   "jp": "移動",
+   "en": "Move",
+   "status": "done"
+  },
+  {
+   "id": "label_head_cmd_1",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 36,
+   "rows": 1,
+   "code": "80047870",
+   "note": "command window title, x 8; the question follows at x 44 (68 for Party)",
+   "cells": [
+    [
+     24,
+     132
+    ],
+    [
+     36,
+     132
+    ]
+   ],
+   "jp": "戦闘",
+   "en": "Battle",
+   "status": "done"
+  },
+  {
+   "id": "label_head_cmd_2",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 36,
+   "rows": 1,
+   "code": "80047870",
+   "note": "command window title, x 8; the question follows at x 44 (68 for Party)",
+   "cells": [
+    [
+     48,
+     132
+    ],
+    [
+     60,
+     132
+    ]
+   ],
+   "jp": "交渉",
+   "en": "Talk",
+   "status": "done"
+  },
+  {
+   "id": "label_head_cmd_3",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 36,
+   "rows": 1,
+   "code": "80047870",
+   "note": "command window title, x 8; the question follows at x 44 (68 for Party)",
+   "cells": [
+    [
+     72,
+     132
+    ],
+    [
+     84,
+     132
+    ]
+   ],
+   "jp": "計略",
+   "en": "Plot",
+   "status": "done"
+  },
+  {
+   "id": "label_head_cmd_4",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 36,
+   "rows": 1,
+   "code": "80047870",
+   "note": "command window title, x 8; the question follows at x 44 (68 for Party)",
+   "cells": [
+    [
+     96,
+     132
+    ],
+    [
+     108,
+     132
+    ]
+   ],
+   "jp": "探す",
+   "en": "Search",
+   "status": "done"
+  },
+  {
+   "id": "label_head_cmd_5",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 58,
+   "rows": 1,
+   "code": "80047870",
+   "note": "command window title, x 8; the question follows at x 44 (68 for Party)",
+   "cells": [
+    [
+     120,
+     132
+    ],
+    [
+     36,
+     120
+    ],
+    [
+     144,
+     132
+    ],
+    [
+     156,
+     132
+    ]
+   ],
+   "jp": "パーティ",
+   "en": "Party",
+   "status": "done"
+  },
+  {
+   "id": "label_head_cmd_6",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 36,
+   "rows": 1,
+   "code": "80047870",
+   "note": "command window title, x 8; the question follows at x 44 (68 for Party)",
+   "cells": [
+    [
+     168,
+     132
+    ],
+    [
+     180,
+     132
+    ]
+   ],
+   "jp": "機能",
+   "en": "Menu",
+   "status": "done"
+  },
+  {
+   "id": "label_head_ask_00",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 54,
+   "rows": 1,
+   "code": "800479EC",
+   "note": "command window question, 16-way jump table at 80010A1C; case 11 points at unrelated cells",
+   "cells": [
+    [
+     48,
+     180
+    ],
+    [
+     60,
+     180
+    ],
+    [
+     72,
+     180
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "どこに？",
+   "en": "Where?",
+   "status": "done"
+  },
+  {
+   "id": "label_head_ask_01",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 54,
+   "rows": 1,
+   "code": "800479EC",
+   "note": "command window question, 16-way jump table at 80010A1C; case 11 points at unrelated cells",
+   "cells": [
+    [
+     0,
+     192
+    ],
+    [
+     48,
+     192
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "誰を？",
+   "en": "Whom?",
+   "status": "done"
+  },
+  {
+   "id": "label_head_ask_02",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 54,
+   "rows": 1,
+   "code": "800479EC",
+   "note": "command window question, 16-way jump table at 80010A1C; case 11 points at unrelated cells",
+   "cells": [
+    [
+     0,
+     192
+    ],
+    [
+     12,
+     192
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "誰が？",
+   "en": "Who?",
+   "status": "done"
+  },
+  {
+   "id": "label_head_ask_03",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 54,
+   "rows": 1,
+   "code": "800479EC",
+   "note": "command window question, 16-way jump table at 80010A1C; case 11 points at unrelated cells",
+   "cells": [
+    [
+     0,
+     192
+    ],
+    [
+     84,
+     192
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "誰と？",
+   "en": "Who with?",
+   "status": "done"
+  },
+  {
+   "id": "label_head_ask_04",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 54,
+   "rows": 1,
+   "code": "800479EC",
+   "note": "command window question, 16-way jump table at 80010A1C; case 11 points at unrelated cells",
+   "cells": [
+    [
+     0,
+     192
+    ],
+    [
+     72,
+     180
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "誰に？",
+   "en": "To whom?",
+   "status": "done"
+  },
+  {
+   "id": "label_head_ask_05",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 54,
+   "rows": 1,
+   "code": "800479EC",
+   "note": "command window question, 16-way jump table at 80010A1C; case 11 points at unrelated cells",
+   "cells": [
+    [
+     108,
+     192
+    ],
+    [
+     120,
+     192
+    ],
+    [
+     0,
+     180
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "相手は？",
+   "en": "Target?",
+   "status": "done"
+  },
+  {
+   "id": "label_head_ask_06",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 54,
+   "rows": 1,
+   "code": "800479EC",
+   "note": "command window question, 16-way jump table at 80010A1C; case 11 points at unrelated cells",
+   "cells": [
+    [
+     144,
+     180
+    ],
+    [
+     48,
+     192
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "何を？",
+   "en": "What?",
+   "status": "done"
+  },
+  {
+   "id": "label_head_ask_07",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 54,
+   "rows": 1,
+   "code": "800479EC",
+   "note": "command window question, 16-way jump table at 80010A1C; case 11 points at unrelated cells",
+   "cells": [
+    [
+     12,
+     180
+    ],
+    [
+     48,
+     204
+    ],
+    [
+     60,
+     204
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "いくら？",
+   "en": "How much?",
+   "status": "done"
+  },
+  {
+   "id": "label_head_ask_08",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 54,
+   "rows": 1,
+   "code": "800479EC",
+   "note": "command window question, 16-way jump table at 80010A1C; case 11 points at unrelated cells",
+   "cells": [
+    [
+     48,
+     168
+    ],
+    [
+     36,
+     120
+    ],
+    [
+     12,
+     120
+    ],
+    [
+     84,
+     168
+    ],
+    [
+     96,
+     168
+    ]
+   ],
+   "jp": "ターン終了",
+   "en": "End Turn",
+   "status": "done"
+  },
+  {
+   "id": "label_head_ask_09",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 54,
+   "rows": 1,
+   "code": "800479EC",
+   "note": "command window question, 16-way jump table at 80010A1C; case 11 points at unrelated cells",
+   "cells": [
+    [
+     228,
+     120
+    ],
+    [
+     240,
+     120
+    ]
+   ],
+   "jp": "確認",
+   "en": "Confirm",
+   "status": "done"
+  },
+  {
+   "id": "label_head_ask_10",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 54,
+   "rows": 1,
+   "code": "800479EC",
+   "note": "command window question, 16-way jump table at 80010A1C; case 11 points at unrelated cells",
+   "cells": [
+    [
+     204,
+     204
+    ],
+    [
+     216,
+     204
+    ],
+    [
+     0,
+     180
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "使者は？",
+   "en": "Envoy?",
+   "status": "done"
+  },
+  {
+   "id": "label_head_ask_12",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 54,
+   "rows": 1,
+   "code": "800479EC",
+   "note": "command window question, 16-way jump table at 80010A1C; case 11 points at unrelated cells",
+   "cells": [
+    [
+     132,
+     168
+    ],
+    [
+     36,
+     120
+    ],
+    [
+     156,
+     168
+    ],
+    [
+     84,
+     168
+    ],
+    [
+     96,
+     168
+    ]
+   ],
+   "jp": "ゲーム終了",
+   "en": "Quit Game",
+   "status": "done"
+  },
+  {
+   "id": "label_head_ask_13",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 54,
+   "rows": 1,
+   "code": "800479EC",
+   "note": "command window question, 16-way jump table at 80010A1C; case 11 points at unrelated cells",
+   "cells": [
+    [
+     108,
+     156
+    ],
+    [
+     120,
+     156
+    ]
+   ],
+   "jp": "宝箱",
+   "en": "Treasure",
+   "status": "done"
+  },
+  {
+   "id": "label_head_ask_14",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 54,
+   "rows": 1,
+   "code": "800479EC",
+   "note": "command window question, 16-way jump table at 80010A1C; case 11 points at unrelated cells",
+   "cells": [
+    [
+     0,
+     168
+    ],
+    [
+     12,
+     168
+    ]
+   ],
+   "jp": "宴会",
+   "en": "Feast",
+   "status": "done"
+  },
+  {
+   "id": "label_head_ask_15",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 54,
+   "rows": 1,
+   "code": "800479EC",
+   "note": "command window question, 16-way jump table at 80010A1C; case 11 points at unrelated cells",
+   "cells": [
+    [
+     0,
+     156
+    ],
+    [
+     12,
+     156
+    ],
+    [
+     24,
+     156
+    ]
+   ],
+   "jp": "目当て",
+   "en": "Wanted",
+   "status": "done"
+  },
+  {
+   "id": "label_confirm_ask",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 48,
+   "rows": 1,
+   "code": "8002FB54",
+   "note": "small confirm box over a command, centred on x 64",
+   "cells": [
+    [
+     96,
+     120
+    ],
+    [
+     108,
+     120
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "決定？",
+   "en": "Confirm?",
+   "status": "done"
+  },
+  {
+   "id": "label_yes",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 24,
+   "rows": 1,
+   "code": "8002FB54",
+   "note": "confirm boxes",
+   "cells": [
+    [
+     0,
+     180
+    ],
+    [
+     12,
+     180
+    ]
+   ],
+   "jp": "はい",
+   "en": "Yes",
+   "status": "done"
+  },
+  {
+   "id": "label_no",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 36,
+   "rows": 1,
+   "code": "8002FB54",
+   "note": "confirm boxes",
+   "cells": [
+    [
+     12,
+     180
+    ],
+    [
+     12,
+     180
+    ],
+    [
+     36,
+     180
+    ]
+   ],
+   "jp": "いいえ",
+   "en": "No",
+   "status": "done"
+  },
+  {
+   "id": "label_menu_party_0",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 68,
+   "rows": 1,
+   "code": "8003EF5C",
+   "note": "Party menu, x 52",
+   "cells": [
+    [
+     0,
+     168
+    ],
+    [
+     12,
+     168
+    ]
+   ],
+   "jp": "宴会",
+   "en": "Feast",
+   "status": "done"
+  },
+  {
+   "id": "label_menu_party_1",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 68,
+   "rows": 1,
+   "code": "8003EF5C",
+   "note": "Party menu, x 52",
+   "cells": [
+    [
+     108,
+     156
+    ],
+    [
+     120,
+     156
+    ]
+   ],
+   "jp": "宝箱",
+   "en": "Treasure",
+   "status": "done"
+  },
+  {
+   "id": "label_menu_party_2",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 68,
+   "rows": 1,
+   "code": "8003EF5C",
+   "note": "Party menu, x 52",
+   "cells": [
+    [
+     180,
+     204
+    ],
+    [
+     192,
+     204
+    ]
+   ],
+   "jp": "仲間",
+   "en": "Members",
+   "status": "done"
+  },
+  {
+   "id": "label_menu_party_3",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 68,
+   "rows": 1,
+   "code": "8003EF5C",
+   "note": "Party menu, x 52",
+   "cells": [
+    [
+     24,
+     168
+    ],
+    [
+     36,
+     168
+    ]
+   ],
+   "jp": "解雇",
+   "en": "Dismiss",
+   "status": "done"
+  },
+  {
+   "id": "label_menu_talk_0",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 68,
+   "rows": 1,
+   "code": "80062B78",
+   "note": "Talk menu, x 52",
+   "cells": [
+    [
+     156,
+     156
+    ],
+    [
+     168,
+     156
+    ]
+   ],
+   "jp": "誘う",
+   "en": "Invite",
+   "status": "done"
+  },
+  {
+   "id": "label_menu_talk_1",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 68,
+   "rows": 1,
+   "code": "80062B78",
+   "note": "Talk menu, x 52",
+   "cells": [
+    [
+     48,
+     132
+    ],
+    [
+     144,
+     156
+    ]
+   ],
+   "jp": "交換",
+   "en": "Trade",
+   "status": "done"
+  },
+  {
+   "id": "label_menu_plot_0",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 68,
+   "rows": 1,
+   "code": "8003D334",
+   "note": "Plot menu, x 52",
+   "cells": [
+    [
+     228,
+     228
+    ],
+    [
+     240,
+     228
+    ]
+   ],
+   "jp": "虚言",
+   "en": "Deceive",
+   "status": "done"
+  },
+  {
+   "id": "label_menu_plot_1",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 68,
+   "rows": 1,
+   "code": "8003D334",
+   "note": "Plot menu, x 52",
+   "cells": [
+    [
+     204,
+     108
+    ],
+    [
+     48,
+     60
+    ]
+   ],
+   "jp": "盗む",
+   "en": "Steal",
+   "status": "done"
+  },
+  {
+   "id": "label_menu_plot_2",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 68,
+   "rows": 1,
+   "code": "8003D334",
+   "note": "Plot menu, x 52",
+   "cells": [
+    [
+     156,
+     156
+    ],
+    [
+     216,
+     228
+    ]
+   ],
+   "jp": "誘導",
+   "en": "Lure",
+   "status": "done"
+  },
+  {
+   "id": "label_menu_plot_3",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 68,
+   "rows": 1,
+   "code": "8003D334",
+   "note": "Plot menu, x 52",
+   "cells": [
+    [
+     228,
+     108
+    ],
+    [
+     240,
+     108
+    ]
+   ],
+   "jp": "試合",
+   "en": "Match",
+   "status": "done"
+  },
+  {
+   "id": "label_menu_system_0",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 84,
+   "rows": 1,
+   "code": "800307D4",
+   "note": "Menu, x 34",
+   "cells": [
+    [
+     48,
+     168
+    ],
+    [
+     36,
+     120
+    ],
+    [
+     12,
+     120
+    ],
+    [
+     84,
+     168
+    ],
+    [
+     96,
+     168
+    ]
+   ],
+   "jp": "ターン終了",
+   "en": "End Turn",
+   "status": "done"
+  },
+  {
+   "id": "label_menu_system_1",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 84,
+   "rows": 1,
+   "code": "800307D4",
+   "note": "Menu, x 34",
+   "cells": [
+    [
+     132,
+     168
+    ],
+    [
+     36,
+     120
+    ],
+    [
+     156,
+     168
+    ],
+    [
+     84,
+     168
+    ],
+    [
+     96,
+     168
+    ]
+   ],
+   "jp": "ゲーム終了",
+   "en": "Quit Game",
+   "status": "done"
+  },
+  {
+   "id": "label_stat_action",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 32,
+   "rows": 1,
+   "code": "80040E2C",
+   "note": "status panel, label x 240; move it 8 px left for Loyalty",
+   "cells": [
+    [
+     156,
+     120
+    ],
+    [
+     168,
+     120
+    ]
+   ],
+   "jp": "行動",
+   "en": "Action",
+   "status": "done"
+  },
+  {
+   "id": "label_stat_loyalty",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 40,
+   "rows": 1,
+   "code": "80040E2C",
+   "note": "status panel, label x 240; move it 8 px left for Loyalty",
+   "cells": [
+    [
+     156,
+     144
+    ],
+    [
+     180,
+     144
+    ]
+   ],
+   "jp": "忠誠",
+   "en": "Loyalty",
+   "status": "done"
+  },
+  {
+   "id": "label_stat_name",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 31,
+   "rows": 1,
+   "code": "80040E2C",
+   "note": "status panel (label x 152, value x 183) and party setup (x 136)",
+   "cells": [
+    [
+     0,
+     144
+    ],
+    [
+     12,
+     144
+    ]
+   ],
+   "jp": "名前",
+   "en": "Name",
+   "status": "done"
+  },
+  {
+   "id": "label_stat_class",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 31,
+   "rows": 1,
+   "code": "80040E2C",
+   "note": "status panel (label x 152, value x 183) and party setup (x 136)",
+   "cells": [
+    [
+     24,
+     144
+    ],
+    [
+     36,
+     144
+    ]
+   ],
+   "jp": "属性",
+   "en": "Class",
+   "status": "done"
+  },
+  {
+   "id": "label_stat_sex",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 31,
+   "rows": 1,
+   "code": "80040E2C",
+   "note": "status panel (label x 152, value x 183) and party setup (x 136)",
+   "cells": [
+    [
+     36,
+     144
+    ],
+    [
+     48,
+     144
+    ]
+   ],
+   "jp": "性別",
+   "en": "Sex",
+   "status": "done"
+  },
+  {
+   "id": "label_stat_hp",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 31,
+   "rows": 1,
+   "code": "80040E2C",
+   "note": "status panel (label x 152, value x 183) and party setup (x 136)",
+   "cells": [
+    [
+     60,
+     144
+    ],
+    [
+     84,
+     144
+    ]
+   ],
+   "jp": "体力",
+   "en": "HP",
+   "status": "done"
+  },
+  {
+   "id": "label_stat_str",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 31,
+   "rows": 1,
+   "code": "80040E2C",
+   "note": "status panel (label x 152, value x 183) and party setup (x 136)",
+   "cells": [
+    [
+     72,
+     144
+    ],
+    [
+     84,
+     144
+    ]
+   ],
+   "jp": "武力",
+   "en": "STR",
+   "status": "done"
+  },
+  {
+   "id": "label_stat_int",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 31,
+   "rows": 1,
+   "code": "80040E2C",
+   "note": "status panel (label x 152, value x 183) and party setup (x 136)",
+   "cells": [
+    [
+     96,
+     144
+    ],
+    [
+     84,
+     144
+    ]
+   ],
+   "jp": "知力",
+   "en": "INT",
+   "status": "done"
+  },
+  {
+   "id": "label_stat_cha",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 31,
+   "rows": 1,
+   "code": "80040E2C",
+   "note": "status panel (label x 152, value x 183) and party setup (x 136)",
+   "cells": [
+    [
+     120,
+     144
+    ],
+    [
+     84,
+     144
+    ]
+   ],
+   "jp": "魅力",
+   "en": "CHA",
+   "status": "done"
+  },
+  {
+   "id": "label_stat_gear",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 31,
+   "rows": 1,
+   "code": "80040E2C",
+   "note": "status panel (label x 152, value x 183) and party setup (x 136)",
+   "cells": [
+    [
+     144,
+     144
+    ],
+    [
+     168,
+     144
+    ]
+   ],
+   "jp": "装備",
+   "en": "Gear",
+   "status": "done"
+  },
+  {
+   "id": "label_stat_trait",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 31,
+   "rows": 1,
+   "code": "80040E2C",
+   "note": "status panel (label x 152, value x 183) and party setup (x 136)",
+   "cells": [
+    [
+     36,
+     144
+    ],
+    [
+     0,
+     72
+    ]
+   ],
+   "jp": "性格",
+   "en": "Trait",
+   "status": "done"
+  },
+  {
+   "id": "label_item_owned",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 36,
+   "rows": 1,
+   "code": "8003F444",
+   "note": "item panel, label x 56, value x 92",
+   "cells": [
+    [
+     84,
+     204
+    ],
+    [
+     96,
+     204
+    ]
+   ],
+   "jp": "所持",
+   "en": "Owned",
+   "status": "done"
+  },
+  {
+   "id": "label_item_value",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 36,
+   "rows": 1,
+   "code": "8003F444",
+   "note": "item panel, label x 56, value x 92",
+   "cells": [
+    [
+     108,
+     204
+    ],
+    [
+     120,
+     204
+    ]
+   ],
+   "jp": "価値",
+   "en": "Value",
+   "status": "done"
+  },
+  {
+   "id": "label_item_effect",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 36,
+   "rows": 1,
+   "code": "8003F444",
+   "note": "item panel, label x 56, value x 92",
+   "cells": [
+    [
+     132,
+     204
+    ],
+    [
+     144,
+     204
+    ]
+   ],
+   "jp": "効果",
+   "en": "Effect",
+   "status": "done"
+  },
+  {
+   "id": "label_item_yes",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 24,
+   "rows": 1,
+   "code": "8003F444",
+   "note": "item panel, label x 56, value x 92",
+   "cells": [
+    [
+     60,
+     24
+    ],
+    [
+     168,
+     60
+    ]
+   ],
+   "jp": "あり",
+   "en": "Yes",
+   "status": "done"
+  },
+  {
+   "id": "label_item_no",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 24,
+   "rows": 1,
+   "code": "8003F444",
+   "note": "item panel, label x 56, value x 92",
+   "cells": [
+    [
+     36,
+     48
+    ],
+    [
+     60,
+     36
+    ]
+   ],
+   "jp": "なし",
+   "en": "No",
+   "status": "done"
+  },
+  {
+   "id": "label_deal_silver",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 40,
+   "rows": 1,
+   "code": "80062B78",
+   "note": "silver and trade panels, label x 32",
+   "cells": [
+    [
+     36,
+     156
+    ],
+    [
+     48,
+     156
+    ]
+   ],
+   "jp": "銀粒",
+   "en": "Silver",
+   "status": "done"
+  },
+  {
+   "id": "label_deal_max",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 40,
+   "rows": 1,
+   "code": "80062B78",
+   "note": "silver and trade panels, label x 32",
+   "cells": [
+    [
+     108,
+     180
+    ],
+    [
+     228,
+     192
+    ]
+   ],
+   "jp": "最大",
+   "en": "Max",
+   "status": "done"
+  },
+  {
+   "id": "label_deal_terms1",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 48,
+   "rows": 1,
+   "code": "80062B78",
+   "note": "silver and trade panels, label x 32",
+   "cells": [
+    [
+     60,
+     156
+    ],
+    [
+     72,
+     156
+    ],
+    [
+     132,
+     0
+    ]
+   ],
+   "jp": "条件1",
+   "en": "Terms 1",
+   "status": "done"
+  },
+  {
+   "id": "label_deal_terms2",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 48,
+   "rows": 1,
+   "code": "80062B78",
+   "note": "silver and trade panels, label x 32",
+   "cells": [
+    [
+     60,
+     156
+    ],
+    [
+     72,
+     156
+    ],
+    [
+     144,
+     0
+    ]
+   ],
+   "jp": "条件2",
+   "en": "Terms 2",
+   "status": "done"
+  },
+  {
+   "id": "label_deal_wanted",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 48,
+   "rows": 1,
+   "code": "80062B78",
+   "note": "silver and trade panels, label x 32",
+   "cells": [
+    [
+     0,
+     156
+    ],
+    [
+     12,
+     156
+    ],
+    [
+     24,
+     156
+    ]
+   ],
+   "jp": "目当て",
+   "en": "Wanted",
+   "status": "done"
+  },
+  {
+   "id": "label_choice_recruit",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 48,
+   "rows": 1,
+   "code": "80039170",
+   "note": "choice after a visit or a capture",
+   "cells": [
+    [
+     180,
+     204
+    ],
+    [
+     192,
+     204
+    ]
+   ],
+   "jp": "仲間",
+   "en": "Recruit",
+   "status": "done"
+  },
+  {
+   "id": "label_choice_refuse",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 48,
+   "rows": 1,
+   "code": "80033E08",
+   "note": "choice after a visit or a capture",
+   "cells": [
+    [
+     216,
+     192
+    ],
+    [
+     180,
+     60
+    ]
+   ],
+   "jp": "断る",
+   "en": "Refuse",
+   "status": "done"
+  },
+  {
+   "id": "label_choice_release",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 48,
+   "rows": 1,
+   "code": "80039170",
+   "note": "choice after a visit or a capture",
+   "cells": [
+    [
+     240,
+     132
+    ],
+    [
+     12,
+     192
+    ],
+    [
+     108,
+     132
+    ]
+   ],
+   "jp": "逃がす",
+   "en": "Release",
+   "status": "done"
+  },
+  {
+   "id": "label_choice_execute",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 48,
+   "rows": 1,
+   "code": "80039170",
+   "note": "choice after a visit or a capture",
+   "cells": [
+    [
+     228,
+     132
+    ],
+    [
+     180,
+     60
+    ]
+   ],
+   "jp": "斬る",
+   "en": "Execute",
+   "status": "done"
+  },
+  {
+   "id": "label_raid_troops",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 40,
+   "rows": 1,
+   "code": "8003B528",
+   "note": "attack on the party: head count, strength and the two choices",
+   "cells": [
+    [
+     156,
+     180
+    ],
+    [
+     228,
+     156
+    ]
+   ],
+   "jp": "人数",
+   "en": "Troops",
+   "status": "done"
+  },
+  {
+   "id": "label_raid_power",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 40,
+   "rows": 1,
+   "code": "8003B528",
+   "note": "attack on the party: head count, strength and the two choices",
+   "cells": [
+    [
+     24,
+     132
+    ],
+    [
+     84,
+     144
+    ]
+   ],
+   "jp": "戦力",
+   "en": "Power",
+   "status": "done"
+  },
+  {
+   "id": "label_raid_fight",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 48,
+   "rows": 1,
+   "code": "8003B528",
+   "note": "attack on the party: head count, strength and the two choices",
+   "cells": [
+    [
+     24,
+     132
+    ],
+    [
+     168,
+     156
+    ]
+   ],
+   "jp": "戦う",
+   "en": "Fight",
+   "status": "done"
+  },
+  {
+   "id": "label_raid_retreat",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 48,
+   "rows": 1,
+   "code": "8003B528",
+   "note": "attack on the party: head count, strength and the two choices",
+   "cells": [
+    [
+     192,
+     192
+    ],
+    [
+     204,
+     192
+    ]
+   ],
+   "jp": "退却",
+   "en": "Retreat",
+   "status": "done"
+  },
+  {
+   "id": "label_name_done",
+   "table": "label",
+   "box": "label",
+   "encoding": "font_cells",
+   "max": 40,
+   "rows": 1,
+   "code": "800A3D88",
+   "note": "name entry, x 112",
+   "cells": [
+    [
+     84,
+     168
+    ],
+    [
+     96,
+     168
+    ]
+   ],
+   "jp": "終了",
+   "en": "Done",
+   "status": "done"
+  },
+  {
+   "id": "notice_00",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002EA00",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     0,
+     132
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     180,
+     120
+    ],
+    [
+     36,
+     60
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     108,
+     132
+    ]
+   ],
+   "jp": "移動済みです",
+   "en": "You've already moved.",
+   "status": "done"
+  },
+  {
+   "id": "notice_01",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002EB60",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     132,
+     120
+    ],
+    [
+     144,
+     120
+    ],
+    [
+     156,
+     120
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     180,
+     120
+    ],
+    [
+     36,
+     60
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     108,
+     132
+    ]
+   ],
+   "jp": "全員行動済みです",
+   "en": "Everyone has acted.",
+   "status": "done"
+  },
+  {
+   "id": "notice_02",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002EBCC",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     108,
+     192
+    ],
+    [
+     120,
+     192
+    ],
+    [
+     12,
+     192
+    ],
+    [
+     12,
+     180
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     36
+    ],
+    [
+     24,
+     72
+    ]
+   ],
+   "jp": "相手がいません",
+   "en": "There is no one\nto target.",
+   "status": "done"
+  },
+  {
+   "id": "notice_03",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002EC2C",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     36,
+     156
+    ],
+    [
+     12,
+     192
+    ],
+    [
+     60,
+     24
+    ],
+    [
+     168,
+     60
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     36
+    ],
+    [
+     24,
+     72
+    ]
+   ],
+   "jp": "銀がありません",
+   "en": "You have no silver.",
+   "status": "done"
+  },
+  {
+   "id": "notice_04",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002EC88",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     0,
+     132
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     192,
+     24
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     36
+    ],
+    [
+     24,
+     72
+    ]
+   ],
+   "jp": "移動できません",
+   "en": "You can't move.",
+   "status": "done"
+  },
+  {
+   "id": "notice_05",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002ECEC",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     48,
+     108
+    ],
+    [
+     12,
+     120
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     36,
+     120
+    ],
+    [
+     12,
+     192
+    ],
+    [
+     240,
+     144
+    ],
+    [
+     216,
+     180
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     108,
+     132
+    ]
+   ],
+   "jp": "メンバーが一杯です",
+   "en": "The party is full.",
+   "status": "done"
+  },
+  {
+   "id": "notice_06",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002ED68",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     108,
+     156
+    ],
+    [
+     12,
+     192
+    ],
+    [
+     60,
+     24
+    ],
+    [
+     168,
+     60
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     36
+    ],
+    [
+     24,
+     72
+    ]
+   ],
+   "jp": "宝がありません",
+   "en": "You have no treasure.",
+   "status": "done"
+  },
+  {
+   "id": "notice_07",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002EDC4",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     48,
+     108
+    ],
+    [
+     12,
+     120
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     36,
+     120
+    ],
+    [
+     12,
+     192
+    ],
+    [
+     12,
+     180
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     36
+    ],
+    [
+     24,
+     72
+    ]
+   ],
+   "jp": "メンバーがいません",
+   "en": "There are no members.",
+   "status": "done"
+  },
+  {
+   "id": "notice_08",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002EE3C",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     156,
+     108
+    ],
+    [
+     240,
+     96
+    ],
+    [
+     12,
+     120
+    ],
+    [
+     12,
+     192
+    ],
+    [
+     60,
+     24
+    ],
+    [
+     168,
+     60
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     36
+    ],
+    [
+     24,
+     72
+    ]
+   ],
+   "jp": "リボンがありません",
+   "en": "You have no ribbons.",
+   "status": "done"
+  },
+  {
+   "id": "notice_09",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002EEB8",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     48,
+     108
+    ],
+    [
+     12,
+     120
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     36,
+     120
+    ],
+    [
+     12,
+     192
+    ],
+    [
+     240,
+     144
+    ],
+    [
+     216,
+     180
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     0,
+     192
+    ],
+    [
+     48,
+     192
+    ],
+    [
+     204,
+     180
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "メンバーが一杯です\n誰を外しますか？",
+   "en": "The party is full.\nWho will you remove?",
+   "status": "done"
+  },
+  {
+   "id": "notice_10",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002EF88",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     192,
+     120
+    ],
+    [
+     204,
+     120
+    ],
+    [
+     84,
+     48
+    ],
+    [
+     192,
+     132
+    ],
+    [
+     204,
+     132
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     24,
+     0
+    ],
+    [
+     0,
+     192
+    ],
+    [
+     48,
+     192
+    ],
+    [
+     156,
+     120
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     108,
+     36
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "援軍の依頼です。\n誰を行かせますか？",
+   "en": "They ask for aid.\nWho will you send?",
+   "status": "done"
+  },
+  {
+   "id": "notice_11",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002F018",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     48,
+     180
+    ],
+    [
+     84,
+     48
+    ],
+    [
+     120,
+     132
+    ],
+    [
+     36,
+     120
+    ],
+    [
+     144,
+     132
+    ],
+    [
+     156,
+     132
+    ],
+    [
+     72,
+     180
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     192,
+     120
+    ],
+    [
+     204,
+     120
+    ],
+    [
+     48,
+     192
+    ],
+    [
+     192,
+     132
+    ],
+    [
+     204,
+     132
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     168,
+     24
+    ]
+   ],
+   "jp": "どのパーティに、\n援軍を依頼しますか",
+   "en": "Which party will\nyou ask for aid?",
+   "status": "done"
+  },
+  {
+   "id": "notice_12",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002F0E0",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     192,
+     120
+    ],
+    [
+     204,
+     120
+    ],
+    [
+     192,
+     132
+    ],
+    [
+     204,
+     132
+    ],
+    [
+     84,
+     48
+    ],
+    [
+     204,
+     204
+    ],
+    [
+     216,
+     204
+    ],
+    [
+     72,
+     180
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     0,
+     192
+    ],
+    [
+     48,
+     192
+    ],
+    [
+     156,
+     120
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     108,
+     36
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "援軍依頼の使者に、\n誰を行かせますか？",
+   "en": "Who will you send\nto ask for aid?",
+   "status": "done"
+  },
+  {
+   "id": "notice_13",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002F1B0",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     192,
+     168
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     12,
+     180
+    ],
+    [
+     156,
+     108
+    ],
+    [
+     36,
+     120
+    ],
+    [
+     156,
+     84
+    ],
+    [
+     36,
+     120
+    ],
+    [
+     72,
+     180
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     0,
+     192
+    ],
+    [
+     12,
+     192
+    ],
+    [
+     36,
+     48
+    ],
+    [
+     168,
+     60
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "新しいリーダーに、\n誰がなりますか？",
+   "en": "Who will be the\nnew leader?",
+   "status": "done"
+  },
+  {
+   "id": "notice_14",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002F268",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     24,
+     168
+    ],
+    [
+     36,
+     168
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     180,
+     60
+    ],
+    [
+     48,
+     108
+    ],
+    [
+     12,
+     120
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     36,
+     120
+    ],
+    [
+     12,
+     192
+    ],
+    [
+     12,
+     180
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     36
+    ],
+    [
+     24,
+     72
+    ],
+    [
+     24,
+     0
+    ]
+   ],
+   "jp": "解雇するメンバーが\nいません。",
+   "en": "There is no one\nto dismiss.",
+   "status": "done"
+  },
+  {
+   "id": "notice_15",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002F320",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     48,
+     72
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     144,
+     132
+    ],
+    [
+     156,
+     168
+    ],
+    [
+     48,
+     192
+    ],
+    [
+     204,
+     180
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     144,
+     60
+    ],
+    [
+     204,
+     60
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     12,
+     180
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "アイテムを外します\nよろしいですか？",
+   "en": "The item will be\nremoved. Is that OK?",
+   "status": "done"
+  },
+  {
+   "id": "notice_16",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002F3E0",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     48,
+     72
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     144,
+     132
+    ],
+    [
+     156,
+     168
+    ],
+    [
+     48,
+     192
+    ],
+    [
+     240,
+     192
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     144,
+     60
+    ],
+    [
+     204,
+     60
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     12,
+     180
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "アイテムを渡します\nよろしいですか？",
+   "en": "The item will be\ngiven. Is that OK?",
+   "status": "done"
+  },
+  {
+   "id": "notice_17",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002F4A4",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     48,
+     72
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     144,
+     132
+    ],
+    [
+     156,
+     168
+    ],
+    [
+     48,
+     192
+    ],
+    [
+     144,
+     156
+    ],
+    [
+     36,
+     180
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     144,
+     60
+    ],
+    [
+     204,
+     60
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     12,
+     180
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "アイテムを換えます\nよろしいですか？",
+   "en": "The items will be\nswapped. Is that OK?",
+   "status": "done"
+  },
+  {
+   "id": "notice_18",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002F568",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     0,
+     168
+    ],
+    [
+     12,
+     168
+    ],
+    [
+     48,
+     192
+    ],
+    [
+     216,
+     168
+    ],
+    [
+     192,
+     24
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     24,
+     0
+    ],
+    [
+     12,
+     180
+    ],
+    [
+     48,
+     204
+    ],
+    [
+     60,
+     204
+    ],
+    [
+     204,
+     204
+    ],
+    [
+     12,
+     180
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "宴会を開きます。\nいくら使いますか？",
+   "en": "Let's hold a feast.\nHow much to spend?",
+   "status": "done"
+  },
+  {
+   "id": "notice_19",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002F628",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     0,
+     168
+    ],
+    [
+     12,
+     168
+    ],
+    [
+     48,
+     192
+    ],
+    [
+     216,
+     168
+    ],
+    [
+     192,
+     24
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     24,
+     0
+    ],
+    [
+     144,
+     60
+    ],
+    [
+     204,
+     60
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     12,
+     180
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "宴会を開きます。\nよろしいですか？",
+   "en": "Let's hold a feast.\nIs that OK?",
+   "status": "done"
+  },
+  {
+   "id": "notice_20",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002F6E4",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     228,
+     108
+    ],
+    [
+     240,
+     108
+    ],
+    [
+     84,
+     48
+    ],
+    [
+     192,
+     132
+    ],
+    [
+     204,
+     132
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     24,
+     0
+    ],
+    [
+     0,
+     192
+    ],
+    [
+     48,
+     192
+    ],
+    [
+     156,
+     120
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     108,
+     36
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "試合の依頼です。\n誰を行かせますか？",
+   "en": "They ask for a match.\nWho will you send?",
+   "status": "done"
+  },
+  {
+   "id": "notice_21",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002F7B4",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     228,
+     108
+    ],
+    [
+     240,
+     108
+    ],
+    [
+     48,
+     192
+    ],
+    [
+     216,
+     192
+    ],
+    [
+     168,
+     60
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     24,
+     0
+    ],
+    [
+     144,
+     60
+    ],
+    [
+     204,
+     60
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     12,
+     180
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "試合を断ります。\nよろしいですか？",
+   "en": "Refuse the match.\nIs that OK?",
+   "status": "done"
+  },
+  {
+   "id": "notice_22",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 2,
+   "code": "8002F87C",
+   "note": "9x2 cells under the command window, x 8",
+   "cells": [
+    [
+     144,
+     180
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     240,
+     96
+    ],
+    [
+     48,
+     168
+    ],
+    [
+     12,
+     120
+    ],
+    [
+     48,
+     192
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     156,
+     24
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     24,
+     156
+    ],
+    [
+     240,
+     216
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     12,
+     180
+    ],
+    [
+     24,
+     0
+    ]
+   ],
+   "jp": "何かボタンを、\nおして下さい。",
+   "en": "Press any button.",
+   "status": "done"
+  },
+  {
+   "id": "goodbye_0",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 204,
+   "rows": 1,
+   "code": "8002CD74",
+   "note": "end of the game, x 72",
+   "cells": [
+    [
+     156,
+     24
+    ],
+    [
+     216,
+     216
+    ],
+    [
+     192,
+     60
+    ],
+    [
+     228,
+     216
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     156,
+     36
+    ],
+    [
+     24,
+     0
+    ]
+   ],
+   "jp": "お疲れ様でした。",
+   "en": "Thank you for playing.",
+   "status": "done"
+  },
+  {
+   "id": "goodbye_1",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 204,
+   "rows": 1,
+   "code": "8002CD74",
+   "note": "end of the game, x 72",
+   "cells": [
+    [
+     192,
+     228
+    ],
+    [
+     204,
+     228
+    ],
+    [
+     48,
+     192
+    ],
+    [
+     156,
+     12
+    ],
+    [
+     48,
+     12
+    ],
+    [
+     48,
+     12
+    ],
+    [
+     72,
+     180
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     24,
+     156
+    ],
+    [
+     240,
+     216
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     12,
+     180
+    ],
+    [
+     24,
+     0
+    ]
+   ],
+   "jp": "電源をOFFにして下さい。",
+   "en": "Please turn off the power.",
+   "status": "done"
+  },
+  {
+   "id": "fallen",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 96,
+   "rows": 1,
+   "code": "8002D138",
+   "note": "after a force name, x 112",
+   "cells": [
+    [
+     0,
+     180
+    ],
+    [
+     216,
+     60
+    ],
+    [
+     240,
+     60
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     156,
+     36
+    ],
+    [
+     84,
+     0
+    ]
+   ],
+   "jp": "は滅亡しました…",
+   "en": "has fallen...",
+   "status": "done"
+  },
+  {
+   "id": "raid_trapped",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 1,
+   "code": "8003B528",
+   "note": "attack on the party",
+   "cells": [
+    [
+     240,
+     132
+    ],
+    [
+     0,
+     36
+    ],
+    [
+     60,
+     204
+    ],
+    [
+     192,
+     60
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     36
+    ],
+    [
+     24,
+     72
+    ],
+    [
+     24,
+     0
+    ]
+   ],
+   "jp": "逃げられません。",
+   "en": "There is no escape.",
+   "status": "done"
+  },
+  {
+   "id": "raid_must",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 1,
+   "code": "8003B528",
+   "note": "attack on the party",
+   "cells": [
+    [
+     24,
+     132
+    ],
+    [
+     12,
+     180
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     24,
+     0
+    ]
+   ],
+   "jp": "戦います。",
+   "en": "You must fight.",
+   "status": "done"
+  },
+  {
+   "id": "raid_ask",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 1,
+   "code": "8003B528",
+   "note": "attack on the party",
+   "cells": [
+    [
+     48,
+     180
+    ],
+    [
+     168,
+     156
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "どうしますか？",
+   "en": "What will you do?",
+   "status": "done"
+  },
+  {
+   "id": "trade_ask",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 1,
+   "code": "80062EF0",
+   "note": "trade confirm",
+   "cells": [
+    [
+     48,
+     132
+    ],
+    [
+     144,
+     156
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "交換しますか？",
+   "en": "Make the trade?",
+   "status": "done"
+  },
+  {
+   "id": "spend_ask",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 1,
+   "code": "8006337C",
+   "note": "silver for an invitation",
+   "cells": [
+    [
+     12,
+     180
+    ],
+    [
+     48,
+     204
+    ],
+    [
+     60,
+     204
+    ],
+    [
+     204,
+     204
+    ],
+    [
+     12,
+     180
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "いくら使いますか？",
+   "en": "How much to spend?",
+   "status": "done"
+  },
+  {
+   "id": "recruit_ask",
+   "table": "notice",
+   "box": "notice",
+   "encoding": "font_cells",
+   "max": 112,
+   "rows": 1,
+   "code": "80075C04",
+   "note": "someone found while searching",
+   "cells": [
+    [
+     180,
+     204
+    ],
+    [
+     192,
+     204
+    ],
+    [
+     72,
+     180
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     24,
+     60
+    ],
+    [
+     108,
+     132
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     120,
+     120
+    ]
+   ],
+   "jp": "仲間にしますか？",
+   "en": "Recruit them?",
+   "status": "done"
+  }
+ ]
+}

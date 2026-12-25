@@ -30,8 +30,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "あきらかにふりなこうしょうだ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "The terms are\nclearly bad.",
+   "status": "done"
   },
   {
    "id": "deal_mood_001",
@@ -44,8 +44,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "たくわえが　　　こころもとない。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Our reserves\nare looking thin.",
+   "status": "done"
   },
   {
    "id": "deal_mood_002",
@@ -58,8 +58,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "ほかに　いくものはいないか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Is there no one\nelse to go?",
+   "status": "done"
   },
   {
    "id": "deal_mood_003",
@@ -72,8 +72,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "わたしには、　　じしんがないな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'm not confident\nabout this.",
+   "status": "done"
   },
   {
    "id": "deal_mood_004",
@@ -86,8 +86,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "かんがえなおしたほうがよいか…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Maybe we should\nthink again...",
+   "status": "done"
   },
   {
    "id": "deal_mood_005",
@@ -100,8 +100,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "てばなすとは　　おもえない…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I doubt they'd\npart with it...",
+   "status": "done"
   },
   {
    "id": "deal_mood_006",
@@ -114,8 +114,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "ほかにあたった　ほうがよいかと…",
-   "en": "",
-   "status": "untranslated"
+   "en": "We'd do better\nto ask others...",
+   "status": "done"
   },
   {
    "id": "deal_mood_007",
@@ -128,8 +128,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "むずかしい　　　ところかな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "This could be\na hard one.",
+   "status": "done"
   },
   {
    "id": "deal_mood_008",
@@ -142,8 +142,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "かちかんが　　　おなじならば…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "If they value\nit as we do...",
+   "status": "done"
   },
   {
    "id": "deal_mood_009",
@@ -156,8 +156,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "なんとかなる　　とおもう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I think it'll work out.",
+   "status": "done"
   },
   {
    "id": "deal_mood_010",
@@ -170,8 +170,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "いいじょうけん　ならば…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "If the terms\nare good...",
+   "status": "done"
   },
   {
    "id": "deal_mood_011",
@@ -184,8 +184,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "どうだろう　　　むずかしいな…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I wonder...\nIt'll be hard...",
+   "status": "done"
   },
   {
    "id": "deal_mood_012",
@@ -198,8 +198,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "こうしょうする　かちはある。",
-   "en": "",
-   "status": "untranslated"
+   "en": "It's worth\nnegotiating.",
+   "status": "done"
   },
   {
    "id": "deal_mood_013",
@@ -212,8 +212,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "かちかんがおなじならばよいが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I hope they\nvalue it as we do.",
+   "status": "done"
   },
   {
    "id": "deal_mood_014",
@@ -226,8 +226,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "じょうけんしだいでは…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "It depends on\nthe terms...",
+   "status": "done"
   },
   {
    "id": "deal_mood_015",
@@ -240,8 +240,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "なんとか　なる　でしょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "We'll manage\nit somehow.",
+   "status": "done"
   },
   {
    "id": "deal_mood_016",
@@ -254,8 +254,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "ことは　うまく　はこぶだろう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Things should\ngo smoothly.",
+   "status": "done"
   },
   {
    "id": "deal_mood_017",
@@ -268,8 +268,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "かならずや　　　てにいれてみせる",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll get it,\nwithout fail.",
+   "status": "done"
   },
   {
    "id": "deal_mood_018",
@@ -282,8 +282,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "まかせて　　　　もらおうかな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "How about you\nleave it to me?",
+   "status": "done"
   },
   {
    "id": "deal_mood_019",
@@ -296,8 +296,8 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "せいりつまちがいない！",
-   "en": "",
-   "status": "untranslated"
+   "en": "The deal's as\ngood as done!",
+   "status": "done"
   },
   {
    "id": "invite_mood_000",
@@ -310,8 +310,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "ムリだと　　　　おもう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I think it's\nimpossible.",
+   "status": "done"
   },
   {
    "id": "invite_mood_001",
@@ -324,8 +324,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "ことわられる　　ようなきが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I feel like we'll\nbe refused.",
+   "status": "done"
   },
   {
    "id": "invite_mood_002",
@@ -338,8 +338,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "じさんきんが　　すくないかな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Is our gift of\nmoney too small?",
+   "status": "done"
   },
   {
    "id": "invite_mood_003",
@@ -352,8 +352,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "こんなもので　　くるかな？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Will this much\nbring them?",
+   "status": "done"
   },
   {
    "id": "invite_mood_004",
@@ -366,8 +366,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "じかんの　　　　ムダになるかな…",
-   "en": "",
-   "status": "untranslated"
+   "en": "It may be a\nwaste of time...",
+   "status": "done"
   },
   {
    "id": "invite_mood_005",
@@ -380,8 +380,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "ほか格　　　　　あたったほうが…",
-   "en": "",
-   "status": "untranslated"
+   "en": "We'd better try\nelsewhere...",
+   "status": "done"
   },
   {
    "id": "invite_mood_006",
@@ -394,8 +394,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "ほかのひとに　　したほうが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Better to ask\nsomeone else...",
+   "status": "done"
   },
   {
    "id": "invite_mood_007",
@@ -408,8 +408,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "くるかどうか　　わからないな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "No telling if\nthey'd come.",
+   "status": "done"
   },
   {
    "id": "invite_mood_008",
@@ -422,8 +422,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "いくだけ　　　　いってみよう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's at least\ngo and see.",
+   "status": "done"
   },
   {
    "id": "invite_mood_009",
@@ -436,8 +436,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "どうだろう　　　いってみるか。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I wonder...\nShall we go?",
+   "status": "done"
   },
   {
    "id": "invite_mood_010",
@@ -450,8 +450,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "しんちょうに　　かんがえてから。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's think it\nover carefully.",
+   "status": "done"
   },
   {
    "id": "invite_mood_011",
@@ -464,8 +464,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "びみょうな　　　ところか…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "It could go\neither way...",
+   "status": "done"
   },
   {
    "id": "invite_mood_012",
@@ -478,8 +478,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "たぶん　　　　　くるかと…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I think they'll\ncome...",
+   "status": "done"
   },
   {
    "id": "invite_mood_013",
@@ -492,8 +492,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "とりあえず　　　さそってみよう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's ask\nthem and see.",
+   "status": "done"
   },
   {
    "id": "invite_mood_014",
@@ -506,8 +506,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "なかまに　　　　いれたい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'd like to have\nthem with us.",
+   "status": "done"
   },
   {
    "id": "invite_mood_015",
@@ -520,8 +520,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "くるような　　　きがする。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I've a feeling\nthey'll come.",
+   "status": "done"
   },
   {
    "id": "invite_mood_016",
@@ -534,8 +534,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "よろこんで　　　さんじるはず。",
-   "en": "",
-   "status": "untranslated"
+   "en": "They should be\nglad to come.",
+   "status": "done"
   },
   {
    "id": "invite_mood_017",
@@ -548,8 +548,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "すぐにでも　　　むかえにいこう！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's go and get\nthem at once!",
+   "status": "done"
   },
   {
    "id": "invite_mood_018",
@@ -562,8 +562,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "さっそく　　　　なかまに！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's recruit\nthem right away!",
+   "status": "done"
   },
   {
    "id": "invite_mood_019",
@@ -576,8 +576,8 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "きっとせいこう　するはず。",
-   "en": "",
-   "status": "untranslated"
+   "en": "It's sure to\nbe a success.",
+   "status": "done"
   },
   {
    "id": "farewell_000",
@@ -590,8 +590,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "せいせいしたぜ　あばよ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Good riddance\nto you. So long!",
+   "status": "done"
   },
   {
    "id": "farewell_001",
@@ -604,8 +604,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "いつか　おまえ　のろわれるぞ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "You'll be\ncursed one day.",
+   "status": "done"
   },
   {
    "id": "farewell_002",
@@ -618,8 +618,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "もう、にどと　　あうことはない。",
-   "en": "",
-   "status": "untranslated"
+   "en": "We'll never\nmeet again.",
+   "status": "done"
   },
   {
    "id": "farewell_003",
@@ -632,8 +632,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "いつか　こうかいさせてやる。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Someday I'll\nmake you sorry.",
+   "status": "done"
   },
   {
    "id": "farewell_004",
@@ -646,8 +646,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "しかたがないな　わかれのときだ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "So be it. It's\ntime to part.",
+   "status": "done"
   },
   {
    "id": "farewell_005",
@@ -660,8 +660,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "おろかな…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "How foolish...",
+   "status": "done"
   },
   {
    "id": "farewell_006",
@@ -674,8 +674,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "ほぅ…　　　　　しかたがないな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I see... Well,\nthat's that.",
+   "status": "done"
   },
   {
    "id": "farewell_007",
@@ -688,8 +688,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "やめてやるぜ！　ははは………。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fine, I quit!\nHahaha...",
+   "status": "done"
   },
   {
    "id": "farewell_008",
@@ -702,8 +702,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "つぎにあうときはせんじょうだな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Next time, it'll\nbe in battle.",
+   "status": "done"
   },
   {
    "id": "farewell_009",
@@ -716,8 +716,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "なにも…………、いうことはない。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I have nothing...\nto say.",
+   "status": "done"
   },
   {
    "id": "farewell_010",
@@ -730,8 +730,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "それが…　　　　こたえなのか…？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Is that... your\nanswer...?",
+   "status": "done"
   },
   {
    "id": "farewell_011",
@@ -744,8 +744,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "げんきでな！！　またあおう！！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Take care!! We'll\nmeet again!!",
+   "status": "done"
   },
   {
    "id": "farewell_012",
@@ -758,8 +758,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "もういちど　　　かんがえくれ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please think\nit over again!",
+   "status": "done"
   },
   {
    "id": "farewell_013",
@@ -772,8 +772,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "たのむから　　　みすてないでくれ",
-   "en": "",
-   "status": "untranslated"
+   "en": "I beg you, don't\nabandon me.",
+   "status": "done"
   },
   {
    "id": "farewell_014",
@@ -786,8 +786,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "ひどいしうちだなみそこなったぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "That's cruel. I\nmisjudged you!",
+   "status": "done"
   },
   {
    "id": "farewell_015",
@@ -800,8 +800,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "みそこなったぞ　おまえには！",
-   "en": "",
-   "status": "untranslated"
+   "en": "I thought\nbetter of you!",
+   "status": "done"
   },
   {
    "id": "farewell_016",
@@ -814,8 +814,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "ほんとうに　　　いいのか………？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Are you really...\nsure of this?",
+   "status": "done"
   },
   {
    "id": "farewell_017",
@@ -828,8 +828,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "こんなしうち格うけるとは…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "To be treated\nlike this...",
+   "status": "done"
   },
   {
    "id": "farewell_018",
@@ -842,8 +842,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "かんがえなおしてください………。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please\nreconsider......",
+   "status": "done"
   },
   {
    "id": "farewell_019",
@@ -856,8 +856,8 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "ほんきなのか！　やめてくれよ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Are you serious!?\nPlease don't!",
+   "status": "done"
   },
   {
    "id": "leader_offer_000",
@@ -870,8 +870,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "わたしには、　　とてもむりです。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I could never do it.",
+   "status": "done"
   },
   {
    "id": "leader_offer_001",
@@ -884,8 +884,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "ほかにてきにんがいるのでは…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Surely others\nsuit it better...",
+   "status": "done"
   },
   {
    "id": "leader_offer_002",
@@ -898,8 +898,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "こんなたいにんははたせません。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I can't fulfill\nsuch a duty.",
+   "status": "done"
   },
   {
    "id": "leader_offer_003",
@@ -912,8 +912,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "わたしには　　　じしんがない。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I don't have\nthe confidence.",
+   "status": "done"
   },
   {
    "id": "leader_offer_004",
@@ -926,8 +926,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "このようなことはしんちょうに…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Such things\ncall for care...",
+   "status": "done"
   },
   {
    "id": "leader_offer_005",
@@ -940,8 +940,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "わたしには　　　みりょくが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I haven't the\ncharm for it...",
+   "status": "done"
   },
   {
    "id": "leader_offer_006",
@@ -954,8 +954,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "ひっぱっていく　じしんがない。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'm not sure I\ncan lead others.",
+   "status": "done"
   },
   {
    "id": "leader_offer_007",
@@ -968,8 +968,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "わたしには　　　むきません。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'm not suited to it.",
+   "status": "done"
   },
   {
    "id": "leader_offer_008",
@@ -982,8 +982,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "やれというのならやりますが…。　",
-   "en": "",
-   "status": "untranslated"
+   "en": "If you tell\nme to, I will...",
+   "status": "done"
   },
   {
    "id": "leader_offer_009",
@@ -996,8 +996,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "ほかのものが、　みとめるかどうか",
-   "en": "",
-   "status": "untranslated"
+   "en": "Will the others\naccept me?",
+   "status": "done"
   },
   {
    "id": "leader_offer_010",
@@ -1010,8 +1010,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "あとでこうかい　しませんな？",
-   "en": "",
-   "status": "untranslated"
+   "en": "You won't regret\nthis later?",
+   "status": "done"
   },
   {
    "id": "leader_offer_011",
@@ -1024,8 +1024,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "わたしいがいにもてきにんが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "There are\nothers fit for it...",
+   "status": "done"
   },
   {
    "id": "leader_offer_012",
@@ -1038,8 +1038,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "せいいっぱい　　がんばります！　",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll do my\nvery best!",
+   "status": "done"
   },
   {
    "id": "leader_offer_013",
@@ -1052,8 +1052,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "ここはひとつ、　わたしに…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Perhaps you'd\nleave this to me?",
+   "status": "done"
   },
   {
    "id": "leader_offer_014",
@@ -1066,8 +1066,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "ひきうけましょうおまかせ格！",
-   "en": "",
-   "status": "untranslated"
+   "en": "I accept.\nLeave it to me!",
+   "status": "done"
   },
   {
    "id": "leader_offer_015",
@@ -1080,8 +1080,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "わたしが　　　　やりましょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I shall do it.",
+   "status": "done"
   },
   {
    "id": "leader_offer_016",
@@ -1094,8 +1094,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "わたしにすべて　おまかせください",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please leave\neverything to me.",
+   "status": "done"
   },
   {
    "id": "leader_offer_017",
@@ -1108,8 +1108,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "ぜひ、わたしに　やらせてください",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please, you must\nlet me do it!",
+   "status": "done"
   },
   {
    "id": "leader_offer_018",
@@ -1122,8 +1122,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "わたしいがいにはおりませんな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "There's no one\nelse but me.",
+   "status": "done"
   },
   {
    "id": "leader_offer_019",
@@ -1136,8 +1136,8 @@
    "box": "leader_offer",
    "encoding": "drawtext",
    "jp": "ひきうけた！　　おまかせあれ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll take it!\nCount on me!",
+   "status": "done"
   },
   {
    "id": "ally_mood_000",
@@ -1150,8 +1150,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "はんたいです。　ことわるでしょう",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'm against it.\nThey'll refuse.",
+   "status": "done"
   },
   {
    "id": "ally_mood_001",
@@ -1164,8 +1164,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "むだあしに　　　おわるでしょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "It'll end up a\nwasted trip.",
+   "status": "done"
   },
   {
    "id": "ally_mood_002",
@@ -1178,8 +1178,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "かれらは　　　　しんようできない",
-   "en": "",
-   "status": "untranslated"
+   "en": "They can't\nbe trusted.",
+   "status": "done"
   },
   {
    "id": "ally_mood_003",
@@ -1192,8 +1192,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "わざわざ　　　　こないでしょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "They won't\nbother to come.",
+   "status": "done"
   },
   {
    "id": "ally_mood_004",
@@ -1206,8 +1206,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "こないような　　きがします。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I've a feeling\nthey won't come.",
+   "status": "done"
   },
   {
    "id": "ally_mood_005",
@@ -1220,8 +1220,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "かのうせいは、　ひくいですよ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "The chances\nare slim.",
+   "status": "done"
   },
   {
    "id": "ally_mood_006",
@@ -1234,8 +1234,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "かれらは　　　　よばないほうが…",
-   "en": "",
-   "status": "untranslated"
+   "en": "Better not to\ncall on them...",
+   "status": "done"
   },
   {
    "id": "ally_mood_007",
@@ -1248,8 +1248,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "わたしがいってもくるかどうか…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Would they come\neven if I went?",
+   "status": "done"
   },
   {
    "id": "ally_mood_008",
@@ -1262,8 +1262,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "けっかは、　　　わかりません。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I can't say how\nit'll turn out.",
+   "status": "done"
   },
   {
    "id": "ally_mood_009",
@@ -1276,8 +1276,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "くるかどうか、　わかりませんが。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I can't say if\nthey'll come.",
+   "status": "done"
   },
   {
    "id": "ally_mood_010",
@@ -1290,8 +1290,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "とりあえず、　　よんでみようか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shall we call on\nthem anyway?",
+   "status": "done"
   },
   {
    "id": "ally_mood_011",
@@ -1304,8 +1304,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "はなしがあえば　よいのだが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I hope we can\nsee eye to eye...",
+   "status": "done"
   },
   {
    "id": "ally_mood_012",
@@ -1318,8 +1318,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "おそらく、　　　くるでしょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "They'll\nprobably come.",
+   "status": "done"
   },
   {
    "id": "ally_mood_013",
@@ -1332,8 +1332,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "なんとか　　　　つれてきます。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll bring them\nsomehow.",
+   "status": "done"
   },
   {
    "id": "ally_mood_014",
@@ -1346,8 +1346,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "はなしがあえば　くるでしょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "If we agree,\nthey'll come.",
+   "status": "done"
   },
   {
    "id": "ally_mood_015",
@@ -1360,8 +1360,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "ためしに　　　　よんでみるか。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's try calling\non them.",
+   "status": "done"
   },
   {
    "id": "ally_mood_016",
@@ -1374,8 +1374,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "かならずたすけにくるでしょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "They'll surely\ncome to our aid.",
+   "status": "done"
   },
   {
    "id": "ally_mood_017",
@@ -1388,8 +1388,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "かならず　　　　つれてきます。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll bring them,\nfor certain.",
+   "status": "done"
   },
   {
    "id": "ally_mood_018",
@@ -1402,8 +1402,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "きたいして　　　まってほしい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Look forward\nto good news.",
+   "status": "done"
   },
   {
    "id": "ally_mood_019",
@@ -1416,8 +1416,8 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "わたしにすべて　まかせてほしい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Leave it all to\nme, please.",
+   "status": "done"
   },
   {
    "id": "ally_talk_000",
@@ -1430,8 +1430,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "いっしょに　　　たたかいましょう",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's fight\nside by side.",
+   "status": "done"
   },
   {
    "id": "ally_talk_001",
@@ -1444,8 +1444,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "たたかいだ！　　て格かしてくれ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "It's war! Lend\nus a hand!",
+   "status": "done"
   },
   {
    "id": "ally_talk_002",
@@ -1458,8 +1458,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "やつら格　　　　ともにたおそう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's defeat\nthem together.",
+   "status": "done"
   },
   {
    "id": "ally_talk_003",
@@ -1472,8 +1472,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "きょうどうして、せめませんか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shall we launch\na joint attack?",
+   "status": "done"
   },
   {
    "id": "ally_talk_004",
@@ -1486,8 +1486,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "ちから格あわせ　たたかおう！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's join forces\nand fight!",
+   "status": "done"
   },
   {
    "id": "ally_talk_005",
@@ -1500,8 +1500,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "われわれ格　　　たすけてくれぬか",
-   "en": "",
-   "status": "untranslated"
+   "en": "Won't you come\nto our aid?",
+   "status": "done"
   },
   {
    "id": "ally_talk_006",
@@ -1514,8 +1514,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "たすけにきては　いただけないか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Could you please\ncome and help?",
+   "status": "done"
   },
   {
    "id": "ally_talk_007",
@@ -1528,8 +1528,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "おちから格　　　おかしねがいたい",
-   "en": "",
-   "status": "untranslated"
+   "en": "Pray lend us\nyour strength.",
+   "status": "done"
   },
   {
    "id": "ally_talk_008",
@@ -1542,8 +1542,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "ぜひ　　　　　　おちから格！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please, lend us\nyour strength!",
+   "status": "done"
   },
   {
    "id": "ally_talk_009",
@@ -1556,8 +1556,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "てきがせめてきたたすけてくれ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "We're under\nattack. Help us.",
+   "status": "done"
   },
   {
    "id": "ally_talk_010",
@@ -1570,8 +1570,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "かたじけない。　かんしゃいたす。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Much obliged. My\nthanks to you.",
+   "status": "done"
   },
   {
    "id": "ally_talk_011",
@@ -1584,8 +1584,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "ありがたい。　　すぐしたく格！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Thank you. Get\nready at once!",
+   "status": "done"
   },
   {
    "id": "ally_talk_012",
@@ -1598,8 +1598,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "これは　　　　　こころづよい！",
-   "en": "",
-   "status": "untranslated"
+   "en": "How reassuring\nthis is!",
+   "status": "done"
   },
   {
    "id": "ally_talk_013",
@@ -1612,8 +1612,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "ありがたきこと！おんはわすれぬ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'm grateful! I\nshan't forget.",
+   "status": "done"
   },
   {
    "id": "ally_talk_014",
@@ -1626,8 +1626,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "あつきこころ　　いたみいります。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'm touched by\nyour kindness.",
+   "status": "done"
   },
   {
    "id": "ally_talk_015",
@@ -1640,8 +1640,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "こころない　　　ごじんだ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "What a heartless\nperson.",
+   "status": "done"
   },
   {
    "id": "ally_talk_016",
@@ -1654,8 +1654,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "しんじて　　　　おりましたが…",
-   "en": "",
-   "status": "untranslated"
+   "en": "And I believed\nin you...",
+   "status": "done"
   },
   {
    "id": "ally_talk_017",
@@ -1668,8 +1668,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "さようか…　　　いたしかたない。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I see... Then\nso be it.",
+   "status": "done"
   },
   {
    "id": "ally_talk_018",
@@ -1682,8 +1682,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "ウゥ…　　　　　むだあしとは！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Urgh... A\nwasted trip!",
+   "status": "done"
   },
   {
    "id": "ally_talk_019",
@@ -1696,8 +1696,8 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "このきかい格　　のがすとは…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "To let this\nchance slip by...",
+   "status": "done"
   },
   {
    "id": "ally_answer_000",
@@ -1710,8 +1710,8 @@
    "box": "ally_answer",
    "encoding": "drawtext",
    "jp": "ぜんぜんたすけるきがしないが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I've no wish\nto help at all...",
+   "status": "done"
   },
   {
    "id": "ally_answer_001",
@@ -1724,8 +1724,8 @@
    "box": "ally_answer",
    "encoding": "drawtext",
    "jp": "あまり　　　　　きがすすまぬ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'm not very\nkeen on it.",
+   "status": "done"
   },
   {
    "id": "ally_answer_002",
@@ -1738,8 +1738,8 @@
    "box": "ally_answer",
    "encoding": "drawtext",
    "jp": "ぎりで　　　　　たすけましょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll help,\nout of duty.",
+   "status": "done"
   },
   {
    "id": "ally_answer_003",
@@ -1752,8 +1752,8 @@
    "box": "ally_answer",
    "encoding": "drawtext",
    "jp": "めいよな　　　　ことです。",
-   "en": "",
-   "status": "untranslated"
+   "en": "It's an honor.",
+   "status": "done"
   },
   {
    "id": "ally_answer_004",
@@ -1766,8 +1766,8 @@
    "box": "ally_answer",
    "encoding": "drawtext",
    "jp": "さっそくたすけにむかいましょう！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's go to their\naid at once!",
+   "status": "done"
   },
   {
    "id": "ally_answer_005",
@@ -1780,8 +1780,8 @@
    "box": "ally_answer",
    "encoding": "drawtext",
    "jp": "たすけられることもあるでしょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "They may help\nus one day, too.",
+   "status": "done"
   },
   {
    "id": "recruit_offer_000",
@@ -1794,8 +1794,8 @@
    "box": "recruit_offer",
    "encoding": "drawtext",
    "jp": "ぜひ、なかまに　してください。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please let\nme join you.",
+   "status": "done"
   },
   {
    "id": "recruit_offer_001",
@@ -1808,8 +1808,8 @@
    "box": "recruit_offer",
    "encoding": "drawtext",
    "jp": "あなたに、　　　しかんします。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I will enter\nyour service.",
+   "status": "done"
   },
   {
    "id": "recruit_offer_002",
@@ -1822,8 +1822,8 @@
    "box": "recruit_offer",
    "encoding": "drawtext",
    "jp": "わたしのちから格かしましょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll lend you\nmy strength.",
+   "status": "done"
   },
   {
    "id": "recruit_offer_003",
@@ -1836,8 +1836,8 @@
    "box": "recruit_offer",
    "encoding": "drawtext",
    "jp": "なかまになって　あげよう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I suppose\nI'll join you.",
+   "status": "done"
   },
   {
    "id": "recruit_offer_004",
@@ -1850,8 +1850,8 @@
    "box": "recruit_offer",
    "encoding": "drawtext",
    "jp": "わたしがちからになってやろう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I shall lend\nyou my power.",
+   "status": "done"
   },
   {
    "id": "captive_000",
@@ -1864,8 +1864,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "ぜひ、なかまに　してください。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please let\nme join you.",
+   "status": "done"
   },
   {
    "id": "captive_001",
@@ -1878,8 +1878,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "さすが！　　　　みるめがある！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Well, well! You've\na good eye!",
+   "status": "done"
   },
   {
    "id": "captive_002",
@@ -1892,8 +1892,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "こうかいするぞ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "You'll regret this.",
+   "status": "done"
   },
   {
    "id": "captive_003",
@@ -1906,8 +1906,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "このうらみ……。だれかがかならず",
-   "en": "",
-   "status": "untranslated"
+   "en": "This grudge...\nSomeone will...",
+   "status": "done"
   },
   {
    "id": "captive_004",
@@ -1920,8 +1920,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "いのちだけは、　たすけてください",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please, just\nspare my life.",
+   "status": "done"
   },
   {
    "id": "captive_005",
@@ -1934,8 +1934,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "せいいっぱい　　つくします。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll serve you\nwith all I have.",
+   "status": "done"
   },
   {
    "id": "captive_006",
@@ -1948,8 +1948,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "また、あおう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "We'll meet again.",
+   "status": "done"
   },
   {
    "id": "captive_007",
@@ -1962,8 +1962,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "ぐわぁぁ……。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Gwaaah......",
+   "status": "done"
   },
   {
    "id": "captive_008",
@@ -1976,8 +1976,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "たのむ！　　　　にがしてくれ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please! Let me go.",
+   "status": "done"
   },
   {
    "id": "captive_009",
@@ -1990,8 +1990,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "しかたがない。　いっしょにいこう",
-   "en": "",
-   "status": "untranslated"
+   "en": "So be it. I'll\ncome with you.",
+   "status": "done"
   },
   {
    "id": "captive_010",
@@ -2004,8 +2004,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "ありがとう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Thank you.",
+   "status": "done"
   },
   {
    "id": "captive_011",
@@ -2018,8 +2018,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "ぐふっ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Guh!",
+   "status": "done"
   },
   {
    "id": "captive_012",
@@ -2032,8 +2032,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "にがしてくれ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let me go.",
+   "status": "done"
   },
   {
    "id": "captive_013",
@@ -2046,8 +2046,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "いつか　　　　　うらぎってやる。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll betray\nyou someday.",
+   "status": "done"
   },
   {
    "id": "captive_014",
@@ -2060,8 +2060,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "かんしゃする。　さらばだ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "You have my\nthanks. Farewell!",
+   "status": "done"
   },
   {
    "id": "captive_015",
@@ -2074,8 +2074,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "がはっ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Gah!",
+   "status": "done"
   },
   {
    "id": "captive_016",
@@ -2088,8 +2088,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "おまえなんかの　なかまにはならん",
-   "en": "",
-   "status": "untranslated"
+   "en": "I won't join the\nlikes of you!",
+   "status": "done"
   },
   {
    "id": "captive_017",
@@ -2102,8 +2102,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "おのれ！　　　　きっとにげるぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Curse you! I\nswear I'll escape!",
+   "status": "done"
   },
   {
    "id": "captive_018",
@@ -2116,8 +2116,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "また、　　　　　たたかおう！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's fight again!",
+   "status": "done"
   },
   {
    "id": "captive_019",
@@ -2130,8 +2130,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "わっはっは。　　おれがこわいのか",
-   "en": "",
-   "status": "untranslated"
+   "en": "Wahahaha. Are\nyou afraid of me?",
+   "status": "done"
   },
   {
    "id": "captive_020",
@@ -2144,8 +2144,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "なさけはいらん　きるがいい！",
-   "en": "",
-   "status": "untranslated"
+   "en": "I need no mercy.\nCut me down!",
+   "status": "done"
   },
   {
    "id": "captive_021",
@@ -2158,8 +2158,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "かならずじごくにつれていってやる",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll drag you to\nhell with me.",
+   "status": "done"
   },
   {
    "id": "captive_022",
@@ -2172,8 +2172,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "おろかものめ！　こうかいするぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "You fool! You'll\nregret this!",
+   "status": "done"
   },
   {
    "id": "captive_023",
@@ -2186,8 +2186,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "じごくで、　　　まっているぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll wait for\nyou in hell!",
+   "status": "done"
   },
   {
    "id": "captive_024",
@@ -2200,8 +2200,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "かんがえかたが、ちがう…ムリだ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "We think too\ndifferently... No.",
+   "status": "done"
   },
   {
    "id": "captive_025",
@@ -2214,8 +2214,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "いきはじは、　　さらしたくない…",
-   "en": "",
-   "status": "untranslated"
+   "en": "I won't live on\nin disgrace...",
+   "status": "done"
   },
   {
    "id": "captive_026",
@@ -2228,8 +2228,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "おまえたちの、　もとにはいかん！",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll never go\nover to you!",
+   "status": "done"
   },
   {
    "id": "captive_027",
@@ -2242,8 +2242,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "じょうだんいうなおことわりだ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "You must be\njoking. I refuse!",
+   "status": "done"
   },
   {
    "id": "captive_028",
@@ -2256,8 +2256,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "なさけ格かけた　つもりか…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Is this your idea\nof mercy...?",
+   "status": "done"
   },
   {
    "id": "captive_029",
@@ -2270,8 +2270,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "おぼえていろ！　かならずころす！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Just you wait!\nI'll kill you!",
+   "status": "done"
   },
   {
    "id": "captive_030",
@@ -2284,8 +2284,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "がぁぁ…じごくでまっているぞ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Gaaah... See\nyou in hell!",
+   "status": "done"
   },
   {
    "id": "captive_031",
@@ -2298,8 +2298,8 @@
    "box": "captive",
    "encoding": "drawtext",
    "jp": "ごふっ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Agh!",
+   "status": "done"
   },
   {
    "id": "captive_mood_000",
@@ -2312,8 +2312,8 @@
    "box": "captive_mood",
    "encoding": "drawtext",
    "jp": "まったくやくに　たたないかな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Of no use at\nall, I'd say.",
+   "status": "done"
   },
   {
    "id": "captive_mood_001",
@@ -2326,8 +2326,8 @@
    "box": "captive_mood",
    "encoding": "drawtext",
    "jp": "こいつはしんようできんな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "This one can't\nbe trusted.",
+   "status": "done"
   },
   {
    "id": "captive_mood_002",
@@ -2340,8 +2340,8 @@
    "box": "captive_mood",
    "encoding": "drawtext",
    "jp": "すこしは　　　　やくにたつかも…",
-   "en": "",
-   "status": "untranslated"
+   "en": "Might be of\na little use...",
+   "status": "done"
   },
   {
    "id": "captive_mood_003",
@@ -2354,8 +2354,8 @@
    "box": "captive_mood",
    "encoding": "drawtext",
    "jp": "こいつはなかなかいいじんざいだ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "This one's quite\na good find.",
+   "status": "done"
   },
   {
    "id": "captive_mood_004",
@@ -2368,8 +2368,8 @@
    "box": "captive_mood",
    "encoding": "drawtext",
    "jp": "こいつは！　　　すごいやつだな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "This one is\nsomething else!",
+   "status": "done"
   },
   {
    "id": "captive_mood_005",
@@ -2382,8 +2382,8 @@
    "box": "captive_mood",
    "encoding": "drawtext",
    "jp": "おぉ！　　　　　ぜひなかまに！！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ohh! We must\nhave this one!!",
+   "status": "done"
   },
   {
    "id": "invite_talk_000",
@@ -2396,8 +2396,8 @@
    "box": "invite_talk",
    "encoding": "drawtext",
    "jp": "われらの　　　　なかまに！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Come and join us!",
+   "status": "done"
   },
   {
    "id": "invite_talk_001",
@@ -2410,8 +2410,8 @@
    "box": "invite_talk",
    "encoding": "drawtext",
    "jp": "ともに、　　　　たたかいましょう",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let us fight\nside by side.",
+   "status": "done"
   },
   {
    "id": "invite_talk_002",
@@ -2424,8 +2424,8 @@
    "box": "invite_talk",
    "encoding": "drawtext",
    "jp": "おむかえに　　　まいりました。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I have come\nto escort you.",
+   "status": "done"
   },
   {
    "id": "invite_talk_003",
@@ -2438,8 +2438,8 @@
    "box": "invite_talk",
    "encoding": "drawtext",
    "jp": "あまり　　　　　きがすすまぬが…",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'm not very\nkeen on it, but...",
+   "status": "done"
   },
   {
    "id": "invite_talk_004",
@@ -2452,8 +2452,8 @@
    "box": "invite_talk",
    "encoding": "drawtext",
    "jp": "わかりました。　すぐいきましょう",
-   "en": "",
-   "status": "untranslated"
+   "en": "Understood. I'll\ncome at once.",
+   "status": "done"
   },
   {
    "id": "invite_talk_005",
@@ -2466,8 +2466,8 @@
    "box": "invite_talk",
    "encoding": "drawtext",
    "jp": "いいだろう　　　ちからになろう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Very well.\nI'll help you.",
+   "status": "done"
   },
   {
    "id": "invite_talk_006",
@@ -2480,8 +2480,8 @@
    "box": "invite_talk",
    "encoding": "drawtext",
    "jp": "あいて格　　　　まちがえてるな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "You've got the\nwrong person.",
+   "status": "done"
   },
   {
    "id": "invite_talk_007",
@@ -2494,8 +2494,8 @@
    "box": "invite_talk",
    "encoding": "drawtext",
    "jp": "ざんねんだが、　あきらめてくれ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sorry, but you'd\nbest give up.",
+   "status": "done"
   },
   {
    "id": "invite_talk_008",
@@ -2508,8 +2508,8 @@
    "box": "invite_talk",
    "encoding": "drawtext",
    "jp": "きかいがあればともにたたかうはず",
-   "en": "",
-   "status": "untranslated"
+   "en": "We may yet fight\nside by side.",
+   "status": "done"
   },
   {
    "id": "invite_talk_009",
@@ -2522,8 +2522,8 @@
    "box": "invite_talk",
    "encoding": "drawtext",
    "jp": "みながよろこぶ　でしょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Everyone will\nbe delighted.",
+   "status": "done"
   },
   {
    "id": "invite_talk_010",
@@ -2536,8 +2536,8 @@
    "box": "invite_talk",
    "encoding": "drawtext",
    "jp": "よいしらせが　　できました。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Now I've good\nnews to bring.",
+   "status": "done"
   },
   {
    "id": "invite_talk_011",
@@ -2550,8 +2550,8 @@
    "box": "invite_talk",
    "encoding": "drawtext",
    "jp": "きょうは　　　　えんかいですな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "We'll have a\nfeast today.",
+   "status": "done"
   },
   {
    "id": "invite_talk_012",
@@ -2564,8 +2564,8 @@
    "box": "invite_talk",
    "encoding": "drawtext",
    "jp": "このチャンス格　のがすとは…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "To let this\nchance slip by...",
+   "status": "done"
   },
   {
    "id": "invite_talk_013",
@@ -2578,8 +2578,8 @@
    "box": "invite_talk",
    "encoding": "drawtext",
    "jp": "くそっ！　　　　むだあしか…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Damn! A\nwasted trip...",
+   "status": "done"
   },
   {
    "id": "invite_talk_014",
@@ -2592,8 +2592,8 @@
    "box": "invite_talk",
    "encoding": "drawtext",
    "jp": "ことわるとは　　おろかな…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "How foolish,\nto refuse...",
+   "status": "done"
   },
   {
    "id": "trade_talk_000",
@@ -2606,8 +2606,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "　　　　　　格　いただきたい。",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nI'd like to have it.",
+   "status": "done"
   },
   {
    "id": "trade_talk_001",
@@ -2620,8 +2620,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "　　　　　　格　うってください。",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nPlease sell it to me.",
+   "status": "done"
   },
   {
    "id": "trade_talk_002",
@@ -2634,8 +2634,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "　　　　　　が　ほしいのだが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "\nis what I'd like...",
+   "status": "done"
   },
   {
    "id": "trade_talk_003",
@@ -2648,8 +2648,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "このくらいで、　どうですか？",
-   "en": "",
-   "status": "untranslated"
+   "en": "How about\nthis much?",
+   "status": "done"
   },
   {
    "id": "trade_talk_004",
@@ -2662,8 +2662,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "これぐらいの、　かちでしょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "It should be\nworth this much.",
+   "status": "done"
   },
   {
    "id": "trade_talk_005",
@@ -2676,8 +2676,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "これで、　　　　おねがいします。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please accept\nthis for it.",
+   "status": "done"
   },
   {
    "id": "trade_talk_006",
@@ -2690,8 +2690,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "ありがとう。　　またあいましょう",
-   "en": "",
-   "status": "untranslated"
+   "en": "Thank you. Let's\nmeet again.",
+   "status": "done"
   },
   {
    "id": "trade_talk_007",
@@ -2704,8 +2704,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "はなしが　　　　わかりますな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "You know how\nto do business.",
+   "status": "done"
   },
   {
    "id": "trade_talk_008",
@@ -2718,8 +2718,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "こうかん　　　　せいりつですな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Then we\nhave a deal.",
+   "status": "done"
   },
   {
    "id": "trade_talk_009",
@@ -2732,8 +2732,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "…ざんねんです。またきます。",
-   "en": "",
-   "status": "untranslated"
+   "en": "...A shame. I'll\ncome again.",
+   "status": "done"
   },
   {
    "id": "trade_talk_010",
@@ -2746,8 +2746,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "つぎは　　　　　うばいとってやる",
-   "en": "",
-   "status": "untranslated"
+   "en": "Next time I'll\njust take it!",
+   "status": "done"
   },
   {
    "id": "trade_talk_011",
@@ -2760,8 +2760,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "かならずてに　　いれるぞ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll have it,\nwithout fail.",
+   "status": "done"
   },
   {
    "id": "trade_talk_012",
@@ -2774,8 +2774,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "わかった。　　　こうかんしよう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "All right.\nLet's trade.",
+   "status": "done"
   },
   {
    "id": "trade_talk_013",
@@ -2788,8 +2788,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "このていどなら…いいだろう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "For this much...\nVery well.",
+   "status": "done"
   },
   {
    "id": "trade_talk_014",
@@ -2802,8 +2802,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "わるくない　　　じょうけんだ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Those aren't\nbad terms.",
+   "status": "done"
   },
   {
    "id": "trade_talk_015",
@@ -2816,8 +2816,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "だすもの格　　　おしみなさるな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Don't hold back\nyour goods.",
+   "status": "done"
   },
   {
    "id": "trade_talk_016",
@@ -2830,8 +2830,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "このていどの　　ものではな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Not for a\ntrifle like this.",
+   "status": "done"
   },
   {
    "id": "trade_talk_017",
@@ -2844,8 +2844,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "もっと、せいいがみられないと…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Show me a bit\nmore sincerity...",
+   "status": "done"
   },
   {
    "id": "trade_talk_018",
@@ -2858,8 +2858,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "また　　　　　　きかいがあれば。",
-   "en": "",
-   "status": "untranslated"
+   "en": "If there's\nanother chance...",
+   "status": "done"
   },
   {
    "id": "trade_talk_019",
@@ -2872,8 +2872,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "また、とりひき　しましょう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Let's do\nbusiness again.",
+   "status": "done"
   },
   {
    "id": "trade_talk_020",
@@ -2886,8 +2886,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "まあまあの　　　とりひきだな…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "A fairly\ndecent deal...",
+   "status": "done"
   },
   {
    "id": "trade_talk_021",
@@ -2900,8 +2900,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "もう、にどと　　くるな！！",
-   "en": "",
-   "status": "untranslated"
+   "en": "Don't you ever\ncome back!!",
+   "status": "done"
   },
   {
    "id": "trade_talk_022",
@@ -2914,8 +2914,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "じょうけんが　　あまいのだ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Your terms\nare too weak.",
+   "status": "done"
   },
   {
    "id": "trade_talk_023",
@@ -2928,8 +2928,8 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "なんどきても　　おなじことだ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "The answer won't\never change.",
+   "status": "done"
   },
   {
    "id": "trick_talk_000",
@@ -2942,8 +2942,8 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "あのリーダーは、しんようできんぞ",
-   "en": "",
-   "status": "untranslated"
+   "en": "That leader\ncan't be trusted.",
+   "status": "done"
   },
   {
    "id": "trick_talk_001",
@@ -2956,8 +2956,8 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "そこにいても　　つかれるだけだ…",
-   "en": "",
-   "status": "untranslated"
+   "en": "Staying there\nonly tires you...",
+   "status": "done"
   },
   {
    "id": "trick_talk_002",
@@ -2970,8 +2970,8 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "ちから格みとめるものがほかにいる",
-   "en": "",
-   "status": "untranslated"
+   "en": "Others would\nvalue your skill.",
+   "status": "done"
   },
   {
    "id": "trick_talk_003",
@@ -2984,8 +2984,8 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "…よく　　　　　かんがえてみよう",
-   "en": "",
-   "status": "untranslated"
+   "en": "...I'll give it\nsome thought.",
+   "status": "done"
   },
   {
    "id": "trick_talk_004",
@@ -2998,8 +2998,8 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "…そうおもうこともたまにあるな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "...I do feel so,\nnow and then.",
+   "status": "done"
   },
   {
    "id": "trick_talk_005",
@@ -3012,8 +3012,8 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "それはあるかも　しれんな…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "You may be right\nabout that...",
+   "status": "done"
   },
   {
    "id": "trick_talk_006",
@@ -3026,8 +3026,8 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "ふん。ヘタな　　こざいく格。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hmph. What a\nclumsy trick.",
+   "status": "done"
   },
   {
    "id": "trick_talk_007",
@@ -3040,8 +3040,8 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "そんなてには　　のらないな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I won't fall for that.",
+   "status": "done"
   },
   {
    "id": "trick_talk_008",
@@ -3054,8 +3054,8 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "むだあしごくろうそれでは！",
-   "en": "",
-   "status": "untranslated"
+   "en": "All that way for\nnothing! Bye!",
+   "status": "done"
   },
   {
    "id": "trick_talk_009",
@@ -3068,8 +3068,8 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "フフ。　　　　　うまくいった。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Heh heh. That\nwent well.",
+   "status": "done"
   },
   {
    "id": "trick_talk_010",
@@ -3082,8 +3082,8 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "かんたんに　　　かかったな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fell for it\njust like that.",
+   "status": "done"
   },
   {
    "id": "trick_talk_011",
@@ -3096,8 +3096,8 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "ひと格しんよう　しすぎだ。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Too trusting\nby half.",
+   "status": "done"
   },
   {
    "id": "trick_talk_012",
@@ -3110,8 +3110,8 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "みやぶられたか。やっぱりな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Seen through.\nI thought so.",
+   "status": "done"
   },
   {
    "id": "trick_talk_013",
@@ -3124,8 +3124,8 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "みやぶるとは…。たいしたやつだ！",
-   "en": "",
-   "status": "untranslated"
+   "en": "You saw through\nit! Impressive!",
+   "status": "done"
   },
   {
    "id": "trick_talk_014",
@@ -3138,8 +3138,8 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "なかなか　　　　てごわいな…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Quite a tough one...",
+   "status": "done"
   },
   {
    "id": "trick_mood_000",
@@ -3152,8 +3152,8 @@
    "box": "trick_mood",
    "encoding": "drawtext",
    "jp": "むずかしい　　　ところか…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "That's a hard one...",
+   "status": "done"
   },
   {
    "id": "trick_mood_001",
@@ -3166,8 +3166,8 @@
    "box": "trick_mood",
    "encoding": "drawtext",
    "jp": "わがちからでは　おもにだ…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "It's too heavy\na task for me...",
+   "status": "done"
   },
   {
    "id": "trick_mood_002",
@@ -3180,8 +3180,8 @@
    "box": "trick_mood",
    "encoding": "drawtext",
    "jp": "ほぼ　ごかく！　きちとでるか…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Even odds! Will\nluck be ours...",
+   "status": "done"
   },
   {
    "id": "trick_mood_003",
@@ -3194,8 +3194,8 @@
    "box": "trick_mood",
    "encoding": "drawtext",
    "jp": "やってみるかちはあるな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "It's worth a try.",
+   "status": "done"
   },
   {
    "id": "trick_mood_004",
@@ -3208,8 +3208,8 @@
    "box": "trick_mood",
    "encoding": "drawtext",
    "jp": "あのものは　　　おろかであわれ…",
-   "en": "",
-   "status": "untranslated"
+   "en": "That one's a\npitiful fool...",
+   "status": "done"
   },
   {
    "id": "steal_mood_000",
@@ -3222,8 +3222,8 @@
    "box": "steal_mood",
    "encoding": "drawtext",
    "jp": "ぬすめないんじゃないか…？",
-   "en": "",
-   "status": "untranslated"
+   "en": "Can we even steal\nfrom them...?",
+   "status": "done"
   },
   {
    "id": "steal_mood_001",
@@ -3236,8 +3236,8 @@
    "box": "steal_mood",
    "encoding": "drawtext",
    "jp": "ダメだと　　　　おもうが…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I think it's no\ngood, but...",
+   "status": "done"
   },
   {
    "id": "steal_mood_002",
@@ -3250,8 +3250,8 @@
    "box": "steal_mood",
    "encoding": "drawtext",
    "jp": "きたいは　　　　できぬか…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Best not get\nour hopes up...",
+   "status": "done"
   },
   {
    "id": "steal_mood_003",
@@ -3264,8 +3264,8 @@
    "box": "steal_mood",
    "encoding": "drawtext",
    "jp": "あそこはアホだ。なんとかなるはず",
-   "en": "",
-   "status": "untranslated"
+   "en": "They're idiots.\nWe'll manage.",
+   "status": "done"
   },
   {
    "id": "steal_mood_004",
@@ -3278,8 +3278,8 @@
    "box": "steal_mood",
    "encoding": "drawtext",
    "jp": "くみしやすい　　あいてだ…。",
-   "en": "",
-   "status": "untranslated"
+   "en": "They're easy\nto handle...",
+   "status": "done"
   },
   {
    "id": "move_mood_000",
@@ -3292,8 +3292,8 @@
    "box": "move_mood",
    "encoding": "drawtext",
    "jp": "まあ、　　　　　ムリかな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Well, probably\nnot happening.",
+   "status": "done"
   },
   {
    "id": "move_mood_001",
@@ -3306,8 +3306,8 @@
    "box": "move_mood",
    "encoding": "drawtext",
    "jp": "あまり　　　　　じしんがないな。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'm not very\nconfident.",
+   "status": "done"
   },
   {
    "id": "move_mood_002",
@@ -3320,8 +3320,8 @@
    "box": "move_mood",
    "encoding": "drawtext",
    "jp": "きたい　　　　　できない。",
-   "en": "",
-   "status": "untranslated"
+   "en": "Don't expect much.",
+   "status": "done"
   },
   {
    "id": "move_mood_003",
@@ -3334,8 +3334,8 @@
    "box": "move_mood",
    "encoding": "drawtext",
    "jp": "なんとかなる　　とおもう。",
-   "en": "",
-   "status": "untranslated"
+   "en": "I think it'll work out.",
+   "status": "done"
   },
   {
    "id": "move_mood_004",
@@ -3348,8 +3348,8 @@
    "box": "move_mood",
    "encoding": "drawtext",
    "jp": "かならず、　　　うごかしてみせる",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll get them\nmoving for sure.",
+   "status": "done"
   }
  ]
 }

@@ -28,6 +28,8 @@ class ScriptFormat(unittest.TestCase):
                 "exe_map.json",
                 "exe_names.json",
                 "exe_ui.json",
+                "labels.json",
+                "movies.json",
                 "story_messages.json",
             ],
         )
@@ -45,7 +47,8 @@ class ScriptFormat(unittest.TestCase):
                 key = f"{e['id']}@{e['addr']}" if "addr" in e else e["id"]
                 self.assertNotIn(key, seen_keys, f"duplicate key {key}")
                 seen_keys.add(key)
-        self.assertEqual(total, 1094 + 38 + 159)
+        # EXE strings, cell lists, story pictures; then movie captions and words the code draws cell by cell
+        self.assertEqual(total, 1094 + 38 + 159 + 68 + 99)
 
 
 @unittest.skipUnless(TREE.exists() and extract.EXE_PATH.is_file(), "disc not unpacked in work/disc/tree")

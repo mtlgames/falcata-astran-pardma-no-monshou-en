@@ -17,6 +17,36 @@ old man, informant, name entry, duel, all-items event, suspend/FIN, game over, E
 | demo | `IVENT/IVN5.TIM` | お疲れさま！続きは製品版でお楽しみ下さい。 | trial-version card; use not traced |
 | music | BIOS kanji font | 28 track names (`music_titles` in `tbl/text_tables.tsv`) | text, shown after `END7`; needs its own Latin glyphs or full-width Latin |
 
+**English versions (phase 6), every row above:**
+
+| Id | State | Where |
+|---|---|---|
+| mess | translated | `script/story_messages.json`, drawn into the TIMs by `tools/mess_render.py` |
+| labels | redrawn | `script/labels.json` (99 words and sentences, each with its code address) -> `gfx/font_labels.png` + `gfx/font_cells.tsv` |
+| cell lists | redrawn | `script/exe_cells.json` -> the same two files; name keyboard in `tbl/keyboard.json` |
+| title, fin, demo | redrawn | `gfx/title_text.png`, `fin_text.png`, `ivn5_text.png`: text masks that `tools/gfx.py patch_picture` lays over the original |
+| music | translated | `script/exe_ui.json` (`music_titles`), drawn as text |
+| movies | translated | `script/movies.json`: 68 captions with start, end and rect; runtime overlay (D9) |
+
+`python -X utf8 tools/gfx.py check` proves the art is current and writes before/after previews to `work/gfx/`. **Phase 7
+still has to hook all of it up** (next section).
+
+### What phase 7 changes in the code for the labels
+
+- `gfx/font_cells.tsv` gives the u,v of each strip. Box `label` = one rectangle: put u, v and px in place of the
+  constants at the `code` address in `script/labels.json`. Cell lists: write the cells over the `u,v` lists in the EXE.
+- **Whole sentences have no strip (D10):** the box `notice` (23 notices built at `8002EAA8`-`8002F9DC`, the raid, feast,
+  trade, recruit and farewell lines), the memory-card messages and the name-entry prompts go through `DrawText`.
+- Command window title: `80047870` picks the word (command number `800479A0`, question by the 16-way table at `80010A1C`).
+- The title options and the confirm box draw 12 px cells at a 13 px pitch: set the pitch to 12, or strips show gaps.
+- 体力 shares its 力 cell (84,144) with 武力 in the original, so HP and STR need a u,v each.
+- `FIN.TIM`: the sprite must grow from つづく (u 208) to `To be continued` (u 122-255, v 172-193).
+- 忠誠 (x 240) has 32 px before its icon and "Loyalty" is 37 px wide: move the word 8 px left.
+- `tbl/keyboard.json` also needs the output table at `800135B4` in ASCII, and the cursor should skip empty keys.
+- `tools/debug/label_sites.py` (static scan) and `label_rects.py` (packets in the savestates) find what is still missing.
+  No code site and no savestate packet uses these cells as single labels, so they have no English yet: 全員行動済 / 援軍 / 参 / 依頼 / 勝利 / 上 / 提示 / 失敗 / 捕 / 自 / 作 / 設定 /
+  新再 / 共同 / 成功 / 渡 as single labels. `jp_left.py` and the phase 8 tour have the last word.
+
 `ETC/OVER.TIM` (GAME OVER), `IVENT/IVN4.TIM` (FIN), `ETC/ICON.TIM` (DEF, OFE, VS, HP) and `FACE/KAO3.TIM` (NO EQUIP) are
 already Latin. No other TIM has text.
 
@@ -58,6 +88,7 @@ STR, 320x240 (`END1`-`END4` 320x176), Japanese burned into the picture. The audi
 
 - All use 2336-byte Mode 2 sectors in the tree (convert with the skill's `str2352.py`), except `LNK1`-`LNK5`: 2048-byte
   sectors, no audio.
+- `MAP1` itself carries no caption: the chapter 1 card is only in `LNK1` (looked at frame by frame in phase 6).
 - `80019078` plays every movie in story order and nothing calls it: a ready-made QA hook.
 - **Caption plan (Phase 5, D9):** the 15 Japanese STRs total **177.45 MB** on disc (`OPEN` 40 MB, `END7` 40.5 MB,
   `END5/6` 40 MB, `IVN2` 9.7 MB, `MAP1`-`5`/`LNK1`/`END1`-`4` 47.4 MB), well over `patchaudit.py`'s 16 MB carry limit

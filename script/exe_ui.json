@@ -26,8 +26,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　静かなる故郷　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": " Quiet Homeland",
+   "status": "done"
   },
   {
    "id": "music_titles_001",
@@ -40,8 +40,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　　　略奪　　　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "    Plunder",
+   "status": "done"
   },
   {
    "id": "music_titles_002",
@@ -54,8 +54,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　盗賊達への宴　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Thieves' Banquet",
+   "status": "done"
   },
   {
    "id": "music_titles_003",
@@ -68,8 +68,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　未知なる国へ　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "To Unknown Lands",
+   "status": "done"
   },
   {
    "id": "music_titles_004",
@@ -82,8 +82,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　　軍事帝国　　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Military Empire",
+   "status": "done"
   },
   {
    "id": "music_titles_005",
@@ -96,8 +96,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　カゲの暗殺者　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shadow Assassin",
+   "status": "done"
   },
   {
    "id": "music_titles_006",
@@ -110,8 +110,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　　統合戦争　　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Unification War",
+   "status": "done"
   },
   {
    "id": "music_titles_007",
@@ -124,8 +124,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　　　聖戦　　　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "    Holy War",
+   "status": "done"
   },
   {
    "id": "music_titles_008",
@@ -138,8 +138,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　　勝利（１）　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "  Victory (1)",
+   "status": "done"
   },
   {
    "id": "music_titles_009",
@@ -152,8 +152,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　　　記憶　　　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "     Memory",
+   "status": "done"
   },
   {
    "id": "music_titles_010",
@@ -166,8 +166,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　　戦闘突入　　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "  Into Battle",
+   "status": "done"
   },
   {
    "id": "music_titles_011",
@@ -180,8 +180,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　　勝利（２）　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "  Victory (2)",
+   "status": "done"
   },
   {
    "id": "music_titles_012",
@@ -194,8 +194,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　　敗北（１）　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "   Defeat (1)",
+   "status": "done"
   },
   {
    "id": "music_titles_013",
@@ -208,8 +208,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　　　滅亡　　　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "    Downfall",
+   "status": "done"
   },
   {
    "id": "music_titles_014",
@@ -222,8 +222,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　　敗北（２）　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "   Defeat (2)",
+   "status": "done"
   },
   {
    "id": "music_titles_015",
@@ -236,8 +236,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　　統王登場　　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "High King Enters",
+   "status": "done"
   },
   {
    "id": "music_titles_016",
@@ -250,8 +250,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　　　終結　　　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "   Conclusion",
+   "status": "done"
   },
   {
    "id": "music_titles_017",
@@ -264,8 +264,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　ガッツポーズ　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "  Victory Pose",
+   "status": "done"
   },
   {
    "id": "music_titles_018",
@@ -278,8 +278,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　Ｅｃｌｉｐｓｅ　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "    Eclipse",
+   "status": "done"
   },
   {
    "id": "music_titles_019",
@@ -292,8 +292,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　Ｇｅｎｏｃｉｄｅ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "    Genocide",
+   "status": "done"
   },
   {
    "id": "music_titles_020",
@@ -306,8 +306,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　　Ｒｉｏｔ　　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "      Riot",
+   "status": "done"
   },
   {
    "id": "music_titles_021",
@@ -320,8 +320,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　Ａｓｓａｓｓｉｎ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "    Assassin",
+   "status": "done"
   },
   {
    "id": "music_titles_022",
@@ -334,8 +334,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　Ａｓｓａｕｌｔ　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "    Assault",
+   "status": "done"
   },
   {
    "id": "music_titles_023",
@@ -348,8 +348,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　Ｗａｒｒｉｏｒｓ　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "    Warriors",
+   "status": "done"
   },
   {
    "id": "music_titles_024",
@@ -362,8 +362,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　Ｅｎｄｌｅｓｓ　Ｈｉｓｔｏｒｙ　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Endless History",
+   "status": "done"
   },
   {
    "id": "music_titles_025",
@@ -376,8 +376,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　Ｓｉｎｇｌｅ　Ｃｏｍｂａｔ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": " Single Combat",
+   "status": "done"
   },
   {
    "id": "music_titles_026",
@@ -390,8 +390,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　Ｖｉｃｉｏｕｓ　Ｒａｃｅ　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "  Vicious Race",
+   "status": "done"
   },
   {
    "id": "music_titles_027",
@@ -404,8 +404,8 @@
    "box": "music_titles",
    "encoding": "bios",
    "jp": "　　　　　　妖精達の道標　　　　　　",
-   "en": "",
-   "status": "untranslated"
+   "en": " Fairy Signpost",
+   "status": "done"
   },
   {
    "id": "save_title_000",
@@ -418,8 +418,8 @@
    "box": "save_title",
    "encoding": "drawtext",
    "jp": "　ファルカタ　セーブデータ　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ｆａｌｃａｔａ　Ｓａｖｅ",
+   "status": "done"
   },
   {
    "id": "help_cancel_a_000",
@@ -432,8 +432,8 @@
    "box": "help_cancel_a",
    "encoding": "drawtext",
    "jp": "　　とりけし　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Cancel",
+   "status": "done"
   },
   {
    "id": "help_cancel_a_001",
@@ -446,8 +446,8 @@
    "box": "help_cancel_a",
    "encoding": "drawtext",
    "jp": "　　よばない　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Don't Call",
+   "status": "done"
   },
   {
    "id": "help_ok_a_000",
@@ -460,8 +460,8 @@
    "box": "help_ok_a",
    "encoding": "drawtext",
    "jp": "　　けってい　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Confirm",
+   "status": "done"
   },
   {
    "id": "help_ok_a_001",
@@ -474,8 +474,8 @@
    "box": "help_ok_a",
    "encoding": "drawtext",
    "jp": "　　とりけし　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Cancel",
+   "status": "done"
   },
   {
    "id": "help_ok_b_000",
@@ -488,8 +488,8 @@
    "box": "help_ok_b",
    "encoding": "drawtext",
    "jp": "　　けってい　　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Confirm",
+   "status": "done"
   },
   {
    "id": "help_ok_b_001",
@@ -502,8 +502,8 @@
    "box": "help_ok_b",
    "encoding": "drawtext",
    "jp": "たすけにいかない",
-   "en": "",
-   "status": "untranslated"
+   "en": "Don't Help",
+   "status": "done"
   },
   {
    "id": "help_refuse_000",
@@ -516,8 +516,8 @@
    "box": "help_refuse",
    "encoding": "drawtext",
    "jp": "えんぐんいらい格ことわります。　",
-   "en": "",
-   "status": "untranslated"
+   "en": "Refuse the request for aid.",
+   "status": "done"
   },
   {
    "id": "setup_classes_000",
@@ -530,8 +530,8 @@
    "box": "setup_classes",
    "encoding": "drawtext",
    "jp": "ソルジャー",
-   "en": "",
-   "status": "untranslated"
+   "en": "Soldier",
+   "status": "done"
   },
   {
    "id": "setup_classes_001",
@@ -544,8 +544,8 @@
    "box": "setup_classes",
    "encoding": "drawtext",
    "jp": "モンク",
-   "en": "",
-   "status": "untranslated"
+   "en": "Monk",
+   "status": "done"
   },
   {
    "id": "setup_classes_002",
@@ -558,8 +558,8 @@
    "box": "setup_classes",
    "encoding": "drawtext",
    "jp": "プリースト",
-   "en": "",
-   "status": "untranslated"
+   "en": "Priest",
+   "status": "done"
   },
   {
    "id": "setup_buttons_000",
@@ -572,8 +572,8 @@
    "box": "setup_buttons",
    "encoding": "drawtext",
    "jp": "パーティーチェンジ",
-   "en": "",
-   "status": "untranslated"
+   "en": "Party Change",
+   "status": "done"
   },
   {
    "id": "setup_buttons_001",
@@ -586,8 +586,8 @@
    "box": "setup_buttons",
    "encoding": "drawtext",
    "jp": "カラーチェンジ",
-   "en": "",
-   "status": "untranslated"
+   "en": "Color Change",
+   "status": "done"
   },
   {
    "id": "setup_players_000",
@@ -600,8 +600,8 @@
    "box": "setup_players",
    "encoding": "drawtext",
    "jp": "プレイヤー１",
-   "en": "",
-   "status": "untranslated"
+   "en": "Player 1",
+   "status": "done"
   },
   {
    "id": "setup_players_001",
@@ -614,8 +614,8 @@
    "box": "setup_players",
    "encoding": "drawtext",
    "jp": "プレイヤー２",
-   "en": "",
-   "status": "untranslated"
+   "en": "Player 2",
+   "status": "done"
   },
   {
    "id": "setup_players_002",
@@ -628,8 +628,8 @@
    "box": "setup_players",
    "encoding": "drawtext",
    "jp": "プレイヤー３",
-   "en": "",
-   "status": "untranslated"
+   "en": "Player 3",
+   "status": "done"
   },
   {
    "id": "setup_players_003",
@@ -642,8 +642,8 @@
    "box": "setup_players",
    "encoding": "drawtext",
    "jp": "プレイヤー４",
-   "en": "",
-   "status": "untranslated"
+   "en": "Player 4",
+   "status": "done"
   },
   {
    "id": "setup_players_004",
@@ -656,8 +656,8 @@
    "box": "setup_players",
    "encoding": "drawtext",
    "jp": "しゅうりょう",
-   "en": "",
-   "status": "untranslated"
+   "en": "Done",
+   "status": "done"
   },
   {
    "id": "money_labels_000",
@@ -670,8 +670,8 @@
    "box": "money_labels",
    "encoding": "drawtext",
    "jp": "きんがく",
-   "en": "",
-   "status": "untranslated"
+   "en": "Amount",
+   "status": "done"
   },
   {
    "id": "money_labels_001",
@@ -684,8 +684,8 @@
    "box": "money_labels",
    "encoding": "drawtext",
    "jp": "しょじきん",
-   "en": "",
-   "status": "untranslated"
+   "en": "Funds",
+   "status": "done"
   },
   {
    "id": "money_labels_002",
@@ -698,8 +698,8 @@
    "box": "money_labels",
    "encoding": "drawtext",
    "jp": "ＹＥＳ",
-   "en": "",
-   "status": "untranslated"
+   "en": "YES",
+   "status": "done"
   },
   {
    "id": "money_labels_003",
@@ -712,8 +712,8 @@
    "box": "money_labels",
    "encoding": "drawtext",
    "jp": "ＮＯ",
-   "en": "",
-   "status": "untranslated"
+   "en": "NO",
+   "status": "done"
   },
   {
    "id": "name_entry_000",
@@ -726,8 +726,8 @@
    "box": "name_entry",
    "encoding": "drawtext",
    "jp": "・・・・・・・・",
-   "en": "",
-   "status": "untranslated",
+   "en": "........",
+   "status": "done",
    "notes": "blank name placeholder dots on name-entry screen"
   },
   {
@@ -741,8 +741,8 @@
    "box": "personality",
    "encoding": "drawtext",
    "jp": "アイテムのためだけにこうどうするといえる",
-   "en": "",
-   "status": "untranslated"
+   "en": "Acts for items\nand nothing else",
+   "status": "done"
   },
   {
    "id": "personality_001",
@@ -755,8 +755,8 @@
    "box": "personality",
    "encoding": "drawtext",
    "jp": "パーティのきょうか格つよくもとめる",
-   "en": "",
-   "status": "untranslated"
+   "en": "Keen to build up\na stronger party",
+   "status": "done"
   },
   {
    "id": "personality_002",
@@ -769,8 +769,8 @@
    "box": "personality",
    "encoding": "drawtext",
    "jp": "つよいキャラや　　　アイテム格もとめる",
-   "en": "",
-   "status": "untranslated"
+   "en": "Seeks strong allies\nand fine items",
+   "status": "done"
   },
   {
    "id": "personality_003",
@@ -783,8 +783,8 @@
    "box": "personality",
    "encoding": "drawtext",
    "jp": "めいよのためにだけにいきてるようなキャラ",
-   "en": "",
-   "status": "untranslated"
+   "en": "Seems to live\nfor honor alone",
+   "status": "done"
   },
   {
    "id": "personality_004",
@@ -797,8 +797,8 @@
    "box": "personality",
    "encoding": "drawtext",
    "jp": "ぎんやアイテムなどにはなびかない",
-   "en": "",
-   "status": "untranslated"
+   "en": "Unmoved by silver,\nitems and such",
+   "status": "done"
   },
   {
    "id": "personality_005",
@@ -811,8 +811,8 @@
    "box": "personality",
    "encoding": "drawtext",
    "jp": "めいよ格おもんじ、[20][20]モノにこだわらない",
-   "en": "",
-   "status": "untranslated",
+   "en": "Values honor, cares\nlittle for things",
+   "status": "done",
    "notes": "contains two raw ASCII 0x20 bytes ([20][20]) in original EXE"
   },
   {
@@ -826,8 +826,8 @@
    "box": "personality",
    "encoding": "drawtext",
    "jp": "ひじょうにカネによわく、こまることがある",
-   "en": "",
-   "status": "untranslated"
+   "en": "Can't resist money,\na cause of trouble",
+   "status": "done"
   },
   {
    "id": "personality_007",
@@ -840,8 +840,8 @@
    "box": "personality",
    "encoding": "drawtext",
    "jp": "きんがくでうごく　　クールなせいかく",
-   "en": "",
-   "status": "untranslated"
+   "en": "Swayed by the sum;\na cool customer",
+   "status": "done"
   },
   {
    "id": "personality_008",
@@ -854,8 +854,8 @@
    "box": "personality",
    "encoding": "drawtext",
    "jp": "アイテムやめいよよりぎんのつぶ格このむ",
-   "en": "",
-   "status": "untranslated"
+   "en": "Prefers silver to\nitems or honor",
+   "status": "done"
   }
  ]
 }
