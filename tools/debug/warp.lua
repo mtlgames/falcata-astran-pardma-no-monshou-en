@@ -53,7 +53,9 @@ local ADDR_SP_INIT  = 0x8010CE4C  -- s16 special event init flag
 local ADDR_SP_STATE = 0x8013983C  -- special event struct (+0 substate, +2 type 0..8, +8 cursor, +2C mode)
 
 local function place_neighbors(side)
-  -- Shaclaw (force 0) starts Ch1 at (5,3); forces 1, 2, 3 are active in Ch1's 0x996 list.
+  -- Pin Shaclaw (force 0) to (5,3) so RNG starting-node shifts never separate it from forces 1..3.
+  w16(ADDR_FORCES + 0x16, 5)
+  w16(ADDR_FORCES + 0x18, 3)
   local coords = { {1, 5, 1}, {2, 4, 4}, {3, 4, 2} }
   for _, c in ipairs(coords) do
     local o = ADDR_FORCES + c[1] * 0x4C
@@ -61,6 +63,16 @@ local function place_neighbors(side)
     w16(o + 0x16, c[2])
     w16(o + 0x18, c[3])
     w16(o + 0x2C, 50)
+    if side == 2 then
+      w16(o + 0x2A, 99)
+      local cnt = r16(o + 0x1A)
+      for m = 0, math.min(cnt, 6) - 1 do
+        local cid = r16(o + 0x1E + m * 2)
+        if cid >= 0 and cid < 243 then
+          w16(ADDR_CHARS + cid * 0x44 + 0x28, 9) -- high STR so enemy always fights instead of retreating
+        end
+      end
+    end
   end
 end
 
@@ -266,7 +278,9 @@ L.on_frame(function(n)
     end
     if r16(ADDR_MSG_FLG) == 0 then
       if n % 22 == 0 and L.route_done() then L.press("circle", 4) end
-    elseif r16(ADDR_TURN_ST) == 3 and r16(ADDR_CMD) == -1 then
+    elseif r16(ADDR_TURN_ST) ~= 3 then
+      if n % 30 == 0 and L.route_done() then L.press("circle", 4); L.press("-", 12) end
+    elseif r16(ADDR_TURN_ST) == 3 and r16(ADDR_CMD) == -1 and L.route_done() then
       prep_shaclaw()
       warped = true
       L.log("WARP " .. SCENE .. " frame " .. n)
@@ -304,7 +318,7 @@ L.on_frame(function(n)
   if phase == 4 then
     local dt = n - t0
     if cfg.kind == "cmd" then
-      if cfg.icon ~= nil and dt == 70 then
+      if cfg.icon ~= nil and dt == 71 then
         L.press("circle", 2); L.press("-", 50)
         if cfg.sub == "battle_select" then
           L.press("circle", 2); L.press("-", 50)

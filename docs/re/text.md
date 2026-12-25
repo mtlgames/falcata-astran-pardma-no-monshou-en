@@ -59,9 +59,14 @@ Group names in the table are readings of the lines, not proven labels.
   routines (`800A86D4`, `800A8B1C`) use the same blocks, so names go into the memory card (guess: not seen in a save). An old Japanese save shows Japanese names unless they are fixed on load.
 - The player can rename characters (keyboard in graphics.md), so names must keep a typeable encoding.
 
-## Free space
+## Free space - verified (Phase 5 `watch.lua --var SPAN=1` across 9 states)
 
-- EXE: the zero runs in `800CC900`-`800EE000` sit inside tables. No safe gap found yet - guess.
-- RAM: `801D4314` is the end of BSS; the heap starts at `801D4318` and only library code calls malloc. Seven dumps
-  (title, party setup, map, message) are zero from `801D42FD` to `801F7C50`, the lowest stack use seen. About 0x18000
-  bytes from `801D4400` are a **candidate**: fill with a trap value and tour battle and saving before using them.
+- EXE: `800156D0`-`8001655C` (`InitDrawText`..`AddText`, 3,724 bytes) has no external mid-function branch targets and holds our entire VWF engine (`asm/vwf.asm`) + 96-byte width table in place with ~1.5 KB to spare.
+- RAM: `_start` (`80014408`/`80014450`) clears BSS to `801D4314` and passes `801D4318` to `InitHeap`. Live write-watch (`watch.lua --var SPAN=1`) across `battle_field`, `battle_tactics`, `trade_menu`, `duel`, `name_entry`, `party_setup`, `title_load_err`, `ch1_cmd` and `music_list` showed `battle_field` has the deepest stack (`0x801EB578`), with zero writes in `0x801D4318`-`0x801E8000`. `asm/vwf.asm` bumps `_start` BSS end / `InitHeap` start to `0x801E7000`, dedicating `0x801D4400`-`0x801E7000` (`0x12C00` bytes) as `DrawText` Buffer 1 while Buffer 0 takes the original `0x8010D7C4`-`0x801203C4` (`0x12C00` bytes) — giving 60 slots x 64 SPRTs (stride `0x500`) and 17.4 KB headroom below the battle stack.
+
+## VWF engine & inserted names - verified (Phase 5 marker & torture build, `tests/test_vwf.py`)
+
+- `asm/vwf.asm` + `tools/font_en.py`: 95 printable ASCII glyphs (`0x20`-`0x7E`) packed as a 32x3 grid of 8x12 cells at `ETC/FONT.TIM` `y=84..119` (rows 7-9, leaving digits, A-Z, hiragana, UI kanji labels and shadows untouched during Phase 5).
+- `DrawTextString` (`800158C4`, entry kept for `string_viewer.lua`): `0x00` ends string, `0x0A` (`\n`) starts next row, `0x20`-`0x7E` draws proportional VWF sprites (skipping spaces so spaces use 0 sprites, capped at 64 sprites/slot), `>= 0x80` falls back to original 2-byte Shift-JIS. `AddText` (`80016498`) guards `count <= 0` safely.
+- Inserted names are drawn by a second `DrawText` call over the blank spaces (not `memcpy`): `advice` (`800EEE1C`, stride `0x50`) stores 3 flags + 3 `(col, row)` positions in the 18-byte record header before the 60B text; `trade_talk` (`0..2`) and `event_notes` draw the overlaid name at `(0, 0)` (putting `\n` first puts English dialogue cleanly on row 1 with zero overlap).
+- `music_titles` (`800100A8`, BIOS `KanjiFntPrint`) renders 1-byte ASCII natively at 16 px/char; keep EN <= 16 chars (256 px) to stay inside the sky panel (`work/qa/shots/music_list.png`). `save_title` (`800DF458`) remains Shift-JIS for the PS1 BIOS memory-card manager.

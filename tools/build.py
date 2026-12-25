@@ -1,6 +1,7 @@
 """Build the English disc: unpack Track 01 with dumpsxiso, apply patches, repack with mkpsxiso.
 
     python -X utf8 tools/build.py              -> build/falcata_en.bin, build/falcata_en.cue
+    python -X utf8 tools/build.py --marker     -> Phase 5 marker build (VWF + [id] markers)
     python -X utf8 tools/build.py --identity   -> unmodified Track 01 (byte-identical to rom/)
 
 Checks the dump against rom.sha1 first. Only track 01 (data) is written; tracks 02-12 are CD audio and the
@@ -159,11 +160,17 @@ def _audio_dir_for(out_dir):
     return rel.rstrip("/") + "/"
 
 
-def build(out=OUT, overrides=None, identity=False):
+def build(out=OUT, overrides=None, identity=False, marker=False, qa=None):
     check_rom.check()
     layout = ensure_unpacked()
     out = Path(out)
-    patch_map = None if identity else overrides
+    if identity:
+        patch_map = None
+    elif overrides is not None:
+        patch_map = overrides
+    else:
+        import patch as patch_mod
+        patch_map = patch_mod.patch_all(ROOT / "work" / "build", marker=marker, qa_overrides=qa)
     pack_track1(layout, out, overrides=patch_map)
     cue = cue_text(ORIG_CUE.read_text(encoding="utf-8"), track1=out.name, audio_dir=_audio_dir_for(out.parent))
     out.with_suffix(".cue").write_text(cue, encoding="utf-8", newline="\n")
@@ -179,8 +186,17 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--out", type=Path, default=OUT, help="output Track 01 .bin path")
     ap.add_argument("--identity", action="store_true", help="repack with no edits (byte-identical to Track 01)")
+    ap.add_argument("--marker", action="store_true", help="build Phase 5 marker disc ([id] markers for untranslated)")
+    ap.add_argument("--qa", action="append", default=[], metavar="ID=TEXT",
+                    help="override a single string id for measuring/torture shots (repeatable)")
     a = ap.parse_args(argv)
-    build(out=a.out, identity=a.identity)
+    qa_map = {}
+    for item in a.qa:
+        k, eq, v = item.partition("=")
+        if not eq:
+            sys.exit(f"bad --qa {item!r}: expected ID=TEXT")
+        qa_map[k] = v
+    build(out=a.out, identity=a.identity, marker=a.marker, qa=qa_map)
 
 
 if __name__ == "__main__":

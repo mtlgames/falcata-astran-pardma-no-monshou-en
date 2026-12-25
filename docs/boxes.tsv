@@ -1,0 +1,91 @@
+# Falcata measured box budgets (Phase 5 width gate; checked by tools/boxes_check.py and $SKILL/scripts/boxes.py)
+# Columns: group<TAB>wrap<TAB>line_max<TAB>shot<TAB>note
+# wrap=px: VWF/pixel-measured box (line_max = safe pixel width per line; rows and byte cap noted in note)
+# wrap=none: fixed-cell single-line field checked directly by boxes.py
+#
+# --- EXE names (script/exe_names.json) ---
+char_names	px	64	work/qa/shots/ch1_cmd.png	8x1 (15B); tightest on ch1_cmd advisor header above cloud (64px clears cloud puff; 96px elsewhere)
+force_names	px	88	work/qa/shots/party_setup.png	8x1 (15B); measured on party_setup list (96px box) and battle_tactics header next to DEF shield
+class_names	px	88	work/qa/shots/char_status.png	8x1 (15B); measured on char_status panel (96px width)
+type_names	px	88	work/qa/shots/char_status.png	8x1 (15B); bandit/enemy type name in 8x1 field (96px)
+item_names	px	68	work/qa/shots/treasure.png	6x1 (11B); measured on treasure, trade_menu, and char_status (72px field)
+member_label	px	48	work/qa/shots/char_status.png	4x1 (7B); Leader/Member under action header on char_status (48px field)
+#
+# --- EXE UI labels (script/exe_ui.json) ---
+music_titles	none	36	work/qa/shots/music_list.png	18x1 (36B) BIOS KanjiFntPrint; 1-byte ASCII draws 16px/char -> keep EN <= 16 chars (256px) inside sky frame
+save_title	none	28	work/qa/shots/title_load_err.png	14x1 (28B) Shift-JIS PS1 BIOS memory-card title (max 14 fullwidth chars)
+help_cancel_a	px	92	work/qa/shots/battle_select.png	8x1 (15B); choice bar button on battle_select / reinforcement prompt (96px)
+help_ok_a	px	92	work/qa/shots/battle_select.png	8x1 (15B); Confirm/Cancel choice bar button on battle_select and map_search (96px)
+help_ok_b	px	92	work/qa/shots/battle_select.png	8x1 (15B); Confirm/Decline choice bar button (96px)
+help_refuse	px	188	work/qa/shots/battle_select.png	16x1 (31B); reinforcement refusal notice (192px)
+setup_classes	px	88	work/qa/shots/party_setup.png	8x1 (15B); class label on party_setup cards (96px)
+setup_buttons	px	100	work/qa/shots/party_setup.png	9x1 (17B); bottom-left buttons on party_setup (104px inside blue bar)
+setup_players	px	72	work/qa/shots/party_setup.png	6x1 (11B); player header on party_setup top-left (72px)
+money_labels	px	56	work/qa/shots/informant_deal.png	8x1 (15B); x=112 vs 3-digit numbers at x=172 (60px gap; 56px clears digits with 4px margin)
+name_entry	px	92	work/qa/shots/name_entry.png	8x1 (15B); blank name placeholder dots at top-right of name_entry (96px)
+personality	px	118	work/qa/shots/char_status.png	10x2 (39B); 2 rows x 118px at bottom of char_status blue panel
+#
+# --- EXE map dialogue & events (script/exe_map.json) ---
+advice	px	118	work/qa/shots/ch1_cmd.png	10x3 (59B); 3 rows x 118px white speech cloud; 800EEE1C header sets overlaid name (col,row)
+story_lines	px	118	work/qa/shots/ch1_cmd.png	10x3 (59B); 3 rows x 118px white speech cloud during map events
+event_items	px	118	work/qa/shots/all_items_event.png	10x3 (59B); 3 rows x 118px white speech cloud; overlaid item/char name
+event_notes	px	96	work/qa/shots/ch1_cmd.png	8x2 (31B); 2 rows x 96px white speech cloud; overlaid char/force name at (0,0) on entries with leading blanks
+item_gain	px	118	work/qa/shots/ch1_cmd.png	10x3 (59B); 3 rows x 118px white speech cloud; overlaid item name
+item_loss	px	118	work/qa/shots/ch1_cmd.png	10x3 (59B); 3 rows x 118px white speech cloud; overlaid item name
+search_talk	px	96	work/qa/shots/map_search.png	8x2 (31B); 2 rows x 96px white speech cloud during search
+oldman_tips	px	118	work/qa/shots/oldman_tip.png	10x3 (59B); 3 rows x 118px white speech cloud in Old Man event
+informant	px	118	work/qa/shots/informant_deal.png	10x3 (59B); 3 rows x 118px white speech cloud in Informant event
+informant_deals	px	118	work/qa/shots/informant_deal.png	10x3 (59B); 3 rows x 118px white speech cloud in Informant deal event
+#
+# --- EXE diplomacy & stratagem dialogue (script/exe_diplomacy.json) ---
+deal_mood	px	96	work/qa/shots/trade_menu.png	8x2 (31B); 2 rows x 96px white speech cloud
+invite_mood	px	96	work/qa/shots/invite_menu.png	8x2 (31B); 2 rows x 96px white speech cloud
+farewell	px	96	work/qa/shots/dismiss.png	8x2 (31B); 2 rows x 96px white speech cloud on dismiss confirm
+leader_offer	px	96	work/qa/shots/dismiss.png	8x2 (31B); 2 rows x 96px white speech cloud
+ally_mood	px	96	work/qa/shots/invite_menu.png	8x2 (31B); 2 rows x 96px white speech cloud
+ally_talk	px	96	work/qa/shots/invite_menu.png	8x2 (31B); 2 rows x 96px white speech cloud
+ally_answer	px	96	work/qa/shots/invite_menu.png	8x2 (31B); 2 rows x 96px white speech cloud
+recruit_offer	px	96	work/qa/shots/invite_menu.png	8x2 (31B); 2 rows x 96px white speech cloud
+captive	px	96	work/qa/shots/dismiss.png	8x2 (31B); 2 rows x 96px white speech cloud
+captive_mood	px	96	work/qa/shots/dismiss.png	8x2 (31B); 2 rows x 96px white speech cloud
+invite_talk	px	96	work/qa/shots/invite_menu.png	8x2 (31B); 2 rows x 96px white speech cloud
+trade_talk	px	96	work/qa/shots/trade_menu.png	8x2 (31B); 2 rows x 96px white speech cloud; entries 0..2 overlay item name at (0,0)
+trick_talk	px	96	work/qa/shots/trick_confirm.png	8x2 (31B); 2 rows x 96px white speech cloud
+trick_mood	px	96	work/qa/shots/trick_confirm.png	8x2 (31B); 2 rows x 96px white speech cloud on stratagem confirm
+steal_mood	px	96	work/qa/shots/trick_confirm.png	8x2 (31B); 2 rows x 96px white speech cloud
+move_mood	px	96	work/qa/shots/map_move.png	8x2 (31B); 2 rows x 96px white speech cloud
+#
+# --- EXE battle & duel dialogue (script/exe_battle.json) ---
+attack_mood	px	96	work/qa/shots/battle_select.png	8x2 (31B); 2 rows x 96px white speech cloud on attack confirm
+defend_mood	px	118	work/qa/shots/battle_tactics.png	10x3 (59B); 3 rows x 118px white speech cloud
+duel_mood	px	96	work/qa/shots/duel.png	8x2 (31B); 2 rows x 96px white speech cloud
+duel_talk	px	96	work/qa/shots/duel.png	8x2 (31B); 2 rows x 96px white speech cloud on duel screen
+tactic_full	px	118	work/qa/shots/battle_tactics.png	10x3 (59B); 3 rows x 118px white speech cloud on battle_tactics
+tactic_charge	px	118	work/qa/shots/battle_tactics.png	10x3 (59B); 3 rows x 118px white speech cloud on battle_tactics
+tactic_counter	px	118	work/qa/shots/battle_tactics.png	10x3 (59B); 3 rows x 118px white speech cloud on battle_tactics
+tactic_rest	px	118	work/qa/shots/battle_tactics.png	10x3 (59B); 3 rows x 118px white speech cloud on battle_tactics
+tactic_retreat	px	118	work/qa/shots/battle_tactics.png	10x3 (59B); 3 rows x 118px white speech cloud on battle_tactics
+tactic_reinf	px	118	work/qa/shots/battle_tactics.png	10x3 (59B); 3 rows x 118px white speech cloud on battle_tactics
+tactic_morale_dn	px	118	work/qa/shots/battle_tactics.png	10x3 (59B); 3 rows x 118px white speech cloud on battle_tactics
+tactic_morale_up	px	118	work/qa/shots/battle_tactics.png	10x3 (59B); 3 rows x 118px white speech cloud on battle_tactics
+battle_talk	px	96	work/qa/shots/battle_field.png	8x2 (31B); 2 rows x 96px white speech cloud during battle
+battle_timeout	px	118	work/qa/shots/battle_tactics.png	10x3 (59B); 3 rows x 118px white speech cloud on battle timeout
+#
+# --- Story message TIMs (script/story_messages.json) ---
+mess_page	px	252	work/qa/shots/ch1_story.png	256x65 (5 rows x 13px pitch); rows 1-4 <= 252px, row 5 <= 236px to clear bottom-right page arrow
+mess_page_last	px	252	work/qa/shots/ch5_story.png	256x61 (4 rows x 13px pitch); rows 1-3 <= 252px, row 4 <= 236px
+mess_tribe	px	124	work/qa/shots/ch1_story.png	128x84 (6 rows x 13px pitch) in MESS0/ME001.TIM (6 tribe descriptions)
+#
+# --- EXE FONT.TIM cell lists (script/exe_cells.json) ---
+cell_tactics_prompt	px	120	work/qa/shots/battle_tactics.png	10 cells (120px) battle tactics prompt header
+cell_tactics_opts	px	60	work/qa/shots/battle_tactics.png	5 cells (60px) battle tactics option labels
+cell_ok_yn	px	72	work/qa/shots/battle_tactics.png	6 cells (72px) battle confirm OK? Y/N
+cell_title_main	px	84	work/qa/shots/title.png	7 cells (84px) title screen Continue / New Game
+cell_title_opts1	px	108	work/qa/shots/title_newgame.png	9 cells (108px) new game options: Save ON/OFF, players
+cell_title_opts2	px	96	work/qa/shots/title_sound.png	8 cells (96px) sound options: Sound System, Stereo, Mono
+cell_confirm	px	132	work/qa/shots/trick_confirm.png	11 cells (132px) confirm dialog: Confirm?, Is everything OK?, Yes/No
+cell_mc_err_1	px	180	work/qa/shots/title_load_err.png	15 cells (180px) memory-card status/error messages
+cell_mc_err_2	px	180	work/qa/shots/title_load_err.png	15 cells (180px) memory-card save/load/overwrite/format prompts
+cell_mc_err_3	px	180	work/qa/shots/title_load_err.png	15 cells (180px) memory-card capacity + yes/no
+cell_name_kbd_buttons	px	24	work/qa/shots/name_entry.png	2 cells (24px) keyboard footer buttons: Next, Back, OK, Del
+cell_name_entry_prompts	px	168	work/qa/shots/name_entry.png	14 cells (168px) name-entry prompts

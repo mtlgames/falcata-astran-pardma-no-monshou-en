@@ -59,3 +59,7 @@ STR, 320x240 (`END1`-`END4` 320x176), Japanese burned into the picture. The audi
 - All use 2336-byte Mode 2 sectors in the tree (convert with the skill's `str2352.py`), except `LNK1`-`LNK5`: 2048-byte
   sectors, no audio.
 - `80019078` plays every movie in story order and nothing calls it: a ready-made QA hook.
+- **Caption plan (Phase 5, D9):** the 15 Japanese STRs total **177.45 MB** on disc (`OPEN` 40 MB, `END7` 40.5 MB,
+  `END5/6` 40 MB, `IVN2` 9.7 MB, `MAP1`-`5`/`LNK1`/`END1`-`4` 47.4 MB), well over `patchaudit.py`'s 16 MB carry limit
+  if re-encoded. Instead, render runtime English captions/subtitles via the STR player loop (`800167CC`) in Phase 7
+  (zero original footage carried in the patch).

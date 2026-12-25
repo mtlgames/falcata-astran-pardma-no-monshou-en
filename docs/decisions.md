@@ -16,3 +16,4 @@ D1-D8 come from the owner's standing answers for unattended runs.
 | D6 | 2026-12-25 | Specs and plans | need approval, pre-approved | Pre-approved; go through every checkpoint without asking. |
 | D7 | 2026-12-25 | Review agent | claude, codex, opencode, antigravity | `claude:claude-opus-5-6:high`, through the skill's `review_agent.py`. |
 | D8 | 2026-12-25 | Publishing | publish, stop at the zip | Stop at a built and verified release zip. Never run `gh release create` or change the repo's visibility. |
+| D9 | 2026-12-25 | Movie captions (`OPEN`, `MAP1`-`5`, `LNK1`, `END1`-`7`, `IVN2`) | re-encode STR frames vs runtime captions in `800167CC` | Runtime overlay captions in `800167CC` (pre-approved per D6): the 15 JP STR files total 177.45 MB, far above `patchaudit.py`'s 16 MB original-data limit if re-encoded. |

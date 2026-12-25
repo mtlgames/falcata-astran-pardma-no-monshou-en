@@ -2,34 +2,29 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started. Phases 0-4 are done.
+- **Phase:** 6. Translate, not started. Phases 0-5 are done.
 - **Done:** emulator (PCSX-Redux qa-2), BIOS, disc tools, guard and pre-commit hook, boot route to the title menu; recon
   (`docs/re/`): text engine, all 1,094 EXE strings in `tbl/text_tables.tsv`, story pictures and their paging, survey of every
   TIM and movie, main loop, verified RAM map; phase 2 debug tool (`tools/debug/`): cold-boot warp (`warp.lua`, `scenes.tsv`,
-  `regen.py` — 39 scenes covering title/load-error/options/party-setup, chapters 1-5, all map/battle/trade/invite/stratagem/party
-  submenus, old man, informant, name entry, duel, all-items event, suspend/FIN, game over, END6, END7, ending FIN and music list,
-  plus opt-in `GOD`/`FAST`/`NOENC`), PS1 memory-card save editor (`save.py`, `save_layout.md`, `tests/test_save.py`, 4 verified
-  saves in `work/saves/`), and in-box string viewer (`string_viewer.lua`, `view_strings.py`). Touring all 39 screens found
-  no new Japanese TIMs and uncovered the `(u8 u, u8 v)` name-entry prompt cell list at `80013794` (`docs/re/graphics.md`)
-  plus corrected `入` in `tbl/font_cells.txt`; phase 3 identity build (`tools/build.py`, `tests/test_identity.py`): fresh
-  `dumpsxiso` unpack -> staged `mkpsxiso` repack with Track 01 truncation at Track 02 `INDEX 00` reproduces Track 01
-  byte-for-byte (`1db90a48f50c60c24142973d43e03ec15f245f44`, 223,127,184 bytes), supports per-file overrides without
-  mutating `work/disc/tree`, and passes smoke boot; phase 4 extract (`tools/extract.py`, `tbl/jp.tbl`, `tbl/jp_bios.tbl`,
-  `tbl/cell_u16.tbl`, `tbl/cell_u8.tbl`, `tbl/cell_lists.tsv`, `tests/test_extract.py`): decoded all 1,094 EXE Shift-JIS
-  strings (58 tables) into `script/exe_{names,ui,map,diplomacy,battle}.json`, cracked the `80012D0C`-`80013034` memory-card
-  cell list layout (`u16 xoff + 15*(u16 u, u16 v)`, stride `0x3E`) and extracted all 38 EXE cell-list strings (`u16`,
-  `xoff_u16`, `u8`) into `script/exe_cells.json`, and inventoried + transcribed all 52 `MESS0`-`MESS5` TIMs (6 tribe
-  descriptions + 153 active story pages across chapters 1-5, plus 3 duplicate/leftover TIMs) into `script/story_messages.json`.
-  Every EXE Shift-JIS and cell-list record roundtrips byte-for-byte through `tools/tbl.py` with full-EXE coverage verified.
-- **Next:** phase 5 engine spike and marker build (proportional font / sprite-pool or VRAM text plan for `DrawText` + `MESSn`
-  renderer, marker build covering every text group, box measurements and `docs/boxes.tsv` width gate).
-- **Shape of the work (from recon):**
-  - EXE strings are fixed records of 60 or 32 bytes, drawn 10x3 or 8x2 in 12-px cells, at most 32 sprites per string. English
-    needs a proportional font and more sprites (or text rendered to VRAM): phase 5.
-  - Story text is 52 pictures, 4 pages of 256x65 px each: transcribe, translate, render.
-  - 15 of 21 movies have Japanese burned in (`OPEN`, `MAP1`-`5`, `LNK1`, `END1`-`7`, `IVN2`; `LOGO` keeps its maker logo).
-    Re-encoded movies are the game's own footage in the patch: the skill's `patchaudit.py` limits that, so decide between
-    re-encoding only the changed blocks and drawing captions at run time before phase 6.
+  `regen.py` — 39 scenes + 4 memory-card saves), PS1 save editor (`save.py`), and in-box string viewer (`string_viewer.lua`);
+  phase 3 identity build (`tools/build.py --identity`, `tests/test_identity.py`); phase 4 extract (`tools/extract.py`,
+  `script/exe_*.json`, `script/exe_cells.json`, `script/story_messages.json`, `tests/test_extract.py`, 100% roundtrip and
+  EXE coverage); phase 5 engine spike & marker build (`asm/vwf.asm`, `tools/font_en.py`, `fonts/vwf_8x12.png`,
+  `fonts/widths.tsv`, `tools/mess_render.py`, `tools/patch.py`, `tools/boxes_check.py`, `docs/boxes.tsv`, `tests/test_vwf.py`):
+  - Proven free RAM `801D4400`-`801E7000` (`watch.lua --var SPAN=1` across 9 states; battle stack nadir `801EB578`), bumped
+    `_start` BSS/heap start to `801E7000`, expanded `DrawText` to 60 slots x 64 double-buffered SPRTs with 1-byte proportional
+    ASCII VWF (`ETC/FONT.TIM` `y=84..119`, MIT font in `docs/fonts.md`) + 2-byte Shift-JIS fallback + `AddText` `count==0`
+    guard. Verified in PCSX-Redux `--debugger` (interpreter) mode, `romdiff.py` (`identical`, 0 out-of-range writes), and
+    `jp_left.py` (0 uncovered EXE strings).
+  - Built marker disc (`build/falcata_en.bin`, `tools/build.py --marker`), passed all 39 scenes + 4 saves (`regen.py` 43/43),
+    verified 95-glyph ASCII + double-space torture shot (`work/qa/shots/torture_sheet.png`) in both `MESS1` and `DrawText`,
+    measured all 73 text groups in-game into `docs/boxes.tsv` (caught tight budgets: `char_names` 64 px on advisor header,
+    `money_labels` 56 px before digits, `music_titles` 16 ASCII chars / 256 px inside sky frame, `mess_page` row 5 236 px
+    before `▼`), and passed `tools/boxes_check.py` (0 problems across 1,291 entries).
+  - Decided runtime overlay captions in `800167CC` for the 15 JP movies (177.45 MB total, D9 in `docs/decisions.md`).
+- **Next:** phase 6 translate in batches (copy `$SKILL/assets/batches.py` into `tools/batches.py` wired to our VWF pixel
+  limits and `docs/boxes.tsv`, build `glossary.md`, translate `script/*.json` + movie caption script, run reviewer & story
+  pass, and redraw graphics text from `docs/re/graphics.md`: `ETC/FONT.TIM` UI labels, `ETC/TITLE.TIM` ribbon, `ETC/FIN.TIM`,
+  `IVENT/IVN5.TIM`, plus cell-list & name-entry English support).
 - **Open bugs:** none.
-- **Waiting on the user:** nothing blocking. For information: how movie captions get into the patch (above) will be decided
-  by patch size unless the owner says otherwise.
+- **Waiting on the user:** nothing blocking.
