@@ -6,7 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py`        -> build/falcata_en.bin + .cue (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/falcata_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     phase 2 adds it (`tools/debug/`); never ask the user to play to a scene
+- Warp:     `python -X utf8 tools/debug/regen.py` (39 scenes + 4 saves -> `work/states/`; single scene: `emu.py ... --script tools/debug/warp.lua --var "SCENE='...'"`, strings: `tools/debug/view_strings.py`, saves: `tools/debug/save.py`); never ask the user to play to a scene
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - New clone: `git config core.hooksPath tools/hooks`; tools: `python -X utf8 "$(python tools/skill.py)/scripts/fetch_emu.py" pcsx` (also `psx-bios`, `mkpsxiso`, `armips`, `xdelta3`)

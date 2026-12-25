@@ -1,0 +1,51 @@
+# Falcata debug-tool scene list for scene_states.py regen
+# Format: scene<TAB>addr=val[<TAB>frames]  (RAM byte in hex proving the scene is reached)
+#
+# Title, memory card, options & party setup
+title	8010CDF0=09	2400
+title_load_err	8010CDF0=09	2800
+title_newgame	8010CDF0=09	2600
+title_sound	8010CDF0=09	2800
+party_setup	8010CDF0=09	3200
+
+# Chapters 1-5 opening story messages (MESSn) & maps
+ch1_story	8012F4C4=00	3600
+ch2_story	800DF4CA=01	3600
+ch3_story	800DF4CA=02	3600
+ch4_brief	800DF4CA=03	3600
+ch5_story	800DF4CA=04	3600
+
+# Chapter 1 map command menu & submenus
+ch1_cmd	8012EEDC=03	3800
+map_move	8012EEDE=00	3800
+map_search	8012EEDE=04	3800
+map_system	8012EEDE=06	3800
+battle_select	8012EEDE=01	4000
+battle_intro	8010CDF0=0A	4400
+battle_field	8010CDF0=0A	4600
+battle_tactics	8012EEDE=01	4800
+trade_menu	8012EEDE=02	4000
+invite_menu	8012EEDE=02	4000
+stratagem_menu	8012EEDE=03	4000
+trick_confirm	8012EEDE=03	4000
+banquet	8012EEDE=05	4000
+treasure	8012EEDE=05	4000
+char_status	8012EEDE=05	4000
+dismiss	8012EEDE=05	4000
+
+# Special events (Old Man, Informant, Name Entry, Duel, All-Items)
+oldman_prompt	8013983E=00	4000
+oldman_tip	8013983E=00	4000
+informant_deal	8013983E=03	4000
+name_select	8013983E=05	4000
+name_entry	8013983E=05	4200
+duel	8013983E=06	4200
+all_items_event	8013983E=07	4000
+
+# Endings, Game Over, Suspend/FIN, Post-Ending Music List
+game_end_fin	8012F3A0=00	4200
+game_over	8012F424=00	4200
+end6_bad	8012F426=0B	4200
+end7_epilogue	800DF4CA=05	4400
+ending_fin	800DF4CA=05	4600
+music_list	800DF4CA=05	4800

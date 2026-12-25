@@ -2,14 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool, not started. Phases 0-1 are done. `tools/build.py` still writes an unmodified copy of track 01.
+- **Phase:** 3. Identity build, not started. Phases 0-2 are done. `tools/build.py` still writes an unmodified copy of track 01.
 - **Done:** emulator (PCSX-Redux qa-2), BIOS, disc tools, guard and pre-commit hook, boot route to the title menu; recon
   (`docs/re/`): text engine, all 1,094 EXE strings in `tbl/text_tables.tsv`, story pictures and their paging, survey of every
-  TIM and movie, main loop. No earlier patch and no official English names were found on the web.
-- **Next:** the debug tool. `docs/re/engine.md` has the leads, none tried yet: chapter number at `800DF4CA`, movie player
-  `800167CC`, story message module, an unused play-all-movies routine at `80019078`. Still untoured: battle, trade,
-  duel, informant, old man, banquet, save/load, name entry, game over, endings, music list. Add any new Japanese found
-  there to `docs/re/graphics.md`.
+  TIM and movie, main loop, verified RAM map; phase 2 debug tool (`tools/debug/`): cold-boot warp (`warp.lua`, `scenes.tsv`,
+  `regen.py` — 39 scenes covering title/load-error/options/party-setup, chapters 1-5, all map/battle/trade/invite/stratagem/party
+  submenus, old man, informant, name entry, duel, all-items event, suspend/FIN, game over, END6, END7, ending FIN and music list,
+  plus opt-in `GOD`/`FAST`/`NOENC`), PS1 memory-card save editor (`save.py`, `save_layout.md`, `tests/test_save.py`, 4 verified
+  saves in `work/saves/`), and in-box string viewer (`string_viewer.lua`, `view_strings.py`). Touring all 39 screens found
+  no new Japanese TIMs and uncovered the `(u8 u, u8 v)` name-entry prompt cell list at `80013794` (`docs/re/graphics.md`)
+  plus corrected `入` in `tbl/font_cells.txt`.
+- **Next:** phase 3 identity build (`dumpsxiso` -> `mkpsxiso` byte-identical track 01 rebuild test).
 - **Shape of the work (from recon):**
   - EXE strings are fixed records of 60 or 32 bytes, drawn 10x3 or 8x2 in 12-px cells, at most 32 sprites per string. English
     needs a proportional font and more sprites (or text rendered to VRAM): phase 5.

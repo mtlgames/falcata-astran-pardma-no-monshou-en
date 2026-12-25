@@ -14,5 +14,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | [text.md](text.md) | EXE strings: encoding, `DrawText`, table list (`tbl/text_tables.tsv`), free space | verified; free RAM is a candidate |
 | [messages.md](messages.md) | Story messages: `MESSn` pictures, paging, file and speaker tables | verified |
-| [graphics.md](graphics.md) | Survey of Japanese in TIMs, label cells and movies | verified; battle, trade, save and ending screens not toured |
-| [engine.md](engine.md) | Main loop, chapter variable, file records, leftovers useful for the debug tool | verified by reading; warps untested |
+| [graphics.md](graphics.md) | Survey of Japanese in TIMs, label cells, `(u16)/(u8)` cell lists and movies | verified across all 39 toured screens |
+| [engine.md](engine.md) | Main loop, verified RAM map, debug hooks, file records, leftovers | verified (phase 2 warps + save editor) |
