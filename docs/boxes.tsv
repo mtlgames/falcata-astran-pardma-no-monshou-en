@@ -81,7 +81,7 @@ label	px	84	work/qa/shots/char_status.png	24-84 px: window titles, menu choices,
 notice	px	204	work/qa/shots/banquet.png	2 rows x 112px under the command window; one-line sentences 96-204 px (max per entry)
 #
 # --- Movie captions (script/movies.json), drawn over the picture at run time (D9)
-movie	px	300	work/qa/shots/end7_epilogue.png	320 px frame less 10 px each side; at most 4 rows x 13px; rect of the Japanese it covers is in movies.json
+movie	px	300	work/qa/shots/end7_epilogue.png	320 px frame less 10 px each side; at most 2 rows x 13px and 20 characters per second (D12); rect of the Japanese it covers is in movies.json
 #
 # --- EXE FONT.TIM cell lists (script/exe_cells.json) ---
 cell_tactics_prompt	px	120	work/qa/shots/battle_tactics.png	10 cells (120px) battle tactics prompt header

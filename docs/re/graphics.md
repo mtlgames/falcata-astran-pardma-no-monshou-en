@@ -22,7 +22,7 @@ old man, informant, name entry, duel, all-items event, suspend/FIN, game over, E
 | Id | State | Where |
 |---|---|---|
 | mess | translated | `script/story_messages.json`, drawn into the TIMs by `tools/mess_render.py` |
-| labels | redrawn | `script/labels.json` (99 words and sentences, each with its code address) -> `gfx/font_labels.png` + `gfx/font_cells.tsv` |
+| labels | partly redrawn: 16 words with no known use have no English (list below; settle each in phase 7) | `script/labels.json` (99 words and sentences, each with its code address) -> `gfx/font_labels.png` + `gfx/font_cells.tsv` |
 | cell lists | redrawn | `script/exe_cells.json` -> the same two files; name keyboard in `tbl/keyboard.json` |
 | title, fin, demo | redrawn | `gfx/title_text.png`, `fin_text.png`, `ivn5_text.png`: text masks that `tools/gfx.py patch_picture` lays over the original |
 | music | translated | `script/exe_ui.json` (`music_titles`), drawn as text |
@@ -72,7 +72,8 @@ In `advice` strings (`8001D8B4`-`8001D910`), inserted names are drawn by a secon
 
 ## Movies - verified (decoded with ffmpeg)
 
-STR, 320x240 (`END1`-`END4` 320x176), Japanese burned into the picture. The audio has not been checked for voices.
+STR, 320x240 (`END1`-`END4` 320x176), Japanese burned into the picture. No voices found: the phase 6 reviewer
+ran a speech detector over the 16 movies with sound, and only `END7` gave a hit, 0.8 s at 3.1 s. Nobody has listened to it yet.
 
 | File | Frames | Japanese |
 |---|---|---|
@@ -93,4 +94,4 @@ STR, 320x240 (`END1`-`END4` 320x176), Japanese burned into the picture. The audi
 - **Caption plan (Phase 5, D9):** the 15 Japanese STRs total **177.45 MB** on disc (`OPEN` 40 MB, `END7` 40.5 MB,
   `END5/6` 40 MB, `IVN2` 9.7 MB, `MAP1`-`5`/`LNK1`/`END1`-`4` 47.4 MB), well over `patchaudit.py`'s 16 MB carry limit
   if re-encoded. Instead, render runtime English captions/subtitles via the STR player loop (`800167CC`) in Phase 7
-  (zero original footage carried in the patch).
+  (zero original footage carried in the patch). Show each until `caption_until()` in `tools/batches.py`, not `end` (D12).

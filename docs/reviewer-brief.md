@@ -36,4 +36,6 @@ Approved | Needs fixes - one sentence why.
 - ` / ` marks a row break in both languages; ＿＿ in the JP is a name the game draws there (never quote it as missing).
 - Limits are hard: 8x2 boxes (moods, talks, event_notes, search_talk) 31 characters, 10x3 boxes 59 characters, music titles
   16, names 64 px (about 11 letters). A suggested EN must fit, or say that it does not.
+- Movie captions (`script/movies.json`) hold at most 2 rows and 20 characters per second on screen (15 is the aim); the check
+  enforces it. Condensing is expected: report a dropped detail only if the plot or a later line needs it.
 - Person and place names: judge whether the English is the source name's usual form (Shahnameh, Avesta, Nahuatl, atlas).

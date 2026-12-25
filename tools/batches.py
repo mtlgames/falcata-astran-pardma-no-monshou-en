@@ -173,8 +173,35 @@ def box_of(entry):
         return (lambda n: 236 if n == rows - 1 else px), rows, 0
     if group in ("music_titles", "save_title"):
         return (lambda n: 16 if group == "music_titles" else 14), 1, 0
-    rows = {"mess_tribe": 6, "movie": 4}.get(group) or (int(entry["grid"].split("x")[1]) if "grid" in entry else 1)
+    rows = {"mess_tribe": 6, "movie": 2}.get(group) or (int(entry["grid"].split("x")[1]) if "grid" in entry else 1)
     return (lambda n: px), rows, entry["bytes"] - 1 if entry.get("encoding") == "drawtext" else 0
+
+
+CAPTION_CPS = 20  # a movie caption above this many characters per second fails; write for about 15
+CAPTION_HOLD = 20  # frames a caption may stay up after the Japanese one has gone, never past the next one's start
+_until = {}
+
+
+def caption_until(entry):
+    """First frame without this movie caption: the next caption's start if that is at most CAPTION_HOLD frames after its
+    Japanese ends. The phase 7 player hook must show it for exactly this long (docs/decisions.md D12)."""
+    if not _until:
+        entries = json.loads((SCRIPT / "movies.json").read_text(encoding="utf-8"))[ENTRIES]
+        for e, after in zip(entries, entries[1:] + [None]):
+            until = e["end"] + 1
+            if after and after["movie"] == e["movie"] and after["start"] > until:  # an overlap: both are on screen
+                until = min(after["start"], until + CAPTION_HOLD)
+            _until[e["id"]] = until
+    return _until[entry["id"]]
+
+
+def caption_seconds(entry):
+    return (caption_until(entry) - entry["start"]) / 15  # every movie runs at 15 fps
+
+
+def caption_chars(entry):
+    """The most characters the caption's time allows."""
+    return int(caption_seconds(entry) * CAPTION_CPS)
 
 
 def autowrap(entry, en):
@@ -204,7 +231,8 @@ def autowrap(entry, en):
 def limit_label(entry):
     limit, rows, cap = box_of(entry)
     unit = "chars" if entry["box"] in ("music_titles", "save_title") else "px"
-    return f"{rows}x{limit(0)}{unit}" + (f",{cap}B" if cap else "")
+    timed = f",{caption_chars(entry)} chars in {caption_seconds(entry):.1f}s" if entry["box"] == "movie" else ""
+    return f"{rows}x{limit(0)}{unit}" + (f",{cap}B" if cap else "") + timed
 
 
 def lines(en):
@@ -218,7 +246,7 @@ def width(line, entry):
 
 
 def width_problems(entry, en):
-    """Over the box's measured width, rows or bytes."""
+    """Over the box's measured width, rows or bytes, or a movie caption too long to read in its time."""
     limit, rows, cap = box_of(entry)
     got = lines(en)
     out = [f"row {n + 1}: {width(line, entry)} > {limit(n)} px" for n, line in enumerate(got) if width(line, entry) > limit(n)]
@@ -226,6 +254,8 @@ def width_problems(entry, en):
         out.append(f"{len(got)} rows > {rows}")
     if cap and len(en) > cap:
         out.append(f"{len(en)} bytes > {cap}")
+    if entry["box"] == "movie" and "start" in entry and len(en) > caption_chars(entry):  # `fit --box movie` has no times
+        out.append(f"{len(en)} chars > {caption_chars(entry)} readable in {caption_seconds(entry):.1f}s")
     return out
 
 
@@ -603,7 +633,9 @@ def chapters(synopsis, out):
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker') or ''} | {e['jp']}\n   {one_line(e.get('en', ''))}\n" for e in entries if e.get("jp")]
+        rows = [f">> {entry_key(e)} | {e.get('speaker') or ''}"
+                + (f", at most {caption_chars(e)} chars in {caption_seconds(e):.1f}s" if e.get("box") == "movie" else "")
+                + f" | {e['jp']}\n   {one_line(e.get('en', ''))}\n" for e in entries if e.get("jp")]
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)

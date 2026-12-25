@@ -1,4 +1,4 @@
-"""Phase 6 tests: English art in gfx/, and names the game draws over finished lines."""
+"""Phase 6 tests: English art in gfx/, movie caption times, and names the game draws over finished lines."""
 import json
 import sys
 import unittest
@@ -6,6 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import batches  # noqa: E402
 import font_en  # noqa: E402
 import gfx  # noqa: E402
 
@@ -33,6 +34,19 @@ class TestTranslation(unittest.TestCase):
         for e in entries("exe_names"):
             if e["table"] == "char_names":
                 self.assertLessEqual(set(e["en"]), keys, e["id"])
+
+    def test_caption_time(self):
+        movies = {e["id"]: e for e in entries("movies")}
+        self.assertEqual(batches.caption_until(movies["END7_08"]), movies["END7_09"]["start"], "runs to the next caption")
+        self.assertEqual(batches.caption_until(movies["END7_18"]), movies["END7_18"]["end"] + 1 + batches.CAPTION_HOLD)
+        self.assertEqual(batches.caption_until(movies["OPEN_01"]), movies["OPEN_01"]["end"] + 1, "overlaps the next one")
+        self.assertEqual(batches.caption_until(movies["END7_19"]), movies["END7_19"]["end"] + 1, "last of its movie")
+
+    def test_long_caption_fails(self):
+        entry = next(e for e in entries("movies") if e["id"] == "END7_08")
+        long = "Children died before they were grown.\nIt was a society of only the weak."  # fits the box, not the time
+        self.assertTrue(any("readable" in p for p in batches.width_problems(entry, long)))
+        self.assertEqual(batches.width_problems(entry, entry["en"]), [])
 
     def test_names_clear_the_text_around_them(self):
         names = {}

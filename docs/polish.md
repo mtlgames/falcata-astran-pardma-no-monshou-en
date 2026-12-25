@@ -17,14 +17,14 @@ A changed line needs a fresh story verdict for its chapter (`tools/review.py sto
 - [ ] `ME204_p1` - お前らの仲間を助けるつもりはなかったが - This is the payoff of Dastan's trick in ME203_p1 ("Your friends should be there, too"). The current line reads as a general disclaimer, so the contrast between "our friends" and "your friends" is weak. - Suggested: `It wasn't your friends / we were trying to save, you know.`
 - [ ] `ME208_p2` - どこかで見たような… - Rostam only half-remembers the crest, but "I've seen it somewhere before" is a flat statement. This is one of the planted hints that should stay as vague as the Japanese. - Suggested: `...? / That crest... I feel like I've seen it before... / Now where was it?`
 - [ ] `ME209_p2` - いや、どこかで見たような… - Same problem with the faces; the "maybe...?" on the next page softens it only partly. - Suggested: `No, wait. I feel like I've seen them somewhere...`
-- [ ] `END2_01` / `END2_02` - 行き着いた都市も / 暗黒に呑まれ、…たどろうとしている - The first caption ends on a dangling "It, too,". The tense then jumps from "reached" to "is swallowed" with nothing to mark the move to the present. - Suggested: `Driven from their homeland, / they reached a city. Now it, too,` + `is being swallowed by darkness, / about to share Astran's fate.`
-- [ ] `END2_04` - 戦況をうかがうことになる - "Flees into the ruins ... to see which way the battle turns" makes watching the battle the reason for fleeing. The Japanese has them flee, then lie low and watch. - Suggested: `and waits to see / which way the battle turns.`
+- [x] (applied, shortened for D12) `END2_01` / `END2_02` - 行き着いた都市も / 暗黒に呑まれ、…たどろうとしている - The first caption ends on a dangling "It, too,". The tense then jumps from "reached" to "is swallowed" with nothing to mark the move to the present. - Suggested: `Driven from their homeland, / they reached a city. Now it, too,` + `is being swallowed by darkness, / about to share Astran's fate.`
+- [x] (applied) `END2_04` - 戦況をうかがうことになる - "Flees into the ruins ... to see which way the battle turns" makes watching the battle the reason for fleeing. The Japanese has them flee, then lie low and watch. - Suggested: `and waits to see / which way the battle turns.`
 
 ## 03_chapter_3_mictlantecuhtli
 
 - [ ] `ME308_p2` - The insolent army that styles itself envoys of the light, with its hateful sorcery and gold worship... (one run-on sentence, broken off when he notices the party). Problem: "An outrageous army" reads as if a new army is being introduced, but 軍は continues the Tahmuras army from p1. The full stop after "light" also weakens the cut-off that sets up "don't they sound kind of like you?" Suggested EN: `That insolent army, calling themselves / envoys of the light, with their hateful / sorcery and their wicked worship of gold...`
 - [ ] `ME304_p0` - The Tecuhtli is (おられる, reverent) east of the temple. Problem: the flat "is" loses the leader's reverence, which ME305_p0 "Is His Majesty within?" keeps. Bare "Tecuhtli" may also briefly suggest Astran's own god-king, though the Japanese has the same ambiguity, so keep the term. Suggested EN: `The Tecuhtli resides east of the temple. / There are four gates on the way, so all / we can do is attack and break through.`
-- [ ] `END3_03` - It was the king of the land of the dead, Mictlan. Problem: the Japanese uses ミクトラン as the king's name. In English, "the land of the dead, Mictlan" reads as the name of the land, so the chapter's last beat names a place instead of the person the party was seeking. Suggested EN: `Mictlan, king of / the land of the dead.` Using "Mictlantecuhtli" would echo the chapter title more strongly, but it departs from the source, so that is the controller's call.
+- [x] (applied) `END3_03` - It was the king of the land of the dead, Mictlan. Problem: the Japanese uses ミクトラン as the king's name. In English, "the land of the dead, Mictlan" reads as the name of the land, so the chapter's last beat names a place instead of the person the party was seeking. Suggested EN: `Mictlan, king of / the land of the dead.` Using "Mictlantecuhtli" would echo the chapter title more strongly, but it departs from the source, so that is the controller's call.
 - [ ] `ME301_p3` - Those whose homes burned are camping in the square. Problem: "Those who got burned out" can be misread as exhaustion. Suggested EN, first three rows: `Security's tight, you see. Everyone's shut up / indoors. Those who lost their homes to the fire / are sleeping in the square.` The rest of the page would need rewrapping within 5 rows.
 - [ ] `ME309_p0` - What, you lot after treasure too? Problem: the full, neutral question is stiffer than the casual looter of p1-p3 (あらされちまった). Suggested EN: `What's this? / You lot after treasure, too?`
 - [ ] `ME309_p1` - This was all shops, so it got ransacked first. Problem: "it got looted first of all" is awkward, and "it" has no clear antecedent. Suggested EN: `Then there's nothing for you around here. / Used to be a lot of shops, / so this place got picked clean first.`
@@ -38,7 +38,7 @@ A changed line needs a fresh story verdict for its chapter (`tools/review.py sto
 - [ ] `ME407_p0` - ハスの連中の仲間だろ！ - "are you not!" reads as a typo in English. - suggested EN for that row: `You are with that lotus bunch, are you not!?`
 - [ ] `ME407_p2` - イナカモノがなにしてんだよ！ - Same problem: a question ending in a bare "!". - suggested EN for that row: `What are you bumpkins doing here!?`
 - [ ] `ME410_p1` - 大きな、避けられない、戦いの中にあります / この戦いは… - "Battle" sounds like the single fight on screen. The next page says it ends when one of the two kings falls and that the north comes after, so the leader means the war. - suggested EN: `We are in the midst of a great / war that cannot be avoided. / We must bring this war to an end, and soon.`
-- [ ] `END4_03` - タフムーラスを迎える統合軍 - The narrator moves from past tense (END4_01, END4_02) to present ("awaits"). The Japanese ends on a noun, so this may be deliberate. If not, match the two captions before it. - suggested EN: `The Unified Army awaited Tahmuras, the brutal / northern war-state that called itself the Army of Light.`
+- [x] (applied, shortened for D12) `END4_03` - タフムーラスを迎える統合軍 - The narrator moves from past tense (END4_01, END4_02) to present ("awaits"). The Japanese ends on a noun, so this may be deliberate. If not, match the two captions before it. - suggested EN: `The Unified Army awaited Tahmuras, the brutal / northern war-state that called itself the Army of Light.`
 
 ## 05_final_chapter_in_the_midst_of_history
 
@@ -48,7 +48,7 @@ A changed line needs a fresh story verdict for its chapter (`tools/review.py sto
 - [ ] `ME505_p2` - ご苦労, Ahriman's dry mock thanks to people he has just trapped - "Well done. But..." can pass for real praise, which softens his cold irony. - `Heh heh heh. / So much effort. But I'd thank you / not to underestimate me. / You will come with me.`
 - [ ] `ME507_p1` - crush Tahmuras again at Samangan - The voice is fine, but the second row is 50 characters. - `Now is the time to avenge our ancestors! / Here in Samangan, / we'll crush Tahmuras once again!`
 - [ ] `ME508_p1` - …お前はアストランの戦士なのですね？, Tzacol slowly recognises one of her own - "are you not?" sounds like a challenge, so the dawning recognition is weaker. The leader's "Yes!" also answers a plain question better. - `...Then you are truly / a warrior of Astran?`
-- [ ] `END7_05` - 歴史があったのだ, closing the account of Astran's founding - "its" points back two captions to Astran, but the nearest noun is "republic". - `ruled the native people, / and built his ideal republic. / Such was / Astran's history.`
+- [x] (settled by the D12 rewrite, which names Astran) `END7_05` - 歴史があったのだ, closing the account of Astran's founding - "its" points back two captions to Astran, but the nearest noun is "republic". - `ruled the native people, / and built his ideal republic. / Such was / Astran's history.`
 
 ## 06_map_events_and_searching
 
@@ -92,3 +92,30 @@ A changed line needs a fresh story verdict for its chapter (`tools/review.py sto
 - [ ] `mc_err_3_01` - はい　いいえ - "Yes No" with one space reads as one phrase. "Yes / No", or place the words where the cursor sits.
 - [ ] `music_titles_002` - "Feast for Thieves" (宴 is "Feast" everywhere else). It needs 2 leading spaces less to fit one row.
 - [ ] `MAP5_01` - 歴史の中で - "In the Midst of History" now; the reviewer also offered "In the Tide of History".
+
+## From the story reviews after the caption rewrite
+
+Points that repeat an entry above are left out. Caption suggestions fit the D12 limit by the reviewer's count: run `lint`.
+
+- [ ] `OPEN_06` - よみがえる - "awakening" loses the echo of "rise again" in `ME101_p1`. - `The souls of warriors, / rising once more...`
+- [ ] `ME109_p2` - 死んじまったかな… - too flat. - end of the page: `Maybe they've gone and got themselves killed...`
+- [ ] `ME201_p0` - 根の国ではなかったのか？ - "underworld" here, "land of the dead" in the glossary. - `Wasn't Samangan supposed to be / the land of the dead?`
+- [ ] `ME203_p3` - あいつらを捕まえて場所を聞こう - "where it is" has nothing to refer to. - `Let's catch some guards and / make them tell us where the camp is.`
+- [ ] `END3_03` - 死者の国の王 - "king of the dead" drops 国, the idea chapter 5 overturns. - `the king of the land of the dead, / Mictlantecuhtli.`
+- [ ] `ME306_p0` - Kainak sounds neutral in his warning. - `Say, is it you lot they're after? / I heard the High King's assassins were / on the move, but surely not, eh... / Once they've marked you, you're done for.`
+- [ ] `ME307_p1` - "Dressed just like you got caught" can be misread. - row 2: `They caught some people dressed just like you.`
+- [ ] `ME310_p0` - あーあ is resignation, and "either" points to nothing. - `Oh, great. They got us good. / If it falls this easy, guess Samangan's / no great place to make a living after all.`
+- [ ] `ME402_p0` - the third "hell" in Zahhak's first four lines. - `Huh? What? Is there / even a place called that?`
+- [ ] `ME402_p2` - long last row. - `Either way, I believe execution is fitting.`
+- [ ] `ME409_p0` - the bare "!" at the start looks like a typo. - `Ah! Are you not children of Astran?`
+- [ ] `END4_02` - "Its might" can read as the war's might. - `The frontier's might joined the High King, / drawn into one strong thread.`
+- [ ] `END7_04` - なのり - "as" is a weak word for passing himself off as the god. - `A routed soldier, posing as / Astrantecuhtli,`, though it drops "Once"
+- [ ] `END7_08` - 競争もなく - "Untested" is cryptic at this speed. - `Children died; without rivalry, / all were weak.`
+- [ ] `ME508_p0` - 我々と共に！ - loses the echo with "Stand with us" in `ME508_p2`. - `Stand with us! / Are we not warriors of Astran?`
+
+## From the phase 6 harness review
+
+- [ ] `label_head_ask_09` - 確認 - "Confirm" also heads the character status page (パーティ 確認), where nothing is confirmed. - `Check` works
+  on both screens; redraw with `tools/gfx.py draw`.
+- [ ] `oldman_tips_004` - けいりゃく - "trickery" hides that the tip means the menu command 計略, "Plot" (`label_head_cmd_3`). -
+  `Without an expert / in plots, you're in / for a hard time.`, and add 計略 / けいりゃく to `glossary.md`.
