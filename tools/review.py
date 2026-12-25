@@ -52,7 +52,14 @@ def review(job):
 
 
 def main():
-    kind, names = sys.argv[1], sys.argv[2:]
+    args = sys.argv[1:]
+    global SPEC
+    if len(args) >= 2 and args[0] == "--spec":
+        SPEC = args[1]
+        args = args[2:]
+    if len(args) < 2:
+        sys.exit(__doc__)
+    kind, names = args[0], args[1:]
     todo = jobs(kind, names)
     if kind not in ("pairs", "story") or not todo:
         sys.exit(__doc__)

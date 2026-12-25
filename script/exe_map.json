@@ -1018,7 +1018,7 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "まずい！　　　　　　かこまれている　　　じゃないか。",
-   "en": "This is bad! We're\nsurrounded!",
+   "en": "This is bad!\nWe're surrounded!",
    "status": "done"
   },
   {
@@ -1242,7 +1242,7 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "ジャムシード格　　　うちやぶったぞ！",
-   "en": "We've defeated\nJamshid!",
+   "en": "We brought\ndown Jamshid!",
    "status": "done"
   },
   {
@@ -1270,7 +1270,7 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "ごうまんな　　　　　きたのたみよ、　　　くににかえり、",
-   "en": "Arrogant people\nof the north! Go\nback to your land,",
+   "en": "Arrogant people\nof the north! Go\nback to your land.",
    "status": "done"
   },
   {
@@ -1284,7 +1284,7 @@
    "box": "story_lines",
    "encoding": "drawtext",
    "jp": "みずからのれきしに　はいぼく格　　　　　しるすがよい。",
-   "en": "and write this defeat\ninto your own history.",
+   "en": "Write this defeat\ninto your history!",
    "status": "done"
   },
   {
@@ -1634,7 +1634,7 @@
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "これは、そうびアイテムです。　にんげんがそうびすると、",
-   "en": "This item can be equipped.\nAnyone who equips it should",
+   "en": "This is equippable gear.\nGive it to a party member.",
    "status": "done"
   },
   {
@@ -1648,7 +1648,7 @@
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "いずれかのステータスが　　　　アップするとおもわれます。",
-   "en": "see one of their stats go up.",
+   "en": "One of their stats\nshould go up.",
    "status": "done"
   },
   {
@@ -1662,7 +1662,7 @@
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "たきびのあと格　　　　　　　　がみつけました！！",
-   "en": "\nfound the remains of a campfire!!",
+   "en": "\nfound an old campfire!!",
    "status": "done"
   },
   {
@@ -1676,7 +1676,7 @@
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "ほうしゅうとして、　　　　　　リボン格２、ぎんつぶ格８",
-   "en": "As a reward, 2 ribbons and\n8 silver",
+   "en": "The High Priestess sent\na reward by messenger.",
    "status": "done"
   },
   {
@@ -1690,7 +1690,7 @@
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "しさいのししゃから、　　　　　とどけられてきました。",
-   "en": "have arrived by messenger from\nthe High Priestess.",
+   "en": "You received 2 ribbons\nand 8 silver.",
    "status": "done"
   },
   {
@@ -1704,7 +1704,7 @@
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "かまどのあと格　　　　　　　　がみつけました！！",
-   "en": "\nfound the remains of a hearth!!",
+   "en": "\nfound an old hearth!!",
    "status": "done"
   },
   {
@@ -1718,7 +1718,7 @@
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "ほうしゅうとして、　　　　　　リボン格２、ぎんつぶ格８",
-   "en": "As a reward, 2 ribbons and\n8 silver",
+   "en": "The High Priestess sent\na reward by messenger.",
    "status": "done"
   },
   {
@@ -1732,7 +1732,7 @@
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "しさいのししゃから、　　　　　とどけられてきました。",
-   "en": "have arrived by messenger from\nthe High Priestess.",
+   "en": "You received 2 ribbons\nand 8 silver.",
    "status": "done"
   },
   {
@@ -1760,7 +1760,7 @@
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "ほうしゅうとして、　　　　　　リボン格２、ぎんつぶ格８",
-   "en": "As a reward, 2 ribbons and\n8 silver",
+   "en": "The High Priestess sent\na reward by messenger.",
    "status": "done"
   },
   {
@@ -1774,7 +1774,7 @@
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "しさいのししゃから、　　　　　とどけられてきました。",
-   "en": "have arrived by messenger from\nthe High Priestess.",
+   "en": "You received 2 ribbons\nand 8 silver.",
    "status": "done"
   },
   {
@@ -1802,7 +1802,7 @@
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "ほうしゅうとして、　　　　　　リボン格２、ぎんつぶ格８",
-   "en": "As a reward, 2 ribbons and\n8 silver",
+   "en": "The High Priestess sent\na reward by messenger.",
    "status": "done"
   },
   {
@@ -1816,7 +1816,7 @@
    "box": "event_items",
    "encoding": "drawtext",
    "jp": "しさいのししゃから、　　　　　とどけられてきました。",
-   "en": "have arrived by messenger from\nthe High Priestess.",
+   "en": "You received 2 ribbons\nand 8 silver.",
    "status": "done"
   },
   {
@@ -2432,7 +2432,7 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "あれは　　　　　まものか？",
-   "en": "Is that... a\nmonster?",
+   "en": "Is that...\na monster?",
    "status": "done"
   },
   {
@@ -2460,7 +2460,7 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "おっ？なにか　　みつけた！",
-   "en": "Oh? I've found\nsomething!",
+   "en": "Oh? I found\nsomething good!",
    "status": "done"
   },
   {
@@ -2544,7 +2544,7 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "おまえのちから格かしてくれ！",
-   "en": "Lend us your\nstrength!",
+   "en": "Please lend us\nyour strength!",
    "status": "done"
   },
   {
@@ -2628,7 +2628,7 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "わたしはなかま格さがしています。",
-   "en": "I'm looking for\ncompanions.",
+   "en": "I'm looking\nfor comrades.",
    "status": "done"
   },
   {
@@ -2824,7 +2824,7 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "やったー！！　　ブレスレットだ！",
-   "en": "Yes!! It's a\nBracelet!",
+   "en": "Yes!! It's\na Bracelet!",
    "status": "done"
   },
   {
@@ -2852,7 +2852,7 @@
    "box": "search_talk",
    "encoding": "drawtext",
    "jp": "なんと！　　　　プレカタールだ。",
-   "en": "Well, well! A\nPre-Katar.",
+   "en": "Well, well!\nA Pre-Katar.",
    "status": "done"
   },
   {

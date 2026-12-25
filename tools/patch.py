@@ -6,6 +6,7 @@ Also logs every PSX.EXE byte write to work/build/writes.txt for romdiff verifica
 import hashlib
 import json
 import shutil
+import struct
 import subprocess
 import sys
 from pathlib import Path
@@ -294,6 +295,10 @@ def patch_all(work_dir, marker=False, qa_overrides=None):
     # Log ASM writes as well for romdiff audit
     final_exe = exe_out.read_bytes()
     assert len(final_exe) == len(orig_exe), "PSX.EXE size changed unexpectedly"
+
+    # Export build/strings.tsv (id<TAB>hex_addr) for textcover.py and qa_gate.py scope
+    export_strings_tsv(final_exe, work_dir / "strings.tsv", mh, ms)
+
     i = 0
     while i < len(final_exe):
         if final_exe[i] != exe_buf[i]:
@@ -359,3 +364,48 @@ def patch_all(work_dir, marker=False, qa_overrides=None):
             overrides["MESS0/ME002.TIM"] = str(out_p)
 
     return overrides
+
+
+def export_strings_tsv(final_exe, dst, movies_hdr_bin=None, movies_str_bin=None):
+    """Write id<TAB>hex_addr for every RAM-addressed string (EXE tables, Phase 7 sentences, name prompts, movie captions)."""
+    rows = []
+    for fname in EXE_FILES:
+        doc = json.loads((SCRIPT_DIR / fname).read_text(encoding="utf-8"))
+        for e in doc["entries"]:
+            rows.append((e["id"], f"{int(e['addr'], 16):08X}"))
+
+    # Phase 7 SentencesData @ 0x800A97A0 (45 entries; mc_err_3_01 draws via SID_MC_YES at index 45)
+    sent_base = 0x800A97A0
+    sent_off = sent_base - BASE
+    for i, sid in enumerate(phase7_data.SENTENCE_IDS):
+        slot_i = 45 if sid == "mc_err_3_01" else i
+        rel = struct.unpack_from("<H", final_exe, sent_off + slot_i * 2)[0]
+        rows.append((sid, f"{sent_base + rel:08X}"))
+
+    # name_entry_prompts_00..02 @ 0x80013794..0x800137CC
+    cells_doc = json.loads((SCRIPT_DIR / "exe_cells.json").read_text(encoding="utf-8"))
+    for e in cells_doc["entries"]:
+        if e["table"] == "name_entry_prompts":
+            rows.append((e["id"], f"{int(e['addr'], 16):08X}"))
+
+    # Movie captions in MoviesStr (locate exact MoviesStr RAM base in assembled EXE)
+    if movies_hdr_bin is None or movies_str_bin is None:
+        movies_hdr_bin, movies_str_bin = phase7_data.build_movies_bins()
+    mpos = final_exe.find(movies_str_bin)
+    assert mpos >= 0, "MoviesStr blob not found in assembled PSX.EXE"
+    mstr_ram = BASE + mpos
+    m_entries = json.loads((SCRIPT_DIR / "movies.json").read_text(encoding="utf-8"))["entries"]
+    by_movie = {}
+    for e in m_entries:
+        by_movie.setdefault(e["movie"], []).append(e)
+    cap_i = 0
+    for m_name in phase7_data.MOVIE_ORDER:
+        for e in by_movie.get(m_name, []):
+            str_off = struct.unpack_from("<H", movies_hdr_bin, 0x2C + cap_i * 12 + 4)[0]
+            rows.append((e["id"], f"{mstr_ram + str_off:08X}"))
+            cap_i += 1
+
+    dst = Path(dst)
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    dst.write_text("\n".join(f"{sid}\t{addr}" for sid, addr in rows) + "\n", encoding="utf-8", newline="\n")
+    return dst

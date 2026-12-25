@@ -38,7 +38,7 @@
     220,
     50
    ],
-   "start": 78,
+   "start": 72,
    "end": 131,
    "rect": [
     128,
@@ -47,7 +47,7 @@
     28
    ],
    "jp": "～アストランの伝説より",
-   "en": "~ From the legend of Astran",
+   "en": "-- From the legend of Astran",
    "status": "done"
   },
   {
@@ -62,7 +62,7 @@
     80,
     26
    ],
-   "start": 171,
+   "start": 205,
    "end": 277,
    "rect": [
     128,
@@ -450,9 +450,9 @@
    "end": 81,
    "rect": [
     50,
-    122,
+    136,
     220,
-    37
+    32
    ],
    "jp": "国を追われ、行き着いた都市も",
    "en": "Driven out, they reached this city.\nNow it, too,",
@@ -474,9 +474,9 @@
    "end": 125,
    "rect": [
     18,
-    115,
+    136,
     285,
-    53
+    36
    ],
    "jp": "暗黒に呑まれ、アストランと同じ運命を\nたどろうとしている。",
    "en": "is being swallowed by darkness,\nabout to share Astran's fate.",
@@ -498,9 +498,9 @@
    "end": 186,
    "rect": [
     59,
-    115,
+    136,
     204,
-    53
+    32
    ],
    "jp": "アストラン勢は、混乱の中で\n中心部の廃虚に逃げ込み",
    "en": "Astran's band flees the chaos\ninto the central ruins",
@@ -522,9 +522,9 @@
    "end": 230,
    "rect": [
     66,
-    122,
+    136,
     188,
-    37
+    32
    ],
    "jp": "戦況をうかがうことになる",
    "en": "and waits to see\nwhich way the battle turns.",
@@ -638,12 +638,12 @@
     320,
     50
    ],
-   "start": 59,
+   "start": 50,
    "end": 105,
    "rect": [
-    51,
+    32,
     83,
-    224,
+    256,
     32
    ],
    "jp": "その力は統王の元に集結し、\n一糸の強い力にまとめ上げられた。",
@@ -689,10 +689,10 @@
    "start": 29,
    "end": 85,
    "rect": [
-    65,
+    60,
     101,
-    196,
-    35
+    208,
+    43
    ],
    "jp": "北方の凶暴な軍事国家\nタフムーラスは",
    "en": "Tahmuras,\nthe brutal war-state of the north,",
@@ -713,10 +713,10 @@
    "start": 103,
    "end": 160,
    "rect": [
-    75,
+    68,
     100,
-    175,
-    36
+    190,
+    44
    ],
    "jp": "辺境統合軍によって\n打ち破られた・・・",
    "en": "was broken\nby the Unified Army of the frontier...",
@@ -737,10 +737,10 @@
    "start": 179,
    "end": 235,
    "rect": [
-    46,
+    42,
     101,
-    235,
-    36
+    244,
+    44
    ],
    "jp": "戦乱は治まり\nジャムの勢力はとりこまれ",
    "en": "The fighting ceased,\nJam's forces were absorbed,",
@@ -761,10 +761,10 @@
    "start": 254,
    "end": 329,
    "rect": [
-    46,
+    42,
     91,
-    235,
-    56
+    246,
+    62
    ],
    "jp": "巨大帝国\nアルヤナ・ワエージャフが\n誕生する",
    "en": "and the vast empire of\nAiryana Vaejah was born.",
@@ -785,10 +785,10 @@
    "start": 540,
    "end": 596,
    "rect": [
-    72,
+    66,
     102,
-    175,
-    36
+    188,
+    44
    ],
    "jp": "多数の民族を抱えた\nモザイク国家は",
    "en": "This mosaic of a nation,\nhome to so many peoples,",
@@ -929,10 +929,10 @@
    "start": 540,
    "end": 596,
    "rect": [
-    82,
+    76,
     101,
-    155,
-    36
+    168,
+    44
    ],
    "jp": "蛮族どもの悪行は\n歴史に残り",
    "en": "The barbarians' evil deeds\nwill go down in history,",
@@ -1001,10 +1001,10 @@
    "start": 166,
    "end": 194,
    "rect": [
-    44,
+    40,
     84,
-    235,
-    76
+    246,
+    80
    ],
    "jp": "戦乱は治まり\nここに巨大帝国\nアルヤナ・ワエージャフが\n誕生する",
    "en": "With peace came a vast empire:\nAiryana Vaejah.",
@@ -1025,10 +1025,10 @@
    "start": 201,
    "end": 239,
    "rect": [
-    93,
+    88,
     72,
-    135,
-    76
+    146,
+    84
    ],
    "jp": "幻の古都\nアストランは\n辺境の\n一都市であった",
    "en": "Astran, the phantom city,\nwas just a frontier town.",
@@ -1049,10 +1049,10 @@
    "start": 240,
    "end": 273,
    "rect": [
-    64,
+    60,
     82,
-    193,
-    75
+    202,
+    83
    ],
    "jp": "かつて戦いに敗れ\n落ちのびた兵士が\nアストランテクトリと\nなのり",
    "en": "A routed soldier, posing as\nAstrantecuhtli,",
@@ -1073,10 +1073,10 @@
    "start": 274,
    "end": 313,
    "rect": [
-    83,
+    78,
     81,
-    155,
-    76
+    166,
+    84
    ],
    "jp": "土民を支配し\n理想の共和国を\n作った\n歴史があったのだ",
    "en": "ruled the natives and built\nhis ideal republic: Astran.",
@@ -1097,10 +1097,10 @@
    "start": 318,
    "end": 356,
    "rect": [
-    64,
+    58,
     96,
-    195,
-    36
+    208,
+    44
    ],
    "jp": "四方を山に囲まれ\n外界との接触を断たれ",
    "en": "Ringed by mountains,\ncut off from the world,",
@@ -1121,10 +1121,10 @@
    "start": 357,
    "end": 391,
    "rect": [
+    88,
     93,
-    93,
-    136,
-    56
+    148,
+    64
    ],
    "jp": "平和ではあるが\n狭い土地のため\n血が濃くなり",
    "en": "it was peaceful, but small,\nand grew inbred.",
@@ -1145,10 +1145,10 @@
    "start": 392,
    "end": 426,
    "rect": [
-    43,
+    38,
     91,
-    236,
-    58
+    246,
+    66
    ],
    "jp": "育たずに死ぬ子ども\n競争もなく\n弱者のみで構成された社会",
    "en": "Children died; without rivalry,\nall were weak.",
@@ -1313,10 +1313,10 @@
    "start": 677,
    "end": 711,
    "rect": [
-    94,
+    82,
     95,
-    130,
-    42
+    156,
+    50
    ],
    "jp": "しかし\nそれも歴史の常",
    "en": "But then, as is ever\nthe way of history,",
@@ -1337,10 +1337,10 @@
    "start": 712,
    "end": 745,
    "rect": [
-    99,
+    92,
     95,
-    112,
-    43
+    134,
+    52
    ],
    "jp": "内部腐敗から\n分裂にいたり",
    "en": "rot from within\ntore it apart,",
@@ -1433,10 +1433,10 @@
    "start": 20,
    "end": 64,
    "rect": [
-    108,
-    177,
-    99,
-    11
+    8,
+    168,
+    304,
+    28
    ],
    "jp": "ここがサマンガーン",
    "en": "This is Samangan, right here.",
@@ -1457,10 +1457,10 @@
    "start": 70,
    "end": 114,
    "rect": [
-    62,
-    171,
-    190,
-    24
+    8,
+    168,
+    304,
+    28
    ],
    "jp": "近くにトゥラーンが来ている\n周りの村々を荒らしているらしいが。",
    "en": "Turan's close by. Raiding\nthe villages, I hear.",
@@ -1481,10 +1481,10 @@
    "start": 115,
    "end": 159,
    "rect": [
-    80,
-    171,
-    149,
-    24
+    8,
+    168,
+    304,
+    28
    ],
    "jp": "俺はこの軍を仲間にしたい。\n味方は一人でもほしいからな。",
    "en": "I want 'em on my side.\nI need every ally I can get.",
@@ -1505,10 +1505,10 @@
    "start": 160,
    "end": 204,
    "rect": [
-    46,
-    171,
-    224,
-    24
+    8,
+    168,
+    304,
+    28
    ],
    "jp": "しかしやつらは人にしたがうことを知らぬ。\n力で屈するしかない。",
    "en": "But they won't follow anyone.\nI'll have to break 'em.",
@@ -1529,10 +1529,10 @@
    "start": 205,
    "end": 249,
    "rect": [
-    80,
-    171,
-    153,
-    24
+    8,
+    168,
+    304,
+    28
    ],
    "jp": "こいつらをまとめて統合する。\n問題はここだ。",
    "en": "I'll unify the whole lot.\nBut the problem's right here.",
@@ -1553,10 +1553,10 @@
    "start": 255,
    "end": 299,
    "rect": [
-    78,
-    171,
-    161,
-    24
+    8,
+    168,
+    304,
+    28
    ],
    "jp": "北方の凶暴な軍事国家\nタフムーラスが攻め込んでくる。",
    "en": "Tahmuras, the brutal war-state\nup north, is invading.",
@@ -1577,10 +1577,10 @@
    "start": 300,
    "end": 344,
    "rect": [
-    73,
-    170,
-    176,
-    25
+    8,
+    168,
+    304,
+    28
    ],
    "jp": "ひきいるは自らを賢聖王となのる\nジャムシードという男だ。",
    "en": "Led by a guy called Jamshid,\nself-styled Holy Sage-King.",
@@ -1601,10 +1601,10 @@
    "start": 345,
    "end": 389,
    "rect": [
-    19,
-    176,
-    281,
-    12
+    8,
+    168,
+    304,
+    28
    ],
    "jp": "正義の名の下に他国を攻めとっていく仕事熱心なやつ。",
    "en": "Grabs countries in justice's name.\nLoves his work.",
@@ -1625,10 +1625,10 @@
    "start": 390,
    "end": 434,
    "rect": [
-    95,
-    176,
-    130,
-    12
+    8,
+    168,
+    304,
+    28
    ],
    "jp": "俺と同じだ。ははははは",
    "en": "Same as me. Hahahahaha!",

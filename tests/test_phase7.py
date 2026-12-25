@@ -264,13 +264,12 @@ class TestPhase7(unittest.TestCase):
     def test_keyboard_space_del_cross_and_white_digits(self):
         # Cross jumps to OK (col 15 = 0x0F) instead of empty gap col 14
         self.assertEqual(struct.unpack_from("<I", self.new_exe, 0x800B1CC4 - BASE)[0], 0x3402000F)
-        # Row 11 cols 2..4 = Space (0x20), cols 6..7 = Del (0x08)
+        # Row 11 cols 2..4 = Space (0x20), col 6 = Del (0x08; col 7 is visual tail only, skipped by cursor)
         for col in (2, 3, 4):
             code = struct.unpack_from("<H", self.new_exe, 0x800135B4 - BASE + (11 * 20 + col) * 2)[0]
             self.assertEqual(code, 0x0020, f"row 11 col {col} should emit Space")
-        for col in (6, 7):
-            code = struct.unpack_from("<H", self.new_exe, 0x800135B4 - BASE + (11 * 20 + col) * 2)[0]
-            self.assertEqual(code, 0x0008, f"row 11 col {col} should emit Del")
+        self.assertEqual(struct.unpack_from("<H", self.new_exe, 0x800135B4 - BASE + (11 * 20 + 6) * 2)[0], 0x0008)
+        self.assertEqual(struct.unpack_from("<H", self.new_exe, 0x800135B4 - BASE + (11 * 20 + 7) * 2)[0], 0x0000)
         # Row 3 cols 0..9 ('0'..'9') draw from white VWF ASCII sheet (v=84, w>0)
         for col in range(10):
             u, pad, v, w = struct.unpack_from("<BBBB", self.new_exe, 0x800131F4 - BASE + (3 * 20 + col) * 4)

@@ -1,0 +1,3 @@
+# Strings waived from runtime DrawText textcover.py (with verified reason)
+# Format: id<TAB>reason
+save_title_000	PS1 console BIOS memory-card manager title written into save block header (verified in work/saves/base_ch1_en.mcd as "Ｆａｌｃａｔａ　Ｓａｖｅ"); never passed to DrawText.

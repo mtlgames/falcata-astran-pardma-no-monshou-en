@@ -198,7 +198,7 @@
    "box": "deal_mood",
    "encoding": "drawtext",
    "jp": "こうしょうする　かちはある。",
-   "en": "It's worth\nnegotiating.",
+   "en": "It is worth\na talk, I think.",
    "status": "done"
   },
   {
@@ -310,7 +310,7 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "ムリだと　　　　おもう。",
-   "en": "I think it's\nimpossible.",
+   "en": "I think it's\nno use trying.",
    "status": "done"
   },
   {
@@ -380,7 +380,7 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "ほか格　　　　　あたったほうが…",
-   "en": "We'd better try\nelsewhere...",
+   "en": "Better to try\nsomewhere else...",
    "status": "done"
   },
   {
@@ -478,7 +478,7 @@
    "box": "invite_mood",
    "encoding": "drawtext",
    "jp": "たぶん　　　　　くるかと…。",
-   "en": "I think they'll\ncome...",
+   "en": "I think they'll\njoin us...",
    "status": "done"
   },
   {
@@ -688,7 +688,7 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "やめてやるぜ！　ははは………。",
-   "en": "Fine, I quit!\nHahaha...",
+   "en": "Fine, I quit!\nHa ha ha...",
    "status": "done"
   },
   {
@@ -730,7 +730,7 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "それが…　　　　こたえなのか…？",
-   "en": "Is that... your\nanswer...?",
+   "en": "Is that really\nyour answer...?",
    "status": "done"
   },
   {
@@ -758,7 +758,7 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "もういちど　　　かんがえくれ！",
-   "en": "Please think\nit over again!",
+   "en": "Think it over\none more time!",
    "status": "done"
   },
   {
@@ -842,7 +842,7 @@
    "box": "farewell",
    "encoding": "drawtext",
    "jp": "かんがえなおしてください………。",
-   "en": "Please\nreconsider......",
+   "en": "Please, think\nit over......",
    "status": "done"
   },
   {
@@ -1332,7 +1332,7 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "なんとか　　　　つれてきます。",
-   "en": "I'll bring them\nsomehow.",
+   "en": "I'll bring them\nin somehow.",
    "status": "done"
   },
   {
@@ -1416,7 +1416,7 @@
    "box": "ally_mood",
    "encoding": "drawtext",
    "jp": "わたしにすべて　まかせてほしい。",
-   "en": "Leave it all to\nme, please.",
+   "en": "Leave it all\nto me.",
    "status": "done"
   },
   {
@@ -1570,7 +1570,7 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "かたじけない。　かんしゃいたす。",
-   "en": "Much obliged. My\nthanks to you.",
+   "en": "I am humbled.\nMy gratitude.",
    "status": "done"
   },
   {
@@ -1640,7 +1640,7 @@
    "box": "ally_talk",
    "encoding": "drawtext",
    "jp": "こころない　　　ごじんだ。",
-   "en": "What a heartless\nperson.",
+   "en": "What a cold,\nheartless soul.",
    "status": "done"
   },
   {
@@ -1850,7 +1850,7 @@
    "box": "recruit_offer",
    "encoding": "drawtext",
    "jp": "わたしがちからになってやろう。",
-   "en": "You may count\non my help.",
+   "en": "I'll grant you\nmy aid, then.",
    "status": "done"
   },
   {
@@ -2816,7 +2816,7 @@
    "box": "trade_talk",
    "encoding": "drawtext",
    "jp": "だすもの格　　　おしみなさるな。",
-   "en": "Don't hold back\nyour goods.",
+   "en": "Be not stingy\nwith your offer.",
    "status": "done"
   },
   {
@@ -2998,7 +2998,7 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "…そうおもうこともたまにあるな。",
-   "en": "...I do feel so,\nnow and then.",
+   "en": "...Sometimes I\nthink so too.",
    "status": "done"
   },
   {
@@ -3054,7 +3054,7 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "むだあしごくろうそれでは！",
-   "en": "All that way for\nnothing! Bye!",
+   "en": "Wasted your trip!\nGood day!",
    "status": "done"
   },
   {
@@ -3124,7 +3124,7 @@
    "box": "trick_talk",
    "encoding": "drawtext",
    "jp": "みやぶるとは…。たいしたやつだ！",
-   "en": "You saw through\nit! Impressive!",
+   "en": "Saw through it!\nHow sharp!",
    "status": "done"
   },
   {
@@ -3278,7 +3278,7 @@
    "box": "steal_mood",
    "encoding": "drawtext",
    "jp": "くみしやすい　　あいてだ…。",
-   "en": "They're easy\nto handle...",
+   "en": "They're an\neasy mark...",
    "status": "done"
   },
   {
@@ -3306,7 +3306,7 @@
    "box": "move_mood",
    "encoding": "drawtext",
    "jp": "あまり　　　　　じしんがないな。",
-   "en": "I'm not very\nconfident.",
+   "en": "I don't feel\nvery confident.",
    "status": "done"
   },
   {

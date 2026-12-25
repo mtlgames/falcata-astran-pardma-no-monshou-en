@@ -210,7 +210,7 @@
    "box": "attack_mood",
    "encoding": "drawtext",
    "jp": "ふりないくさは、さけたほうが…。",
-   "en": "Best avoid a\nlosing battle...",
+   "en": "Best avoid an\nuphill battle...",
    "status": "done"
   },
   {
@@ -252,7 +252,7 @@
    "box": "attack_mood",
    "encoding": "drawtext",
    "jp": "あきらかに　　　ふりだ。",
-   "en": "We're clearly\noutmatched.",
+   "en": "We're clearly\nno match here.",
    "status": "done"
   },
   {
@@ -308,7 +308,7 @@
    "box": "defend_mood",
    "encoding": "drawtext",
    "jp": "おいつめられた！　　むねん…。　　　　　ここでおわりか…。",
-   "en": "We're cornered! Alas...\nIs this the end...?",
+   "en": "We're cornered!\nCurse it...\nIs this the end...?",
    "status": "done"
   },
   {
@@ -490,7 +490,7 @@
    "box": "defend_mood",
    "encoding": "drawtext",
    "jp": "あとがない…　　　　なんとかして、　　　いきのびてやる！",
-   "en": "Our backs are to the\nwall... I'll survive\nthis somehow!",
+   "en": "Our backs are to the\nwall... We'll survive\nthis somehow!",
    "status": "done"
   },
   {
@@ -1064,7 +1064,7 @@
    "box": "duel_talk",
    "encoding": "drawtext",
    "jp": "ひとすじなわではいかぬあいてだ…",
-   "en": "This is no easy\nopponent...",
+   "en": "This is no\neasy opponent...",
    "status": "done"
   },
   {
@@ -1148,7 +1148,7 @@
    "box": "duel_talk",
    "encoding": "drawtext",
    "jp": "わが　なにかけてかってみせる！",
-   "en": "I'll win, on\nmy name!",
+   "en": "Upon my name,\nI will win!",
    "status": "done"
   },
   {
@@ -1218,7 +1218,7 @@
    "box": "duel_talk",
    "encoding": "drawtext",
    "jp": "わしが　　　　　まけるとは…　　",
-   "en": "Me, beaten?\nWell, I never...",
+   "en": "Beaten, after\nall my years...?",
    "status": "done"
   },
   {
@@ -1246,7 +1246,7 @@
    "box": "duel_talk",
    "encoding": "drawtext",
    "jp": "よいけいけん格　いたしました。　",
-   "en": "That was a good\nexperience.",
+   "en": "I have learned\nmuch from this.",
    "status": "done"
   },
   {
@@ -2170,7 +2170,7 @@
    "box": "battle_talk",
    "encoding": "drawtext",
    "jp": "しくじったか　　……。",
-   "en": "I've blundered...\n...",
+   "en": "Blew it, huh...",
    "status": "done"
   },
   {

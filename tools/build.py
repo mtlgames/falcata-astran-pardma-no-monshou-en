@@ -169,8 +169,12 @@ def build(out=OUT, overrides=None, identity=False, marker=False, qa=None):
     elif overrides is not None:
         patch_map = overrides
     else:
+        import boxes_check
         import patch as patch_mod
         patch_map = patch_mod.patch_all(ROOT / "work" / "build", marker=marker, qa_overrides=qa)
+        if not marker and not qa:
+            shutil.copy2(ROOT / "work" / "build" / "strings.tsv", out.parent / "strings.tsv")
+            boxes_check.export_text_tsv(out.parent / "text.tsv")
     pack_track1(layout, out, overrides=patch_map)
     cue = cue_text(ORIG_CUE.read_text(encoding="utf-8"), track1=out.name, audio_dir=_audio_dir_for(out.parent))
     out.with_suffix(".cue").write_text(cue, encoding="utf-8", newline="\n")

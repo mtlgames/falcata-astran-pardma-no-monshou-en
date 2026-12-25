@@ -65,6 +65,36 @@ class SaveEditorTests(unittest.TestCase):
         self.assertEqual(struct.unpack_from("<hh", p, co + 0x24), (77, 77))
         self.assertEqual(struct.unpack_from("<3h", p, co + 0x36), (0, 1, 2))
 
+    def test_ascii_mode_and_members(self):
+        base = make_dummy_card()
+
+        class Args:
+            chapter = 4
+            turn = 99
+            force = 0
+            ruby = 999
+            silver = 999
+            max_stats = True
+            all_items = False
+            items = "5,10,12"
+            members = "0,43,50,93,48,49"
+            char_name = ["0:WWWWWWWW"]
+            force_name = ["0:WWWWWWWW"]
+            char_hp = None
+            force_pos = None
+            ascii = True
+
+        edited = save.edit_save(base, Args())
+        blocks = save.find_save_blocks(edited)
+        p = save.read_payload(edited, blocks)
+        fo = save.FORCES_OFF
+        self.assertEqual(p[fo : fo + 16].rstrip(b"\x00"), b"WWWWWWWW")
+        self.assertEqual(struct.unpack_from("<h", p, fo + 0x1A)[0], 6)
+        self.assertEqual(struct.unpack_from("<6h", p, fo + 0x1E), (0, 43, 50, 93, 48, 49))
+        co = save.CHARS_OFF
+        self.assertEqual(p[co + 2 : co + 18].rstrip(b"\x00"), b"WWWWWWWW")
+        self.assertEqual(struct.unpack_from("<3h", p, co + 0x36), (5, 10, 12))
+
 
 if __name__ == "__main__":
     unittest.main()

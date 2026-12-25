@@ -73,14 +73,16 @@ def at_positions(parts):
 
 
 # The code lights up parts of these rows by cell number (or draws ok_yn as 2x3 cells), so their words keep the right cells.
-PLACED = {"title_main_00": [(18, "Continue")],
-          "title_main_01": [(18, "New Game")],
-          "title_opts1_00": [(0, "Save:"), (48, "On"), (75, "/"), (84, "Off")],
-          "title_opts1_02": [(0, "1"), (24, "2"), (48, "3"), (72, "4")],
-          "title_opts2_01": [(24, "Stereo")],
-          "title_opts2_02": [(24, "Mono")],
+PLACED = {"title_main_00": [(24, "Continue")],
+          "title_main_01": [(20, "New Game")],
+          "title_opts1_00": [(10, "Save:"), (54, "On"), (74, "/"), (84, "Off")],
+          "title_opts1_01": [(11, "How many players?")],
+          "title_opts1_02": [(16, "1"), (40, "2"), (64, "3"), (88, "4")],
+          "title_opts2_00": [(18, "Sound System")],
+          "title_opts2_01": [(36, "Stereo")],
+          "title_opts2_02": [(39, "Mono")],
           "confirm_02": [(60, "Yes"), (96, "No")],
-          "ok_yn_00": [(0, "OK?"), (39, "Y"), (51, "/"), (63, "N")]}
+          "ok_yn_00": [(8, "OK?"), (38, "Y"), (51, "/"), (62, "N")]}
 
 
 def keyboard():

@@ -129,7 +129,8 @@ def build_direct_exe_patches(orig_exe):
             elif r == 11 and 6 <= c <= 7:
                 u, v = del_cells[c - 6]
                 kbd_cells.extend(struct.pack("<HH", u, v))
-                kbd_out.extend(struct.pack("<H", 0x0008))
+                # Only col 6 is selectable (Del is 14px wide; col 7 holds only the right 2px of 'l')
+                kbd_out.extend(struct.pack("<H", 0x0008 if c == 6 else 0x0000))
             elif ch == " ":
                 kbd_cells.extend(struct.pack("<HH", 0, 0))
                 kbd_out.extend(struct.pack("<H", 0))
@@ -237,24 +238,24 @@ def build_labels_bin():
             (0x5C, "label_no", 1, 12, 0),
         ],
         "menu_system": [
-            (0x34, "label_menu_system_0", 5, 0, 0),
-            (0x98, "label_menu_system_1", 5, 0, 0),
+            (0x34, "label_menu_system_0", 5, 9, 0),
+            (0x98, "label_menu_system_1", 5, 7, 0),
         ],
         "menu_plot": [
-            (0x34, "label_menu_plot_0", 2, 0, 0),
+            (0x34, "label_menu_plot_0", 2, -6, 0),
             (0x5C, "label_menu_plot_1", 2, 0, 0),
-            (0x84, "label_menu_plot_2", 2, 0, 0),
-            (0xAC, "label_menu_plot_3", 2, 0, 0),
+            (0x84, "label_menu_plot_2", 2, 2, 0),
+            (0xAC, "label_menu_plot_3", 2, -2, 0),
         ],
         "menu_party": [
-            (0x34, "label_menu_party_0", 2, 0, 0),
-            (0x5C, "label_menu_party_1", 2, 0, 0),
-            (0x84, "label_menu_party_2", 2, 0, 0),
-            (0xAC, "label_menu_party_3", 2, 0, 0),
+            (0x34, "label_menu_party_0", 2, -1, 0),
+            (0x5C, "label_menu_party_1", 2, -9, 0),
+            (0x84, "label_menu_party_2", 2, -9, 0),
+            (0xAC, "label_menu_party_3", 2, -4, 0),
         ],
         "menu_talk": [
-            (0x34, "label_menu_talk_0", 2, 0, 0),
-            (0x5C, "label_menu_talk_1", 2, 0, 0),
+            (0x34, "label_menu_talk_0", 2, -1, 0),
+            (0x5C, "label_menu_talk_1", 2, -1, 0),
         ],
         "choice_visit": [
             (0xE8, "label_choice_recruit", 3, 0, 0),
@@ -287,7 +288,7 @@ def build_labels_bin():
         ],
         "status_panel": [
             (0x100, "label_stat_action", 2, 0, 0),
-            (0x128, "label_stat_loyalty", 2, -8, 0),
+            (0x128, "label_stat_loyalty", 2, -7, 0),
             (0x150, "label_stat_name", 2, 0, 0),
             (0x178, "label_stat_class", 2, 0, 0),
             (0x1A0, "label_stat_hp", 2, 0, 0),
@@ -404,7 +405,7 @@ def build_sentences_bin():
         struct.pack_into("<H", buf, i * 2, len(buf))
         buf.extend(s.encode("ascii") + b"\x00")
 
-    assert len(buf) <= 1312, f"sentences_data.bin {len(buf)}B > 1312B"
+    assert len(buf) <= 1224, f"sentences_data.bin {len(buf)}B > 1224B"
     return bytes(buf)
 
 

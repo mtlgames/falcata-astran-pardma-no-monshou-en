@@ -348,11 +348,11 @@ L.on_frame(function(n)
           L.press("circle", 2); L.press("-", 50)
         elseif cfg.sub == "banquet" then
           L.press("circle", 2); L.press("-", 50)
-        elseif cfg.sub == "treasure" or cfg.sub == "char_status" or cfg.sub == "dismiss" then
+        elseif cfg.sub == "treasure" then
           L.press("circle", 2); L.press("-", 60)
-          if cfg.sub == "char_status" or cfg.sub == "dismiss" then
-            L.press("circle", 2); L.press("-", 60)
-          end
+        elseif cfg.sub == "char_status" or cfg.sub == "dismiss" then
+          L.press("circle", 2); L.press("-", 60)
+          L.press("circle", 2); L.press("-", 60)
         end
       end
       if dt == 95 then
@@ -374,6 +374,8 @@ L.on_frame(function(n)
         w16(ADDR_SP_STATE, 0)
         w16(ADDR_SP_STATE + 2, cfg.sp_id)
         w32(ADDR_SP_STATE + 0x2C, 1)
+        -- Clear stale item-name overlay pointer (slot 7) when forcing Old Man over a random event
+        if cfg.sp_id == 0 then w32(ADDR_SP_STATE + 0x70, 0x800F90D7) end
       elseif sub == 1 and cfg.yes and dt == 60 then
         sub = 2
         L.press("up", 6); L.press("-", 20); L.press("circle", 6); L.press("-", 90)

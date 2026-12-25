@@ -102,22 +102,8 @@ HookKbdCheckDup:
 @@kcd_done:
     j       0x800B29F4
     nop
-
-; HookNoticeHeight: $v0 = notice case, $t1 = 9 on entry -> set $t1 = 18 for case == 2 or 10 <= case <= 22
-HookNoticeHeight:
-    ori     $at, $zero, 2
-    beq     $v0, $at, @@nh_two
-    addiu   $at, $v0, -10
-    sltiu   $at, $at, 13
-    beqz    $at, @@nh_ret
-    nop
-@@nh_two:
-    ori     $t1, $zero, 18
-@@nh_ret:
-    j       0x8002E998
-    nop
-.if org() > 0x800A9CC0
-    .error "SentencesData + HookKbdCheckDup + HookNoticeHeight overflowed 0x800A9CC0"
+.if org() > 0x800A9CA4
+    .error "SentencesData + HookKbdCheckDup overflowed 0x800A9CA4"
 .endif
 
 .org 0x80016138
@@ -138,6 +124,29 @@ MoviesHdr:
     nop                             ; title_opts2: 12*col + 0x6C
 .org 0x800A4AD8
     ori     $v1, $zero, 0x59        ; confirm: 12*col + 0x59
+
+; title_opts1 row 2 ("1 2 3 4"): shift highlight cells 0,2,4,6 -> 1,3,5,7 (centered in 9-cell box)
+.org 0x800A26F8
+    sh      $v0, 0x9A($a0)
+.org 0x800A270C
+    sh      $v0, 0x9E($a0)
+.org 0x800A2720
+    sh      $v0, 0xA2($a0)
+.org 0x800A2734
+    sh      $v0, 0xA6($a0)
+
+; music_list KanjiFntOpen: align x=32 (0x20), w=256 (0x100) to sky panel (32..287)
+.org 0x8001833C
+    ori     $a0, $zero, 0x20
+.org 0x80018344
+    ori     $a2, $zero, 0x100
+; music_list KanjiFntPrint: center each title inside sky panel via HookMusicPrint (keeps 80018CB4 + $v0 for cover_hook.lua)
+.org 0x80018CB4
+    jal     HookMusicPrint
+
+; battle banner enemy force x: 184 (0xB8) -> 190 (0xBE) to clear DEF icon
+.org 0x8010CDC2
+    .dh     190
 
 ; event_items name slots (tbl/name_slots.json): force [0,0], item [38,1]
 .org 0x8002D3FC
@@ -384,10 +393,11 @@ HookNamePromptDraw:
     j       DrawSentenceXY
     ori     $t0, $zero, 0x7F
 
-; HookNameCursorX($t0 = name_entry state): returns VWF x = 0xA0 + sum widths[0..cursor-1] in $v0
+; HookNameCursorX($t0 = name_entry state): returns VWF x = 0x99 + sum widths[0..cursor-1] in $v0
+; (0xA0 - 7 so the 16px arrow's center tip at +8px aligns dead-center over the active VWF char)
 HookNameCursorX:
     lh      $v1, 0x1C($t0)          ; cursor index
-    ori     $v0, $zero, 0xA0
+    ori     $v0, $zero, 0x99
     blez    $v1, @@ncx_done
     addiu   $a0, $t0, 0x5C          ; buf ptr
     lui     $a1, hi(VwfWidths)
@@ -411,6 +421,20 @@ HookNameCursorX:
     addiu   $a0, $a0, 1
 @@ncx_done:
     jr      $ra
+    nop
+
+; HookNoticeHeight: $v0 = notice case, $t1 = 9 on entry -> set $t1 = 18 for case == 2 or 10 <= case <= 22
+HookNoticeHeight:
+    ori     $at, $zero, 2
+    beq     $v0, $at, @@nh_two
+    addiu   $at, $v0, -10
+    sltiu   $at, $at, 13
+    beqz    $at, @@nh_ret
+    nop
+@@nh_two:
+    ori     $t1, $zero, 18
+@@nh_ret:
+    j       0x8002E998
     nop
 
 .if org() > 0x80047B48
@@ -562,10 +586,11 @@ HookKbdCellSize:
 
 .org 0x8003CE3C
     ; $v1 = stat (0..2), $a1 = prims base; SPRT at 0x324($a1), clear 0x338($a1)
+    ; 0x8003CE38 is `lh $v1, 0xa8($v0)` -> fill its load-delay slot before reading $v1.
+    lui     $at, hi(LabelsData + 0x74)
     sltiu   $v0, $v1, 3
     beqz    $v0, 0x8003CEB8
     sll     $v0, $v1, 2
-    lui     $at, hi(LabelsData + 0x74)
     addiu   $at, $at, lo(LabelsData + 0x74)
     addu    $at, $at, $v0
     lbu     $v0, 0($at)
@@ -598,6 +623,7 @@ HookKbdCellSize:
 
 .org 0x8003F49C
     ; $v0 = owned (0=No, !=0=Yes), SPRT at 0x2D4($a1), clear 0x2E8($a1)
+    ; Exactly 14 instructions (0x8003F49C..0x8003F4D0), falling through to 0x8003F4D4.
     sltu    $v0, $zero, $v0
     sll     $v0, $v0, 2
     lui     $at, hi(LabelsData + 0x80)
@@ -611,17 +637,18 @@ HookKbdCellSize:
     sh      $a0, 0x2E4($a1)
     ori     $v0, $zero, 12
     sh      $v0, 0x2E6($a1)
-    sh      $zero, 0x2F8($a1)
-    sh      $zero, 0x2FA($a1)
-    j       0x8003F4D4
-    nop
+    sw      $zero, 0x2F8($a1)
+.if org() > 0x8003F4D4
+    .error "item_panel2 Yes/No patch overflowed 0x8003F4D4"
+.endif
 
 .org 0x8003F51C
     ; $v1 = stat (0..2), SPRT at 0x374($a1), clear 0x388($a1)
+    ; 0x8003F518 is `lh $v1, 0xa8($v0)` -> fill its load-delay slot before reading $v1.
+    lui     $at, hi(LabelsData + 0x74)
     sltiu   $v0, $v1, 3
     beqz    $v0, 0x8003F598
     sll     $v0, $v1, 2
-    lui     $at, hi(LabelsData + 0x74)
     addiu   $at, $at, lo(LabelsData + 0x74)
     addu    $at, $at, $v0
     lbu     $v0, 0($at)
@@ -812,6 +839,7 @@ HookMcErrYN:
 .endif
 
 ; 4p. trade_ask + trade_yn (80062EE4..80062F6C, base $s0, non-leaf) & OT at 80067E64
+; Vacated tail 80062F0C..80062F6C (96B) holds HookMusicPrint (centers music_titles in sky frame 32..287).
 .org 0x80062EE4
     move    $a0, $s0
     jal     ApplyLabels
@@ -823,6 +851,33 @@ HookMcErrYN:
     ori     $a3, $zero, 7
     j       0x80062F6C
     nop
+
+HookMusicPrint:
+    ori     $t1, $zero, 0x20
+@@hmp_skip:
+    lbu     $t0, 0($a0)
+    nop
+    beq     $t0, $t1, @@hmp_skip
+    addiu   $a0, $a0, 1
+    addiu   $a0, $a0, -1
+    move    $t2, $a0
+@@hmp_len:
+    lbu     $t0, 0($t2)
+    nop
+    bnez    $t0, @@hmp_len
+    addiu   $t2, $t2, 1
+    subu    $t2, $t2, $a0
+    addiu   $t2, $t2, -1
+    sll     $t2, $t2, 3
+    ori     $t0, $zero, 160
+    subu    $t0, $t0, $t2
+    lui     $at, 0x8016
+    sh      $t0, 0x081C($at)
+    j       0x800B7568
+    nop
+.if org() > 0x80062F6C
+    .error "trade_ask + HookMusicPrint overflowed 0x80062F6C"
+.endif
 .org 0x80067E64
     jal     HookCatAndAdd54
 
@@ -863,6 +918,7 @@ HookMcErrYN:
     nop
 
 ; 4s. recruit_ask + recruit_yn (80075BF8..80075C8C, base $s0, non-leaf) & OT at 80077C44
+; Vacated tail 80075C20..80075C8C (108B) holds HookDrawTextPad (centers help_cancel/ok and YES/NO).
 .org 0x80075BF8
     move    $a0, $s0
     jal     ApplyLabels
@@ -874,6 +930,30 @@ HookMcErrYN:
     ori     $a3, $zero, 8
     j       0x80075C8C
     nop
+
+; HookDrawTextPad: called from DrawTextString with $s1 = str_ptr, $s4 = x. Adjusts $s4 for centered UI boxes.
+HookDrawTextPad:
+    lui     $t0, 0x800D
+    addiu   $t0, $t0, -0x44C4       ; 0x800CBB3C (help_cancel_a / help_ok_a / help_ok_b)
+    subu    $t0, $s1, $t0
+    sltiu   $t0, $t0, 0x70
+    bnez    $t0, @@hdtp_ret
+    addiu   $t1, $s4, 12
+    lui     $t0, 0x8010
+    addiu   $t0, $t0, -0x6F28       ; 0x800F90D8 (yes_no_000 "  YES")
+    beq     $s1, $t0, @@hdtp_ret
+    addiu   $t1, $s4, 2
+    addiu   $t0, $t0, 0x16          ; 0x800F90EE (yes_no_001 "   NO")
+    beq     $s1, $t0, @@hdtp_ret
+    addiu   $t1, $s4, -3
+    jr      $ra
+    nop
+@@hdtp_ret:
+    jr      $ra
+    move    $s4, $t1
+.if org() > 0x80075C8C
+    .error "recruit_ask + HookDrawTextPad overflowed 0x80075C8C"
+.endif
 .org 0x80077C44
     jal     HookCatAndAdd54
 
@@ -1222,7 +1302,7 @@ HookKbdTypeChar:
     addu    $at, $t4, $t2
     sb      $t3, 0($at)
     sb      $zero, 15($t4)
-    slti    $v0, $t2, 11
+    slti    $v0, $t2, 8
     beqz    $v0, @@ktc_ret
     addiu   $t2, $t2, 1
     sh      $t2, 0x1C($a0)
@@ -1252,12 +1332,14 @@ HookKbdTypeChar:
     j       0x80020E84
     nop
 
-; 5c. fallen (8002D12C & OT 80020F88)
+; 5c. fallen (8002D12C & OT 80020F88) + center force name at 8002D22C
 .org 0x8002D12C
     addiu   $sp, $sp, -0x18
     sw      $ra, 0x10($sp)
     sw      $s0, 0x14($sp)
     move    $s0, $a1
+    ori     $v0, $zero, 130         ; center "has fallen..." under fallen figure (x=130)
+    sh      $v0, 0x94($s0)
     addiu   $a0, $s0, 0x8C
     ori     $a1, $zero, 54
     ori     $a2, $zero, SID_FALLEN
@@ -1268,6 +1350,9 @@ HookKbdTypeChar:
     lw      $s0, 0x14($sp)
     j       0x8002D190
     addiu   $sp, $sp, 0x18
+
+.org 0x8002D22C
+    addiu   $a1, $a1, 2             ; center force name ("Shaclaw") at x=130 under fallen figure
 
 .org 0x80020F88
     addiu   $a0, $s3, 0x70
@@ -1458,7 +1543,7 @@ MovieDrawTile:
     sw      $ra, 0x08($sp)
     lui     $a0, 0x8001
     addiu   $a0, $a0, 0x37CC        ; "That name can't be used!!"
-    ori     $a1, $zero, 0x4C        ; x = 76
+    ori     $a1, $zero, 0x5B        ; x = 91 (centered in popup box around x=160)
     jal     HookNamePromptDraw
     ori     $a2, $zero, 0x72        ; y = 114
     lw      $ra, 0x08($sp)
@@ -1543,11 +1628,11 @@ HookKbdDel:
     .error "HookKbdDel overflowed into 0x800B1C98"
 .endif
 
-; Max cursor 7 -> 11 for Next button (800B1CA4) and R1 (800B1D24)
+; Max cursor 7 -> 8 (9 chars, max 63px even for 'W's so names never overflow 64px party box)
 .org 0x800B1CA4
-    slti    $v0, $v0, 11
+    slti    $v0, $v0, 8
 .org 0x800B1D24
-    slti    $v0, $v0, 11
+    slti    $v0, $v0, 8
 
 ; 6c. Cursor skips empty keys on Left/Right/Down/Up (hook at 800B18D0) + DrawSentenceAtSprt in vacated 800B18E0..800B19B0
 .org 0x800B18D0
@@ -1576,6 +1661,15 @@ DrawSentenceAtSprt:
     sw      $t0,   0x18($sp)
     lh      $v0,   0x08($a0)
     lh      $v1,   0x0A($a0)
+    ori     $t1,   $zero, SID_GOODBYE_0
+    beq     $a2,   $t1, @@dsa_x
+    ori     $t2,   $zero, 105
+    ori     $t1,   $zero, SID_GOODBYE_1
+    bne     $a2,   $t1, @@dsa_xok
+    ori     $t2,   $zero, 96
+@@dsa_x:
+    move    $v0,   $t2
+@@dsa_xok:
     sw      $v0,   0x1C($sp)
     sw      $v1,   0x20($sp)
     ori     $v0, $zero, 30

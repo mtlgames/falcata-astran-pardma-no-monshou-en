@@ -235,6 +235,7 @@ DrawTextString:
 
     lw      $s1, 0x08($s0)        ; str ptr
     lw      $s4, 0x0C($s0)        ; x
+    jal     HookDrawTextPad       ; center help_cancel/ok (+12px) and YES (+2px) / NO (-3px)
     lw      $s3, 0x10($s0)        ; y
     move    $s2, $zero            ; sprt count
     move    $s5, $zero            ; row
