@@ -1,0 +1,59 @@
+name	addr	stride	count	bytes	grid	ref	notes
+music_titles	800100a8	28	28	36	18x1	80018244	post-ending music list; BIOS kanji font (KanjiFntPrint), not FONT.TIM
+member_label	800cbaa0	9	2	8	4x1	80040f98	メンバー / リーダー
+class_names	800cbab4	11	8	16	8x1	8004108c	tribes 0-5, then モンク and プリースト
+help_cancel_a	800cbb3c	14	2	16	8x1	800461d8	とりけし / よばない
+help_ok_a	800cbb64	11	2	16	8x1	800466b4	けってい / とりけし
+help_ok_b	800cbb88	11	2	16	8x1	80046994	けってい / たすけにいかない
+help_refuse	800cbbac	20	1	32	16x1	800469a8	えんぐんいらいをことわります。
+setup_classes	800dd888	11	3	16	8x1	-	party setup screen
+setup_buttons	800dd8bc	13	2	18	9x1	-	party setup screen
+setup_players	800dd8e4	d	5	12	6x1	-	party setup screen; ends with しゅうりょう
+save_title	800df458	1c	1	28	14x1	-	memory-card title, shown by the console BIOS
+char_names	800df982	44	243	16	8x1	-	field +2 of the 0x44-byte character records at 800df980; copied into the save
+force_names	800e3a0c	4c	70	16	8x1	-	0x4c-byte force records, 100 slots, 70 used; copied into the save
+type_names	800e57be	2a	16	16	8x1	8007c758	field +2 of the 0x2a-byte bandit records
+item_names	800e5b04	1a	15	12	6x1	8001d908	0x1a-byte item records
+advice	800eee2e	50	34	60	10x3	8001d6fc	0x50-byte records; names written into the blank cells by code
+story_lines	800efdbc	3e	80	60	10x3	8002da1c	speech during map events
+event_items	800f111c	3e	15	60	10x3	8002d50c	item found / reward
+event_notes	800f14c0	22	29	32	8x2	8002e708	-
+deal_mood	800f18bc	22	20	32	8x2	8005a8ec	-
+invite_mood	800f1b64	22	20	32	8x2	8005a7f4	-
+farewell	800f1e0c	22	20	32	8x2	800321e4	-
+leader_offer	800f20b4	22	20	32	8x2	80033098	-
+attack_mood	800f235c	22	20	32	8x2	80056094	-
+defend_mood	800f2604	3e	36	60	10x3	80057254	-
+ally_mood	800f2ebc	22	20	32	8x2	80055c18	-
+ally_talk	800f3164	22	20	32	8x2	8003a7a8	-
+ally_answer	800f340c	22	6	32	8x2	8003a848	-
+recruit_offer	800f34d8	22	5	32	8x2	8003401c	-
+captive	800f3584	22	32	32	8x2	800393f4	-
+captive_mood	800f39c4	22	6	32	8x2	8003407c	-
+item_gain	800f3a90	3e	3	60	10x3	80085b70	item name written into the blank cells
+item_loss	800f3b4a	3e	6	60	10x3	80085668	item name written into the blank cells
+invite_talk	800f3cc0	22	15	32	8x2	80061284	-
+trade_talk	800f3ec0	22	24	32	8x2	80067b34	item name written into the blank cells
+search_talk	800f41f0	22	61	32	8x2	80074f14	several more bases inside, see xrefs
+trick_talk	800f4a0c	22	15	32	8x2	800721e8	-
+trick_mood	800f4c0c	22	5	32	8x2	8006a3ec	-
+steal_mood	800f4cb8	22	5	32	8x2	8006a470	-
+move_mood	800f4d64	22	5	32	8x2	8006a4f4	-
+duel_mood	800f4e10	22	5	32	8x2	8006a57c	-
+personality	800f4ebc	2a	9	40	10x2	800411d8	record 5 holds two ASCII spaces
+duel_talk	800f5038	21	30	32	8x2	800ac4ac	-
+tactic_full	800f5418	3d	5	60	10x3	8009be6c	battle advice: full power
+tactic_charge	800f554c	3d	5	60	10x3	8009bf84	battle advice: charge
+tactic_counter	800f5680	3d	5	60	10x3	8009be94	battle advice: counter
+tactic_rest	800f57b4	3d	5	60	10x3	8009bebc	battle advice: recover
+tactic_retreat	800f58e8	3d	5	60	10x3	8009bee4	battle advice: retreat
+tactic_reinf	800f5a1c	3d	5	60	10x3	8009bf0c	battle advice: enemy reinforcements
+tactic_morale_dn	800f5b50	3d	5	60	10x3	8009bf34	battle advice: break morale
+tactic_morale_up	800f5c84	3d	5	60	10x3	8009bf5c	battle advice: raise morale
+battle_talk	800f5db8	21	24	32	8x2	800a01e8	-
+battle_timeout	800f60d0	3d	3	60	10x3	8009f120	-
+oldman_tips	800f6188	3d	22	60	10x3	800af030	-
+informant	800f66c8	3d	21	60	10x3	800aeea0	every line is addressed on its own
+informant_deals	800f6bcc	3d	13	60	10x3	800af524	every line is addressed on its own
+money_labels	800f90ac	16	4	16	8x1	800aea0c	price, money held, YES, NO
+name_entry	800f9100	10	1	16	8x1	800b172c	blank name

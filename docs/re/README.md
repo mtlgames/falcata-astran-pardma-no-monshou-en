@@ -12,4 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [text.md](text.md) | EXE strings: encoding, `DrawText`, table list (`tbl/text_tables.tsv`), free space | verified; free RAM is a candidate |
+| [messages.md](messages.md) | Story messages: `MESSn` pictures, paging, file and speaker tables | verified |
+| [graphics.md](graphics.md) | Survey of Japanese in TIMs, label cells and movies | verified; battle, trade, save and ending screens not toured |
+| [engine.md](engine.md) | Main loop, chapter variable, file records, leftovers useful for the debug tool | verified by reading; warps untested |

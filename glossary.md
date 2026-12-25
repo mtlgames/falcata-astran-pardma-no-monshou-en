@@ -13,6 +13,14 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.
 - <voice notes per character, or point to docs/style-reference.md>
 
+## Name sources (recon notes, spellings still to be fixed before phase 6)
+- Title as catalogued: "Falcata: Astran Pardma no Monshou" (ファルカタ on the logo is "Falcata"). パードマ is the red lotus
+  crest (紅蓮華の紋章), so probably Sanskrit *padma*.
+- Most people come from the Shahnameh and the Avesta (ロスタム Rostam, ザッハーク Zahhak, ジャムシード Jamshid, カーヴェ Kaveh,
+  アフラースィヤフ Afrasiab, サマンガーン Samangan): use the usual English forms.
+- ミクトラン / ミクトランテクトリ are the Aztec Mictlan / Mictlantecuhtli; アストラン is probably Aztlan, but the catalogued
+  title spells it Astran.
+
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
