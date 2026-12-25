@@ -14,7 +14,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Paths
 - Original disc: `rom/` (.cue + 12 .bin; gitignored; SHA-1s in `rom.sha1`, checked by `tools/check_rom.py`). Track 01 is data, 02-12 are CD audio. Unpacked files: `work/disc/tree` (`dumpsxiso -x tree -s layout.xml` run in `work/disc`).
-- Emulator: this repo's own PCSX-Redux in `tools/pcsx/` (release qa-2, `https://github.com/mtlgames/pcsx-redux/releases/download/qa-2/pcsx-redux-qa-70bd9f85-win64.zip`; gitignored), BIOS `tools/bios/scph5500.bin`. Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
+- Emulator: this repo's own copy in `tools/pcsx/` (PCSX-Redux QA fork, latest release, installed one in `tools/pcsx/SOURCE.txt`, https://github.com/mtlgames/pcsx-redux/releases; gitignored), BIOS `tools/bios/scph5500.bin`. Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
 - Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
