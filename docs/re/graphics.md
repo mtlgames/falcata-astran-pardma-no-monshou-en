@@ -20,25 +20,25 @@ old man, informant, name entry, duel, all-items event, suspend/FIN, game over, E
 `ETC/OVER.TIM` (GAME OVER), `IVENT/IVN4.TIM` (FIN), `ETC/ICON.TIM` (DEF, OFE, VS, HP) and `FACE/KAO3.TIM` (NO EQUIP) are
 already Latin. No other TIM has text.
 
-### Cell lists - verified (decoded with `python -X utf8 tools/debug/celllists.py`; title menu seen on screen)
+### Cell lists - verified (`tbl/cell_lists.tsv`, roundtrip in `tests/test_extract.py`)
 
-| Address | Text |
-|---|---|
-| 80012654 | 作戦を決めてください / フルパワー / とつげき / カウンター / かいふく / 退却 |
-| 80012718 | OK？ Y／N |
-| 800129B8 | 続きから始める / 最初から始める / セーブ　オン／オフ / 何人で遊びますか？ / 1 2 3 4人 / サウンドシステム / ステレオ / モノラル |
-| 80012AE8 | 決定？ / すべてよろしいですか？ / はい・いいえ |
-| 80012D00-80013040 | memory-card messages: insert a card, card full, file exists, can't load, format it?, yes / no |
-| 80013144 | name-entry keyboard (kana) — `(u16 u, u16 v)` display grid; `800135B4` holds the matching little-endian `u16` Shift-JIS output table |
-| 80013794 | `(u8 u, u8 v)` 42-cell list (missed by `u16`-only scan): `名前を入れて！` (14) / `どの名前を書き換えますか？` (14) / `この名前はつかえません！！` (14) |
+| Address | Format | Text |
+|---|---|---|
+| 80012654 | `u16` (1x10) | 作戦を決めてください |
+| 8001267C | `u16` (5x5) | フルパワー / とつげき / カウンター / かいふく / 退却 |
+| 80012720 | `u16` (1x6) | OK？Y／N |
+| 800129B8 | `u16` (2x7) | 続きから始める / 最初から始める |
+| 800129F0 | `u16` (3x9) | セーブ　オン／オフ / 何人で遊びますか？ / 1　2　3　4人 |
+| 80012A5C | `u16` (3x8) | サウンドシステム / ステレオ / モノラル |
+| 80012AE8 | `u16` (3x11) | 決定？ / すべてよろしいですか？ / はい・いいえ |
+| 80012D0C / 80012EC0 / 80012FB8 | `u16 xoff` + 15 `(u16 u, u16 v)` (stride `0x3E`: 7 + 4 + 2 entries) | memory-card messages (`xoff = trailing_blanks * 6` centering offset): 壊れています, 入れてください, 新しいメモリーカードです, いっぱいです, ファイルがありません, ファイルがあります, ロード中です / セーブできません, ロードできません, 上書きしてもよろしいですか, フォーマットしてよろしいですか / 容量は4です, はい　いいえ |
+| 800131F4 | `u16` (240 cells) | name-entry keyboard (kana + A-Z + 4 footer buttons at `80013588`: 進む / 戻る / 決定 / 取消); `800135B4` holds the matching little-endian `u16` Shift-JIS output table |
+| 80013794 | `u8` (3x14) | `名前を入れて！` / `どの名前を書き換えますか？` / `この名前はつかえません！！` |
 
 Note: `tbl/font_cells.txt` row 15 col 19 (`u=228, v=168`) was corrected from `人` to `入` after touring `title_load_err`
 and `name_entry` (`メモリーカードを入れてください`, `名前を入れて！`). No new TIM graphics with Japanese were found
 across the 39 toured screens: all untoured UI strings above draw from `ETC/FONT.TIM` cells (or BIOS kanji on `music_list`).
 In `advice` strings (`8001D8B4`-`8001D910`), inserted names are drawn by a second `DrawText` call over the blank cells.
-
-The decoder misreads some `80012D00`-`80013040` entries (junk between strings): those lists mix in another record type or
-characters built from two cells. Trace the reader before extracting them.
 
 ## Movies - verified (decoded with ffmpeg)
 

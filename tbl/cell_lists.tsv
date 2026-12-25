@@ -1,0 +1,13 @@
+name	addr	fmt	stride	count	cells	ref	notes
+tactics_prompt	80012654	u16	28	1	10	8009afc8	battle tactics prompt
+tactics_opts	8001267c	u16	14	5	5	8009b084	battle tactics options (full power, charge, counter, recover, retreat)
+ok_yn	80012720	u16	18	1	6	8009b5e8	battle confirm prompt (OK? Y/N)
+title_main	800129b8	u16	1c	2	7	800a1bbc	title menu: continue / new game
+title_opts1	800129f0	u16	24	3	9	800a1d68	options: save on/off, how many players, 1 2 3 4 players
+title_opts2	80012a5c	u16	20	3	8	800a1f24	options: sound system, stereo, mono
+confirm	80012ae8	u16	2c	3	11	800a49b0	confirm prompt: confirm?, is everything ok?, yes/no
+mc_err_1	80012d0c	xoff_u16	3e	7	15	800a97a0	memory-card messages (u16 centering xoff + 15 cells)
+mc_err_2	80012ec0	xoff_u16	3e	4	15	800a9938	memory-card save/load/overwrite/format prompts
+mc_err_3	80012fb8	xoff_u16	3e	2	15	800a9ae8	memory-card capacity + yes/no
+name_kbd_buttons	80013588	u16	c	4	2	800b112c	name-entry keyboard footer buttons (next, back, ok, cancel); separated by 1 blank cell
+name_entry_prompts	80013794	u8	1c	3	14	800b1e40	name-entry prompts (u8 u, u8 v pairs)

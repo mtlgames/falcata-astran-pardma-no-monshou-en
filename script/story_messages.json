@@ -1,0 +1,5327 @@
+{
+ "source": "MESS0..MESS5/*.TIM",
+ "format": "mess_tim",
+ "tim_count": 52,
+ "tims": [
+  {
+   "tim": "MESS0/ME001.TIM",
+   "chapter": 0,
+   "event": 1,
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "6cf4bf319bfa2b494b9840a11cbd4e87a03387d0",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS0/ME002.TIM",
+   "chapter": 0,
+   "event": 2,
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "6cf4bf319bfa2b494b9840a11cbd4e87a03387d0",
+   "duplicate_of": "MESS0/ME001.TIM",
+   "leftover": false
+  },
+  {
+   "tim": "MESS1/ME101.TIM",
+   "chapter": 1,
+   "event": 1,
+   "file_idx": 57,
+   "file_table_addr": "80012B90",
+   "speaker_table_addr": "800DD9AA",
+   "speakers": [
+    27,
+    27,
+    27,
+    -99
+   ],
+   "flag": 1,
+   "active_pages": 3,
+   "page_ink": [
+    4351,
+    4036,
+    4844,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "37d02bcd0071ddfe77b7d7f56039191a5d9c3d97",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS1/ME102.TIM",
+   "chapter": 1,
+   "event": 2,
+   "file_idx": 58,
+   "file_table_addr": "80012B94",
+   "speaker_table_addr": "800DD9B4",
+   "speakers": [
+    27,
+    -99,
+    -99,
+    -99
+   ],
+   "flag": 2,
+   "active_pages": 1,
+   "page_ink": [
+    3555,
+    0,
+    0,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "bdd87e686b9c71717525bf18bcc33b7772e40bbf",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS1/ME103.TIM",
+   "chapter": 1,
+   "event": 3,
+   "file_idx": 59,
+   "file_table_addr": "80012B98",
+   "speaker_table_addr": "800DD9BE",
+   "speakers": [
+    27,
+    27,
+    -99,
+    -99
+   ],
+   "flag": 1,
+   "active_pages": 2,
+   "page_ink": [
+    2849,
+    1705,
+    0,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "f4c038c147d420492833e2ddc3d7442c865c2954",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS1/ME104.TIM",
+   "chapter": 1,
+   "event": 4,
+   "file_idx": 60,
+   "file_table_addr": "80012B9C",
+   "speaker_table_addr": "800DD9C8",
+   "speakers": [
+    79,
+    -99,
+    -99,
+    -99
+   ],
+   "flag": 1,
+   "active_pages": 1,
+   "page_ink": [
+    1099,
+    0,
+    0,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "a15b35260c7a71aaad36a5dac0edf1486e426453",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS1/ME105.TIM",
+   "chapter": 1,
+   "event": 5,
+   "file_idx": 61,
+   "file_table_addr": "80012BA0",
+   "speaker_table_addr": "800DD9D2",
+   "speakers": [
+    27,
+    -99,
+    -99,
+    -99
+   ],
+   "flag": 2,
+   "active_pages": 1,
+   "page_ink": [
+    4124,
+    0,
+    0,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "351a8ddb28094b373fe700168f9b2b0b801c4c08",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS1/ME106.TIM",
+   "chapter": 1,
+   "event": 6,
+   "file_idx": 62,
+   "file_table_addr": "80012BA4",
+   "speaker_table_addr": "800DD9DC",
+   "speakers": [
+    72,
+    27,
+    -99,
+    -99
+   ],
+   "flag": 1,
+   "active_pages": 2,
+   "page_ink": [
+    1737,
+    1843,
+    0,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "2e2775ce454885bb2a44ea249e37276ffe5d273c",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS1/ME107.TIM",
+   "chapter": 1,
+   "event": 7,
+   "file_idx": 63,
+   "file_table_addr": "80012BA8",
+   "speaker_table_addr": "800DD9E6",
+   "speakers": [
+    27,
+    -99,
+    -99,
+    -99
+   ],
+   "flag": 1,
+   "active_pages": 1,
+   "page_ink": [
+    5263,
+    0,
+    0,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "670c2f54198bb168c85ade9344bb556e583e23e0",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS1/ME108.TIM",
+   "chapter": 1,
+   "event": 8,
+   "file_idx": 64,
+   "file_table_addr": "80012BAC",
+   "speaker_table_addr": "800DD9F0",
+   "speakers": [
+    27,
+    -99,
+    -99,
+    -99
+   ],
+   "flag": 3,
+   "active_pages": 1,
+   "page_ink": [
+    2906,
+    0,
+    0,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "7f8d4194710248feff00dc325795a86df4745896",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS1/ME109.TIM",
+   "chapter": 1,
+   "event": 9,
+   "file_idx": 65,
+   "file_table_addr": "80012BB0",
+   "speaker_table_addr": "800DD9FA",
+   "speakers": [
+    49,
+    49,
+    49,
+    -99
+   ],
+   "flag": 4,
+   "active_pages": 3,
+   "page_ink": [
+    2655,
+    3330,
+    3001,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "408497665ecff032bdd8702955bd1cf812ad5f25",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS1/ME110.TIM",
+   "chapter": 1,
+   "event": 10,
+   "file_idx": 66,
+   "file_table_addr": "80012BB4",
+   "speaker_table_addr": "800DDA04",
+   "speakers": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    2317,
+    3149,
+    2126,
+    1861
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "ff2dad9ac0dbb1b636878227cd4f50518e692bbf",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS2/ME201.TIM",
+   "chapter": 2,
+   "event": 1,
+   "file_idx": 67,
+   "file_table_addr": "80012BB8",
+   "speaker_table_addr": "800DDA0E",
+   "speakers": [
+    -1,
+    -1,
+    -1,
+    12
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    1122,
+    692,
+    939,
+    1730
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "ce4cf427edaad84e79c85f087120a5ab05b71c58",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS2/ME202.TIM",
+   "chapter": 2,
+   "event": 2,
+   "file_idx": 68,
+   "file_table_addr": "80012BBC",
+   "speaker_table_addr": "800DDA18",
+   "speakers": [
+    15,
+    -1,
+    15,
+    -1
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    1949,
+    891,
+    1733,
+    467
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "deb3e43b8e6dbe8ac6b6e2e5bad528d1831044a6",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS2/ME203.TIM",
+   "chapter": 2,
+   "event": 3,
+   "file_idx": 69,
+   "file_table_addr": "80012BC0",
+   "speaker_table_addr": "800DDA22",
+   "speakers": [
+    -1,
+    15,
+    -1,
+    -1
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    1906,
+    5425,
+    1510,
+    2671
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "23760bfc0cfc64db8299bf908dcd40e79803e186",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS2/ME204.TIM",
+   "chapter": 2,
+   "event": 4,
+   "file_idx": 70,
+   "file_table_addr": "80012BC4",
+   "speaker_table_addr": "800DDA2C",
+   "speakers": [
+    15,
+    -1,
+    15,
+    -1
+   ],
+   "flag": 2,
+   "active_pages": 4,
+   "page_ink": [
+    1010,
+    1222,
+    4302,
+    291
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "876796ebeffe7c79bb4a5ab67b3935a256237f4a",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS2/ME205.TIM",
+   "chapter": 2,
+   "event": 5,
+   "file_idx": 71,
+   "file_table_addr": "80012BC8",
+   "speaker_table_addr": "800DDA36",
+   "speakers": [
+    15,
+    15,
+    -99,
+    -99
+   ],
+   "flag": 4,
+   "active_pages": 2,
+   "page_ink": [
+    2686,
+    480,
+    0,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "198505cba5986e3baaf1215ceb9db1a911f1bba0",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS2/ME206.TIM",
+   "chapter": 2,
+   "event": 6,
+   "file_idx": 72,
+   "file_table_addr": "80012BCC",
+   "speaker_table_addr": "800DDA40",
+   "speakers": [
+    70,
+    -1,
+    70,
+    70
+   ],
+   "flag": 2,
+   "active_pages": 4,
+   "page_ink": [
+    3682,
+    2443,
+    3046,
+    1719
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "5134b7f5ee8cb7f8f2e4d539adeca073d29116cc",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS2/ME207.TIM",
+   "chapter": 2,
+   "event": 7,
+   "file_idx": 73,
+   "file_table_addr": "80012BD0",
+   "speaker_table_addr": "800DDA4A",
+   "speakers": [
+    -1,
+    -1,
+    -99,
+    -99
+   ],
+   "flag": 4,
+   "active_pages": 2,
+   "page_ink": [
+    1514,
+    1145,
+    0,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "4d1722b7402940cce71f014d35ecfcc98df54abf",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS2/ME208.TIM",
+   "chapter": 2,
+   "event": 8,
+   "file_idx": 74,
+   "file_table_addr": "80012BD4",
+   "speaker_table_addr": "800DDA54",
+   "speakers": [
+    46,
+    46,
+    46,
+    46
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    159,
+    303,
+    1351,
+    1196
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "c1c8e2961dc65854133201802c6a65e7329ff1cc",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS2/ME209.TIM",
+   "chapter": 2,
+   "event": 9,
+   "file_idx": 75,
+   "file_table_addr": "80012BD8",
+   "speaker_table_addr": "800DDA5E",
+   "speakers": [
+    47,
+    47,
+    47,
+    47
+   ],
+   "flag": 2,
+   "active_pages": 4,
+   "page_ink": [
+    407,
+    1501,
+    627,
+    534
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "3eeabe354fa2569746d2fa1b1e6dcf57c349f601",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS2/ME210.TIM",
+   "chapter": 2,
+   "event": 10,
+   "file_idx": 76,
+   "file_table_addr": "80012BDC",
+   "speaker_table_addr": "800DDA68",
+   "speakers": [
+    48,
+    48,
+    -99,
+    -99
+   ],
+   "flag": 4,
+   "active_pages": 2,
+   "page_ink": [
+    1772,
+    269,
+    0,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "7786bcfbc62d4d4c1a7005dff722856bb65aedf2",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS3/ME301.TIM",
+   "chapter": 3,
+   "event": 1,
+   "file_idx": 77,
+   "file_table_addr": "80012BE0",
+   "speaker_table_addr": "800DDA72",
+   "speakers": [
+    -1,
+    71,
+    -2,
+    71
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    393,
+    1244,
+    1150,
+    4211
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "159cec1def32e8c4ef189acf5c7483a99292826c",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS3/ME302.TIM",
+   "chapter": 3,
+   "event": 2,
+   "file_idx": 78,
+   "file_table_addr": "80012BE4",
+   "speaker_table_addr": "800DDA7C",
+   "speakers": [
+    71,
+    -1,
+    71,
+    -1
+   ],
+   "flag": 3,
+   "active_pages": 4,
+   "page_ink": [
+    1178,
+    424,
+    2195,
+    556
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "350622bca93ab733efb4a26a1ae9672d61070810",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS3/ME303.TIM",
+   "chapter": 3,
+   "event": 3,
+   "file_idx": 79,
+   "file_table_addr": "80012BE8",
+   "speaker_table_addr": "800DDA86",
+   "speakers": [
+    -1,
+    -2,
+    71,
+    -99
+   ],
+   "flag": 1,
+   "active_pages": 3,
+   "page_ink": [
+    247,
+    2210,
+    2752,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "5b2c4e1a0c72e5e93e3dc1877af2a840c7805cbb",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS3/ME304.TIM",
+   "chapter": 3,
+   "event": 4,
+   "file_idx": 80,
+   "file_table_addr": "80012BEC",
+   "speaker_table_addr": "800DDA90",
+   "speakers": [
+    -1,
+    -99,
+    -99,
+    -99
+   ],
+   "flag": 3,
+   "active_pages": 1,
+   "page_ink": [
+    2579,
+    0,
+    0,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "d39b5b3c7cdc790d12b170b15a401a5cb12fc7d9",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS3/ME305.TIM",
+   "chapter": 3,
+   "event": 5,
+   "file_idx": 81,
+   "file_table_addr": "80012BF0",
+   "speaker_table_addr": "800DDA9A",
+   "speakers": [
+    -1,
+    -1,
+    -1,
+    -99
+   ],
+   "flag": 1,
+   "active_pages": 3,
+   "page_ink": [
+    543,
+    844,
+    1007,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "8dfc79b275d845ce0fdbf75b4af39cd87a3995a4",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS3/ME306.TIM",
+   "chapter": 3,
+   "event": 6,
+   "file_idx": 82,
+   "file_table_addr": "80012BF4",
+   "speaker_table_addr": "800DDAA4",
+   "speakers": [
+    71,
+    -99,
+    -99,
+    -99
+   ],
+   "flag": 4,
+   "active_pages": 1,
+   "page_ink": [
+    3438,
+    0,
+    0,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "974130b005e525c35bf1170ff451c24b12e3b295",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS3/ME307.TIM",
+   "chapter": 3,
+   "event": 7,
+   "file_idx": 83,
+   "file_table_addr": "80012BF8",
+   "speaker_table_addr": "800DDAAE",
+   "speakers": [
+    -1,
+    74,
+    -1,
+    74
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    215,
+    2841,
+    388,
+    1868
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "0376a2d5f7e487267dbab548196ee2e406191abe",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS3/ME308.TIM",
+   "chapter": 3,
+   "event": 8,
+   "file_idx": 84,
+   "file_table_addr": "80012BFC",
+   "speaker_table_addr": "800DDAB8",
+   "speakers": [
+    74,
+    74,
+    74,
+    74
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    2148,
+    3309,
+    2456,
+    1880
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "2f80604f112a1a96b490d5ac8bb1770967587028",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS3/ME309.TIM",
+   "chapter": 3,
+   "event": 9,
+   "file_idx": 85,
+   "file_table_addr": "80012C00",
+   "speaker_table_addr": "800DDAC2",
+   "speakers": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    820,
+    2422,
+    1722,
+    598
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "37e916e07d8ce105ce89410581526ece63fc499a",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS3/ME310.TIM",
+   "chapter": 3,
+   "event": 10,
+   "file_idx": 86,
+   "file_table_addr": "80012C04",
+   "speaker_table_addr": "800DDACC",
+   "speakers": [
+    74,
+    74,
+    74,
+    74
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    2468,
+    3396,
+    2849,
+    1593
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "4fc5c453aeacfb70cdeca6a34692a877caa0c407",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS4/ME401.TIM",
+   "chapter": 4,
+   "event": 1,
+   "file_idx": 87,
+   "file_table_addr": "80012C08",
+   "speaker_table_addr": "800DDAD6",
+   "speakers": [
+    21,
+    22,
+    22,
+    21
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    1164,
+    651,
+    1097,
+    1015
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "6836facc2b02698360d4fb0638ddf88441d7c8ad",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS4/ME402.TIM",
+   "chapter": 4,
+   "event": 2,
+   "file_idx": 88,
+   "file_table_addr": "80012C0C",
+   "speaker_table_addr": "800DDAE0",
+   "speakers": [
+    22,
+    21,
+    21,
+    22
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    843,
+    3358,
+    3295,
+    608
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "e077d6a5f7100b5f0b1f7b8ff4b53b5490e5a47d",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS4/ME403.TIM",
+   "chapter": 4,
+   "event": 3,
+   "file_idx": 89,
+   "file_table_addr": "80012C10",
+   "speaker_table_addr": "800DDAEA",
+   "speakers": [
+    22,
+    22,
+    21,
+    22
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    1711,
+    858,
+    884,
+    1370
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "343505b8b9f15f8806be3f09ad3943bca2cde006",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS4/ME404.TIM",
+   "chapter": 4,
+   "event": 4,
+   "file_idx": 90,
+   "file_table_addr": "80012C14",
+   "speaker_table_addr": "800DDAF4",
+   "speakers": [
+    21,
+    21,
+    22,
+    22
+   ],
+   "flag": 3,
+   "active_pages": 4,
+   "page_ink": [
+    1290,
+    546,
+    3170,
+    1966
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "afb62faee69592b51e716bc75cd2411ceb0d382a",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS4/ME405.TIM",
+   "chapter": 4,
+   "event": 5,
+   "file_idx": 91,
+   "file_table_addr": "80012C18",
+   "speaker_table_addr": "800DDAFE",
+   "speakers": [
+    22,
+    22,
+    22,
+    -99
+   ],
+   "flag": 4,
+   "active_pages": 3,
+   "page_ink": [
+    788,
+    1295,
+    960,
+    2
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "6378c22f360d23d99af7addbd2462a58dd7cf3a4",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS4/ME406.TIM",
+   "chapter": 4,
+   "event": 6,
+   "file_idx": 92,
+   "file_table_addr": "80012C1C",
+   "speaker_table_addr": "800DDB08",
+   "speakers": [
+    22,
+    24,
+    22,
+    24
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    1441,
+    3734,
+    2859,
+    2291
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "535637f4221721302191d28a41e2dcc00df3ff8a",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS4/ME407.TIM",
+   "chapter": 4,
+   "event": 7,
+   "file_idx": 93,
+   "file_table_addr": "80012C20",
+   "speaker_table_addr": "800DDB12",
+   "speakers": [
+    24,
+    54,
+    47,
+    48
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    2261,
+    816,
+    1609,
+    1905
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "57d44a91ac54161e655f48b34fcd75051d254606",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS4/ME408.TIM",
+   "chapter": 4,
+   "event": 8,
+   "file_idx": 94,
+   "file_table_addr": "80012C24",
+   "speaker_table_addr": "800DDB1C",
+   "speakers": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    1286,
+    2425,
+    3568,
+    3522
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "6880e15d985d64c3073e178febbf57d4a9992383",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS4/ME409.TIM",
+   "chapter": 4,
+   "event": 9,
+   "file_idx": 95,
+   "file_table_addr": "80012C28",
+   "speaker_table_addr": "800DDB26",
+   "speakers": [
+    27,
+    -1,
+    27,
+    -1
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    1046,
+    522,
+    1877,
+    2135
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "5c960a8aa963099e3fdda6514c7afba4e9eac7a3",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS4/ME410.TIM",
+   "chapter": 4,
+   "event": 10,
+   "file_idx": 96,
+   "file_table_addr": "80012C2C",
+   "speaker_table_addr": "800DDB30",
+   "speakers": [
+    -1,
+    -1,
+    -1,
+    27
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    1017,
+    2309,
+    2834,
+    1582
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "d7fc1bae04314a0ffcf5372c720e3a6ae0d454dc",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS5/ME501.TIM",
+   "chapter": 5,
+   "event": 1,
+   "file_idx": 97,
+   "file_table_addr": "80012C30",
+   "speaker_table_addr": "800DDB3A",
+   "speakers": [
+    77,
+    -1,
+    -1,
+    77
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    943,
+    22,
+    750,
+    3655
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "1d9953e8c7e910cab295d0d9141a716811832a2a",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS5/ME502.TIM",
+   "chapter": 5,
+   "event": 2,
+   "file_idx": 98,
+   "file_table_addr": "80012C34",
+   "speaker_table_addr": "800DDB44",
+   "speakers": [
+    -1,
+    77,
+    77,
+    77
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    2377,
+    2482,
+    2909,
+    3490
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "afa36927adef008cb53f2bc82cccc8097d570f5b",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS5/ME503.TIM",
+   "chapter": 5,
+   "event": 3,
+   "file_idx": 99,
+   "file_table_addr": "80012C38",
+   "speaker_table_addr": "800DDB4E",
+   "speakers": [
+    77,
+    77,
+    -1,
+    -1
+   ],
+   "flag": 2,
+   "active_pages": 4,
+   "page_ink": [
+    2395,
+    791,
+    352,
+    2737
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "5dddae86690621e4775fbb98705f50fdff16aa5a",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS5/ME504.TIM",
+   "chapter": 5,
+   "event": 4,
+   "file_idx": 100,
+   "file_table_addr": "80012C3C",
+   "speaker_table_addr": "800DDB58",
+   "speakers": [
+    77,
+    77,
+    -99,
+    -99
+   ],
+   "flag": 4,
+   "active_pages": 2,
+   "page_ink": [
+    2265,
+    1403,
+    0,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "22a1829cca4a6295ce70b8c79f0690ce6076d035",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS5/ME505.TIM",
+   "chapter": 5,
+   "event": 5,
+   "file_idx": 101,
+   "file_table_addr": "80012C40",
+   "speaker_table_addr": "800DDB62",
+   "speakers": [
+    -1,
+    -1,
+    21,
+    71
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    1707,
+    2971,
+    1700,
+    988
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "36ed7de4b6d703a93bdb0d5994282b2500175e8c",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS5/ME506.TIM",
+   "chapter": 5,
+   "event": 6,
+   "file_idx": 102,
+   "file_table_addr": "80012C44",
+   "speaker_table_addr": "800DDB6C",
+   "speakers": [
+    28,
+    29,
+    30,
+    31
+   ],
+   "flag": 4,
+   "active_pages": 4,
+   "page_ink": [
+    2785,
+    2247,
+    2651,
+    916
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "d748910fb9dadc0d9bbea700a0915f037b86085f",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS5/ME507.TIM",
+   "chapter": 5,
+   "event": 7,
+   "file_idx": 103,
+   "file_table_addr": "80012C48",
+   "speaker_table_addr": "800DDB76",
+   "speakers": [
+    65,
+    74,
+    32,
+    33
+   ],
+   "flag": 3,
+   "active_pages": 4,
+   "page_ink": [
+    2362,
+    2301,
+    1969,
+    1633
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "8e01c9e53bd6176cd2b62b34783b8a8939181ec3",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS5/ME508.TIM",
+   "chapter": 5,
+   "event": 8,
+   "file_idx": 104,
+   "file_table_addr": "80012C4C",
+   "speaker_table_addr": "800DDB80",
+   "speakers": [
+    -1,
+    27,
+    -1,
+    -99
+   ],
+   "flag": 0,
+   "active_pages": 3,
+   "page_ink": [
+    1450,
+    1006,
+    1126,
+    0
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    144,
+    496,
+    16,
+    16
+   ],
+   "sha1": "c290c323b5fe6e59463d5e7693db705996c1e302",
+   "duplicate_of": null,
+   "leftover": false
+  },
+  {
+   "tim": "MESS5/ME509.TIM",
+   "chapter": 5,
+   "event": 9,
+   "file_idx": 105,
+   "file_table_addr": "80012C50",
+   "speaker_table_addr": "800DDB8A",
+   "speakers": [
+    -99,
+    -99,
+    -99,
+    -99
+   ],
+   "flag": 0,
+   "active_pages": 0,
+   "page_ink": [
+    393,
+    1244,
+    1150,
+    4211
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    0,
+    480,
+    16,
+    16
+   ],
+   "sha1": "4a30d7ac9637e4c9d6ea415beeae41b60e1affe6",
+   "duplicate_of": null,
+   "leftover": true
+  },
+  {
+   "tim": "MESS5/ME510.TIM",
+   "chapter": 5,
+   "event": 10,
+   "file_idx": 106,
+   "file_table_addr": "80012C54",
+   "speaker_table_addr": "800DDB94",
+   "speakers": [
+    -99,
+    -99,
+    -99,
+    -99
+   ],
+   "flag": 0,
+   "active_pages": 0,
+   "page_ink": [
+    393,
+    1244,
+    1150,
+    4211
+   ],
+   "bpp": 4,
+   "size": [
+    256,
+    256
+   ],
+   "vram_rect": [
+    448,
+    0,
+    64,
+    256
+   ],
+   "clut_rect": [
+    0,
+    480,
+    16,
+    16
+   ],
+   "sha1": "4a30d7ac9637e4c9d6ea415beeae41b60e1affe6",
+   "duplicate_of": "MESS5/ME509.TIM",
+   "leftover": true
+  }
+ ],
+ "entries": [
+  {
+   "id": "ME001_0",
+   "tim": "MESS0/ME001.TIM",
+   "chapter": 0,
+   "event": 1,
+   "page": 0,
+   "speaker": "ソルジャー",
+   "box": "mess_tribe",
+   "rect_px": [
+    0,
+    0,
+    128,
+    84
+   ],
+   "jp": "平和な森の住人\n農耕の神を信仰し\n黒い神の再来を恐れている\n特殊能力をもっている者が多い",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME001_1",
+   "tim": "MESS0/ME001.TIM",
+   "chapter": 0,
+   "event": 1,
+   "page": 1,
+   "speaker": "ミクトラン",
+   "box": "mess_tribe",
+   "rect_px": [
+    0,
+    84,
+    128,
+    84
+   ],
+   "jp": "いずこからか来た\n粗野な種族\n戦いを好み生命力の高さは一級である\n正確な射撃の名手でもある",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME001_2",
+   "tim": "MESS0/ME001.TIM",
+   "chapter": 0,
+   "event": 1,
+   "page": 2,
+   "speaker": "サマンガーン",
+   "box": "mess_tribe",
+   "rect_px": [
+    0,
+    168,
+    128,
+    84
+   ],
+   "jp": "黄水晶の森と唱われる大都市の住人\n何度も他国の支配を受けており\n男も女も平均した戦力を持っている",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME001_3",
+   "tim": "MESS0/ME001.TIM",
+   "chapter": 0,
+   "event": 1,
+   "page": 3,
+   "speaker": "ザッハーク",
+   "box": "mess_tribe",
+   "rect_px": [
+    128,
+    0,
+    128,
+    84
+   ],
+   "jp": "ザッハーク軍の兵士\n戦続きで、その気迫はトップクラスである\n光球の特殊攻撃を持ち\n一風変わった戦いを見せる",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME001_4",
+   "tim": "MESS0/ME001.TIM",
+   "chapter": 0,
+   "event": 1,
+   "page": 4,
+   "speaker": "トゥラーン",
+   "box": "mess_tribe",
+   "rect_px": [
+    128,
+    84,
+    128,
+    84
+   ],
+   "jp": "草原を支配する遊牧民\n基本の能力は辺境中最強である\n狩りの時と同じように\n気の弾丸を撃ち出し\n相手をしとめる",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME001_5",
+   "tim": "MESS0/ME001.TIM",
+   "chapter": 0,
+   "event": 1,
+   "page": 5,
+   "speaker": "タフムーラス",
+   "box": "mess_tribe",
+   "rect_px": [
+    128,
+    168,
+    128,
+    84
+   ],
+   "jp": "光の軍の戦士\n高度な知性と文明で\n世界を支配する\nその持つ光の矢は\n美しさと冷たさの\nシンボルである",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME101_p0",
+   "tim": "MESS1/ME101.TIM",
+   "chapter": 1,
+   "event": 1,
+   "page": 0,
+   "speaker_id": 27,
+   "speaker": "ツァコル (#27)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "　司祭\n「神聖なテクトリの朝に感謝を。とうもろこしの芽と子豚に祝福を。\n本日集まってもらったのは、不吉な噂を確かめるために里狩りを行うためであります。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME101_p1",
+   "tim": "MESS1/ME101.TIM",
+   "chapter": 1,
+   "event": 1,
+   "page": 1,
+   "speaker_id": 27,
+   "speaker": "ツァコル (#27)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "…古い太陽の時代、戦にやぶれたミクトランが再び蘇り、この地に戻ってくると言い残しました。今年は天が一巡してその不吉な予言に示された年なのです。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME101_p2",
+   "tim": "MESS1/ME101.TIM",
+   "chapter": 1,
+   "event": 1,
+   "page": 2,
+   "speaker_id": 27,
+   "speaker": "ツァコル (#27)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "聞いたことのない獣の叫び声のような物が三夜も続いて聞こえるのです。\nアストランの外壁近くを調べてください。恐れることはありません。神殿の祈りが暗い森を照らすでしょう。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME102_p0",
+   "tim": "MESS1/ME102.TIM",
+   "chapter": 1,
+   "event": 2,
+   "page": 0,
+   "speaker_id": 27,
+   "speaker": "ツァコル (#27)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「正体の分からない野営の後が見つかりました…ミクトランの軍勢が魔物の群をつれて現れるという予言は実現しようとしている…」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME103_p0",
+   "tim": "MESS1/ME103.TIM",
+   "chapter": 1,
+   "event": 3,
+   "page": 0,
+   "speaker_id": 27,
+   "speaker": "ツァコル (#27)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "ミクトランの軍が到着した…。\n我々は神々に戦をしてもらうよりも、貢ぎ物を出してお許しをこう方が良いと思う。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME103_p1",
+   "tim": "MESS1/ME103.TIM",
+   "chapter": 1,
+   "event": 3,
+   "page": 1,
+   "speaker_id": 27,
+   "speaker": "ツァコル (#27)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "銀をもっていって、あちら方の友好の印となる物をもらってきて下さい。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME104_p0",
+   "tim": "MESS1/ME104.TIM",
+   "chapter": 1,
+   "event": 4,
+   "page": 0,
+   "speaker_id": 79,
+   "speaker": "ハダルサート (#79)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "使者「…焼けた…ほしい…畑と…草原　家…」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME105_p0",
+   "tim": "MESS1/ME105.TIM",
+   "chapter": 1,
+   "event": 5,
+   "page": 0,
+   "speaker_id": 27,
+   "speaker": "ツァコル (#27)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「ミクトランは我らが貢ぎ物を快く思っているようです。谷の南側はもういっぱいになっておるから、暗い森と草原を差し出して、しばらくの間はそこにいてもらおう。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME106_p0",
+   "tim": "MESS1/ME106.TIM",
+   "chapter": 1,
+   "event": 6,
+   "page": 0,
+   "speaker_id": 72,
+   "speaker": "イスヤート (#72)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "農民「司祭様！今、村があいつらに包囲されて、焼き討ちだ！」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME106_p1",
+   "tim": "MESS1/ME106.TIM",
+   "chapter": 1,
+   "event": 6,
+   "page": 1,
+   "speaker_id": 27,
+   "speaker": "ツァコル (#27)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "司祭「…なんと言うことでしょう。ミクトランテクトリは満足されなかったようじゃ」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME107_p0",
+   "tim": "MESS1/ME107.TIM",
+   "chapter": 1,
+   "event": 7,
+   "page": 0,
+   "speaker_id": 27,
+   "speaker": "ツァコル (#27)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「ミクトランは予言通りアストランをご所望の様じゃ！アストランテクトリは今、我に戦えとご宣託された！さあ、若衆よ、天の理に従い、太陽の覇権を勝ち取るのじゃ。\nミクトランをこの地からお払いせよ！」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME108_p0",
+   "tim": "MESS1/ME108.TIM",
+   "chapter": 1,
+   "event": 8,
+   "page": 0,
+   "speaker_id": 27,
+   "speaker": "ツァコル (#27)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「…ああ、我らがテクトリはご助力賜らなかったようだ。\n…アストランは敗れた。\n天はミクトランがご支配なされる様じゃ…」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME109_p0",
+   "tim": "MESS1/ME109.TIM",
+   "chapter": 1,
+   "event": 9,
+   "page": 0,
+   "speaker_id": 49,
+   "speaker": "パシャング (#49)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "サマンガーンはやはり良い都だ。\n攻め込んで良かったな。\nネズミのカレーもうまいし、山羊の脳のシチューもうまい。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME109_p1",
+   "tim": "MESS1/ME109.TIM",
+   "chapter": 1,
+   "event": 9,
+   "page": 1,
+   "speaker_id": 49,
+   "speaker": "パシャング (#49)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "兄王は南門の奥で戦利品を数えるのに忙しいそうじゃ。\n我らも宝探しの許可は受けておるから、せいぜい探すことにしよう。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME109_p2",
+   "tim": "MESS1/ME109.TIM",
+   "chapter": 1,
+   "event": 9,
+   "page": 2,
+   "speaker_id": 49,
+   "speaker": "パシャング (#49)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "わが国は貧しい故、傭兵で食いつなぐしかないからなあ。\n他の軍についたやつらはどうしてるかな。\n死んじまったかな…",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME110_p0",
+   "tim": "MESS1/ME110.TIM",
+   "chapter": 1,
+   "event": 10,
+   "page": 0,
+   "speaker_id": 50,
+   "speaker": "ウルワークシャヤ (#50)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "東門のやつらはサボってやがんな。\nおれらもちょっとネズミでも狩ってくるか。\n今夜はそれで一杯…",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME110_p1",
+   "tim": "MESS1/ME110.TIM",
+   "chapter": 1,
+   "event": 10,
+   "page": 1,
+   "speaker_id": 50,
+   "speaker": "ウルワークシャヤ (#50)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "…そうだ、聞いたか？\n南の商店街は今封鎖されているけど、あそこの宝物殿には宝物が山積みになっていたらしい。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME110_p2",
+   "tim": "MESS1/ME110.TIM",
+   "chapter": 1,
+   "event": 10,
+   "page": 2,
+   "speaker_id": 50,
+   "speaker": "ウルワークシャヤ (#50)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "もう拾われちまっただろうけど、まだ何か残ってるんじゃないかな。拾いにいきたいなあ。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME110_p3",
+   "tim": "MESS1/ME110.TIM",
+   "chapter": 1,
+   "event": 10,
+   "page": 3,
+   "speaker_id": 50,
+   "speaker": "ウルワークシャヤ (#50)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "お前はどこの隊だ？\n見かけない服装だが…\n？ん、どこかで見たような…",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME201_p0",
+   "tim": "MESS2/ME201.TIM",
+   "chapter": 2,
+   "event": 1,
+   "page": 0,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「サマンガーンは根の国ではなかったのか？」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME201_p1",
+   "tim": "MESS2/ME201.TIM",
+   "chapter": 2,
+   "event": 1,
+   "page": 1,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「このような地があるとは…」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME201_p2",
+   "tim": "MESS2/ME201.TIM",
+   "chapter": 2,
+   "event": 1,
+   "page": 2,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「アストランと同じ、あ、こっちに向かってくる。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME201_p3",
+   "tim": "MESS2/ME201.TIM",
+   "chapter": 2,
+   "event": 1,
+   "page": 3,
+   "speaker_id": 12,
+   "speaker": "ノウザル (#12)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "警備兵「ルミンはお前達か？よそ者は捕らえる\nおとなしくしろ！」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME202_p0",
+   "tim": "MESS2/ME202.TIM",
+   "chapter": 2,
+   "event": 2,
+   "page": 0,
+   "speaker_id": 15,
+   "speaker": "ダスターン (#15)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「ずいぶん乱暴なやつらだな。\nそこまでせんでもいいものを。\n…あと、いいわすれたが…」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME202_p1",
+   "tim": "MESS2/ME202.TIM",
+   "chapter": 2,
+   "event": 2,
+   "page": 1,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「！何だお前は　…昼間の奴か！」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME202_p2",
+   "tim": "MESS2/ME202.TIM",
+   "chapter": 2,
+   "event": 2,
+   "page": 2,
+   "speaker_id": 15,
+   "speaker": "ダスターン (#15)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「まあ、警備兵には気をつけるんだな\n先輩として忠告しておく。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME202_p3",
+   "tim": "MESS2/ME202.TIM",
+   "chapter": 2,
+   "event": 2,
+   "page": 3,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "「何の先輩だよ」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME203_p0",
+   "tim": "MESS2/ME203.TIM",
+   "chapter": 2,
+   "event": 3,
+   "page": 0,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「太陽が乗っ取られたというのにサマンガーンの人間は気楽なもんだな！」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME203_p1",
+   "tim": "MESS2/ME203.TIM",
+   "chapter": 2,
+   "event": 3,
+   "page": 1,
+   "speaker_id": 15,
+   "speaker": "ダスターン (#15)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「？何いってんだ？　…まずい、ヘンな奴だ。\n話題を変えよう。これは助言だ。警備兵に捕まると収容所につれていかれるんだが、お前達の仲間も一緒にいるはずだ。収容所は警備兵を捕まえると良い。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME203_p2",
+   "tim": "MESS2/ME203.TIM",
+   "chapter": 2,
+   "event": 3,
+   "page": 2,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「それは本当？他にも落ち延びた仲間が一緒かも……」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME203_p3",
+   "tim": "MESS2/ME203.TIM",
+   "chapter": 2,
+   "event": 3,
+   "page": 3,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "「警備兵に捕まった仲間が大勢いるらしい。\nいって助けなくては。\nあいつらを捕まえて場所を聞こう。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME204_p0",
+   "tim": "MESS2/ME204.TIM",
+   "chapter": 2,
+   "event": 4,
+   "page": 0,
+   "speaker_id": 15,
+   "speaker": "ダスターン (#15)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "　ダスターン\n「うまく逃げてきたぜ。よくやった。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME204_p1",
+   "tim": "MESS2/ME204.TIM",
+   "chapter": 2,
+   "event": 4,
+   "page": 1,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「お前らの仲間を助けるつもりはなかったが」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME204_p2",
+   "tim": "MESS2/ME204.TIM",
+   "chapter": 2,
+   "event": 4,
+   "page": 2,
+   "speaker_id": 15,
+   "speaker": "ダスターン (#15)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「フフ　これからも世話になるかもな。\nお、これも助言なんだが、お前達の逃がした連中の中にターズという悪者がいてな、こいつが悪くて人の物を盗む悪者なんだ。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME204_p3",
+   "tim": "MESS2/ME204.TIM",
+   "chapter": 2,
+   "event": 4,
+   "page": 3,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "「…ああ、そう。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME205_p0",
+   "tim": "MESS2/ME205.TIM",
+   "chapter": 2,
+   "event": 5,
+   "page": 0,
+   "speaker_id": 15,
+   "speaker": "ダスターン (#15)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "その仲間にカーヴェという奴がいるんだが……\nイナカモノがここで生きるのに必要なことをたくさん知っているぞ。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME205_p1",
+   "tim": "MESS2/ME205.TIM",
+   "chapter": 2,
+   "event": 5,
+   "page": 1,
+   "speaker_id": 15,
+   "speaker": "ダスターン (#15)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "仲間にするといい。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME206_p0",
+   "tim": "MESS2/ME206.TIM",
+   "chapter": 2,
+   "event": 6,
+   "page": 0,
+   "speaker_id": 70,
+   "speaker": "アムエル (#70)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「おお、助かったか。どこのどなたか存ぜぬが感謝します。\n…おや、あなた方はずいぶん古い言葉づかいですな。まるで百年も前のお人の様だ…」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME206_p1",
+   "tim": "MESS2/ME206.TIM",
+   "chapter": 2,
+   "event": 6,
+   "page": 1,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "バカにするつもりか。\nミクトランに国を追われ、ルミンになっても、我々はパードマの誇りを忘れはしない！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME206_p2",
+   "tim": "MESS2/ME206.TIM",
+   "chapter": 2,
+   "event": 6,
+   "page": 2,
+   "speaker_id": 70,
+   "speaker": "アムエル (#70)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "ミクトランという名前は聞いたことがないがあなた方の国を滅ぼした程の勢力なら、いずれ噂が伝わってくるでしょう。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME206_p3",
+   "tim": "MESS2/ME206.TIM",
+   "chapter": 2,
+   "event": 6,
+   "page": 3,
+   "speaker_id": 70,
+   "speaker": "アムエル (#70)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "私は世を忍ぶ落ち武者の身。良ければご一緒いたしましょう。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME207_p0",
+   "tim": "MESS2/ME207.TIM",
+   "chapter": 2,
+   "event": 7,
+   "page": 0,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「このままでは捕まってしまう。しばらく身を隠して作戦を。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME207_p1",
+   "tim": "MESS2/ME207.TIM",
+   "chapter": 2,
+   "event": 7,
+   "page": 1,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「奴等と正面からやりあっても、らちがあかん。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME208_p0",
+   "tim": "MESS2/ME208.TIM",
+   "chapter": 2,
+   "event": 8,
+   "page": 0,
+   "speaker_id": 46,
+   "speaker": "ロスタム (#46)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "おや？",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME208_p1",
+   "tim": "MESS2/ME208.TIM",
+   "chapter": 2,
+   "event": 8,
+   "page": 1,
+   "speaker_id": 46,
+   "speaker": "ロスタム (#46)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "君たちは…",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME208_p2",
+   "tim": "MESS2/ME208.TIM",
+   "chapter": 2,
+   "event": 8,
+   "page": 2,
+   "speaker_id": 46,
+   "speaker": "ロスタム (#46)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "…？\nその紋章は、…どこかで見たような…\nどこだったかな",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME208_p3",
+   "tim": "MESS2/ME208.TIM",
+   "chapter": 2,
+   "event": 8,
+   "page": 3,
+   "speaker_id": 46,
+   "speaker": "ロスタム (#46)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "記念碑か？\n…ねうち物なんだろうな。\nいいなあ",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME209_p0",
+   "tim": "MESS2/ME209.TIM",
+   "chapter": 2,
+   "event": 9,
+   "page": 0,
+   "speaker_id": 47,
+   "speaker": "トラープ (#47)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "お！これは珍しい",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME209_p1",
+   "tim": "MESS2/ME209.TIM",
+   "chapter": 2,
+   "event": 9,
+   "page": 1,
+   "speaker_id": 47,
+   "speaker": "トラープ (#47)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "どこの者か知らんが\nサマンガーンでは見かけぬ顔立ちだ",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME209_p2",
+   "tim": "MESS2/ME209.TIM",
+   "chapter": 2,
+   "event": 9,
+   "page": 2,
+   "speaker_id": 47,
+   "speaker": "トラープ (#47)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "いや、どこかで見たような…",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME209_p3",
+   "tim": "MESS2/ME209.TIM",
+   "chapter": 2,
+   "event": 9,
+   "page": 3,
+   "speaker_id": 47,
+   "speaker": "トラープ (#47)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "どこかの壁画か…？",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME210_p0",
+   "tim": "MESS2/ME210.TIM",
+   "chapter": 2,
+   "event": 10,
+   "page": 0,
+   "speaker_id": 48,
+   "speaker": "ピーラーン (#48)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "お前たち、なんて身なりをしてるんだ。\nそれじゃまるで光の使者だぜ！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME210_p1",
+   "tim": "MESS2/ME210.TIM",
+   "chapter": 2,
+   "event": 10,
+   "page": 1,
+   "speaker_id": 48,
+   "speaker": "ピーラーン (#48)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "はっはっは",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME301_p0",
+   "tim": "MESS3/ME301.TIM",
+   "chapter": 3,
+   "event": 1,
+   "page": 0,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「あ、来ましたよ。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME301_p1",
+   "tim": "MESS3/ME301.TIM",
+   "chapter": 3,
+   "event": 1,
+   "page": 1,
+   "speaker_id": 71,
+   "speaker": "カイナーク (#71)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "　情報屋\n「穴蔵でご苦労。ドジョウのようじゃの。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME301_p2",
+   "tim": "MESS3/ME301.TIM",
+   "chapter": 3,
+   "event": 1,
+   "page": 2,
+   "speaker_id": -2,
+   "speaker": "Party Member 2",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「周りの様子は？ずいぶん静かなようだが。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME301_p3",
+   "tim": "MESS3/ME301.TIM",
+   "chapter": 3,
+   "event": 1,
+   "page": 3,
+   "speaker_id": 71,
+   "speaker": "カイナーク (#71)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "「警備が厳しいからの。皆家に閉じこもっておる。焼け出された者は広場で野宿じゃ。近衛兵がいるところをみると、統王自ら攻め込んできた様じゃな。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME302_p0",
+   "tim": "MESS3/ME302.TIM",
+   "chapter": 3,
+   "event": 2,
+   "page": 0,
+   "speaker_id": 71,
+   "speaker": "カイナーク (#71)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "　発表がないから隠密の作戦であろう。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME302_p1",
+   "tim": "MESS3/ME302.TIM",
+   "chapter": 3,
+   "event": 2,
+   "page": 1,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「ミクトランテクトリ！？」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME302_p2",
+   "tim": "MESS3/ME302.TIM",
+   "chapter": 3,
+   "event": 2,
+   "page": 2,
+   "speaker_id": 71,
+   "speaker": "カイナーク (#71)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「……、そうだな、そう思っていいだろう、うん。\n城は焼け落ちているから、城下のどこかにおるな。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME302_p3",
+   "tim": "MESS3/ME302.TIM",
+   "chapter": 3,
+   "event": 2,
+   "page": 3,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "「すぐ近くに来ていると！」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME303_p0",
+   "tim": "MESS3/ME303.TIM",
+   "chapter": 3,
+   "event": 3,
+   "page": 0,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「恐ろしい…」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME303_p1",
+   "tim": "MESS3/ME303.TIM",
+   "chapter": 3,
+   "event": 3,
+   "page": 1,
+   "speaker_id": -2,
+   "speaker": "Party Member 2",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「いや、弱気ではいかん！今こそ我らの国を取り戻すのだ。行って…お願いするのだ。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME303_p2",
+   "tim": "MESS3/ME303.TIM",
+   "chapter": 3,
+   "event": 3,
+   "page": 2,
+   "speaker_id": 71,
+   "speaker": "カイナーク (#71)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「会いたいなら自分で探すことだ。ワシは知らぬ。勝手にせい。\n…警備兵の話でも盗み聞きする事じゃ。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME304_p0",
+   "tim": "MESS3/ME304.TIM",
+   "chapter": 3,
+   "event": 4,
+   "page": 0,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「テクトリは神殿の東におられる。そこまでは四重の門があるから、攻め込んで突入するしかない。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME305_p0",
+   "tim": "MESS3/ME305.TIM",
+   "chapter": 3,
+   "event": 5,
+   "page": 0,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「王はおられますか？」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME305_p1",
+   "tim": "MESS3/ME305.TIM",
+   "chapter": 3,
+   "event": 5,
+   "page": 1,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「アストランの使者が参りました。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME305_p2",
+   "tim": "MESS3/ME305.TIM",
+   "chapter": 3,
+   "event": 5,
+   "page": 2,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「…人の気配がない。\n引き払った後か？」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME306_p0",
+   "tim": "MESS3/ME306.TIM",
+   "chapter": 3,
+   "event": 6,
+   "page": 0,
+   "speaker_id": 71,
+   "speaker": "カイナーク (#71)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "「おい、狙われてるのはお前達か？\n統王の暗殺部隊が動いていると聞いたが、まさかな。\n奴等に狙われたら終わりだぞ。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME307_p0",
+   "tim": "MESS3/ME307.TIM",
+   "chapter": 3,
+   "event": 7,
+   "page": 0,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "なにが？",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME307_p1",
+   "tim": "MESS3/ME307.TIM",
+   "chapter": 3,
+   "event": 7,
+   "page": 1,
+   "speaker_id": 74,
+   "speaker": "カナントール (#74)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "流れ者の仲間だろう？\n同じ身なりをした者が捕まっていたぞ。\n収容所に行けば会うことになるだろうがな。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME307_p2",
+   "tim": "MESS3/ME307.TIM",
+   "chapter": 3,
+   "event": 7,
+   "page": 2,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "どこだ！それは？",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME307_p3",
+   "tim": "MESS3/ME307.TIM",
+   "chapter": 3,
+   "event": 7,
+   "page": 3,
+   "speaker_id": 74,
+   "speaker": "カナントール (#74)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "なんだ。\nそんな物そこらじゅうにあるじゃないか。\n探せばすぐに見つかるが…",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME308_p0",
+   "tim": "MESS3/ME308.TIM",
+   "chapter": 3,
+   "event": 8,
+   "page": 0,
+   "speaker_id": 74,
+   "speaker": "カナントール (#74)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "この都市は難攻不落。\nかつていくども攻められたが一回も落ちたことはなかった。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME308_p1",
+   "tim": "MESS3/ME308.TIM",
+   "chapter": 3,
+   "event": 8,
+   "page": 1,
+   "speaker_id": 74,
+   "speaker": "カナントール (#74)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "最もはげしかったのが１５０年前のタフムーラス軍との戦いだったときく。\n攻城戦は半年も続いたが、それでも持ちこたえたそうだ。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME308_p2",
+   "tim": "MESS3/ME308.TIM",
+   "chapter": 3,
+   "event": 8,
+   "page": 2,
+   "speaker_id": 74,
+   "speaker": "カナントール (#74)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "光の使者をなのるふとどきの軍は、その忌まわしき魔導の力、金をあがめる性悪な…",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME308_p3",
+   "tim": "MESS3/ME308.TIM",
+   "chapter": 3,
+   "event": 8,
+   "page": 3,
+   "speaker_id": 74,
+   "speaker": "カナントール (#74)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "…なんかお前達に似てないか？\nまあいい。\n…サマンガーンが１日で落ちるとは…。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME309_p0",
+   "tim": "MESS3/ME309.TIM",
+   "chapter": 3,
+   "event": 9,
+   "page": 0,
+   "speaker_id": 75,
+   "speaker": "カルフース (#75)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "なんだ？\nお前達も宝探しか？",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME309_p1",
+   "tim": "MESS3/ME309.TIM",
+   "chapter": 3,
+   "event": 9,
+   "page": 1,
+   "speaker_id": 75,
+   "speaker": "カルフース (#75)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "それならこの辺には何もないぞ。\n前に店がたくさんあった所だから、まっさきにあらされちまった。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME309_p2",
+   "tim": "MESS3/ME309.TIM",
+   "chapter": 3,
+   "event": 9,
+   "page": 2,
+   "speaker_id": 75,
+   "speaker": "カルフース (#75)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "もうすこし早く来るんだったな。\nそうすればすごいお宝が見つかったのに。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME309_p3",
+   "tim": "MESS3/ME309.TIM",
+   "chapter": 3,
+   "event": 9,
+   "page": 3,
+   "speaker_id": 75,
+   "speaker": "カルフース (#75)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "伝説の宝玉とかな…",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME310_p0",
+   "tim": "MESS3/ME310.TIM",
+   "chapter": 3,
+   "event": 10,
+   "page": 0,
+   "speaker_id": 74,
+   "speaker": "カナントール (#74)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "あーあ、攻められちまったな。\nこうもあっさりとおちるとは、サマンガーンもいいかせぎ場所じゃないって事よ。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME310_p1",
+   "tim": "MESS3/ME310.TIM",
+   "chapter": 3,
+   "event": 10,
+   "page": 1,
+   "speaker_id": 74,
+   "speaker": "カナントール (#74)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "この頃、周りにどっかから来た無法者が住み着いていてさ、何かやばいと思ってたんだ。\nあいつらも追われて流されてきたんだろうよ。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME310_p2",
+   "tim": "MESS3/ME310.TIM",
+   "chapter": 3,
+   "event": 10,
+   "page": 2,
+   "speaker_id": 74,
+   "speaker": "カナントール (#74)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "おれらも追い出されたら、どこかの国に流れていくしかないな。\nいや、早いとこ仲間をつのって出ていった方がいいかな。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME310_p3",
+   "tim": "MESS3/ME310.TIM",
+   "chapter": 3,
+   "event": 10,
+   "page": 3,
+   "speaker_id": 74,
+   "speaker": "カナントール (#74)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "とりあえず近くの村をおそってとっちまおう。\nお前らもうまくやれよ。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME401_p0",
+   "tim": "MESS4/ME401.TIM",
+   "chapter": 4,
+   "event": 1,
+   "page": 0,
+   "speaker_id": 21,
+   "speaker": "アハリマン (#21)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "つれて参りました。妖しき技を持つ者どもです",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME401_p1",
+   "tim": "MESS4/ME401.TIM",
+   "chapter": 4,
+   "event": 1,
+   "page": 1,
+   "speaker_id": 22,
+   "speaker": "ザッハーク (#22)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "ずいぶんと暴れたらしいな。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME401_p2",
+   "tim": "MESS4/ME401.TIM",
+   "chapter": 4,
+   "event": 1,
+   "page": 2,
+   "speaker_id": 22,
+   "speaker": "ザッハーク (#22)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "お前達は何者だ？サマンガーンの者か？",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME401_p3",
+   "tim": "MESS4/ME401.TIM",
+   "chapter": 4,
+   "event": 1,
+   "page": 3,
+   "speaker_id": 21,
+   "speaker": "アハリマン (#21)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "アストランと言う所から来たという話です。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME402_p0",
+   "tim": "MESS4/ME402.TIM",
+   "chapter": 4,
+   "event": 2,
+   "page": 0,
+   "speaker_id": 22,
+   "speaker": "ザッハーク (#22)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "は？何だ？　そんな地名あったか？",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME402_p1",
+   "tim": "MESS4/ME402.TIM",
+   "chapter": 4,
+   "event": 2,
+   "page": 1,
+   "speaker_id": 21,
+   "speaker": "アハリマン (#21)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "ミクトランという軍隊に国を追われ、そこの王に会うためにここまで来たといっていますが、その地名はタフムーラスの神話の物です。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME402_p2",
+   "tim": "MESS4/ME402.TIM",
+   "chapter": 4,
+   "event": 2,
+   "page": 2,
+   "speaker_id": 21,
+   "speaker": "アハリマン (#21)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "この者どもは我々を混乱させようとしているテロリストか、そうでなければただの変わり者。\nいずれにしても処刑するのが適切かと。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME402_p3",
+   "tim": "MESS4/ME402.TIM",
+   "chapter": 4,
+   "event": 2,
+   "page": 3,
+   "speaker_id": 22,
+   "speaker": "ザッハーク (#22)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "…そうだな。……？？？、アストラン？",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME403_p0",
+   "tim": "MESS4/ME403.TIM",
+   "chapter": 4,
+   "event": 3,
+   "page": 0,
+   "speaker_id": 22,
+   "speaker": "ザッハーク (#22)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "ああ、あの太陽をめぐって戦うというあれか。\nそんなバカなうそつくか？",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME403_p1",
+   "tim": "MESS4/ME403.TIM",
+   "chapter": 4,
+   "event": 3,
+   "page": 1,
+   "speaker_id": 22,
+   "speaker": "ザッハーク (#22)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "…この妙な雰囲気は、ほんきだぞ。」",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME403_p2",
+   "tim": "MESS4/ME403.TIM",
+   "chapter": 4,
+   "event": 3,
+   "page": 2,
+   "speaker_id": 21,
+   "speaker": "アハリマン (#21)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "あっちの方からの難民でしょうか？",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME403_p3",
+   "tim": "MESS4/ME403.TIM",
+   "chapter": 4,
+   "event": 3,
+   "page": 3,
+   "speaker_id": 22,
+   "speaker": "ザッハーク (#22)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "おそらくな。しかし、魔法を使うとはすごい。\n大したもんだ。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME404_p0",
+   "tim": "MESS4/ME404.TIM",
+   "chapter": 4,
+   "event": 4,
+   "page": 0,
+   "speaker_id": 21,
+   "speaker": "アハリマン (#21)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "同じ技を持つ者がこの仲間に多くいるようです",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME404_p1",
+   "tim": "MESS4/ME404.TIM",
+   "chapter": 4,
+   "event": 4,
+   "page": 1,
+   "speaker_id": 21,
+   "speaker": "アハリマン (#21)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "危険ではあります。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME404_p2",
+   "tim": "MESS4/ME404.TIM",
+   "chapter": 4,
+   "event": 4,
+   "page": 2,
+   "speaker_id": 22,
+   "speaker": "ザッハーク (#22)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "おい、よく聞けよ。俺の名はザッハーク。蛇王と呼ばれている。\n今このあたりの国を回って統合しているのだが思うようにいかぬ",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME404_p3",
+   "tim": "MESS4/ME404.TIM",
+   "chapter": 4,
+   "event": 4,
+   "page": 3,
+   "speaker_id": 22,
+   "speaker": "ザッハーク (#22)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "辺境の者もなかなか手強い。\n東方のトゥラーンにもなかなか攻めこめんのだ",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME405_p0",
+   "tim": "MESS4/ME405.TIM",
+   "chapter": 4,
+   "event": 5,
+   "page": 0,
+   "speaker_id": 22,
+   "speaker": "ザッハーク (#22)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "おれはこいつに勝ちたいんだよ。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME405_p1",
+   "tim": "MESS4/ME405.TIM",
+   "chapter": 4,
+   "event": 5,
+   "page": 1,
+   "speaker_id": 22,
+   "speaker": "ザッハーク (#22)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "こんなやつらに俺らの国をとられたらくやしいだろう。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME405_p2",
+   "tim": "MESS4/ME405.TIM",
+   "chapter": 4,
+   "event": 5,
+   "page": 2,
+   "speaker_id": 22,
+   "speaker": "ザッハーク (#22)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "…手は早急にうたねばならん。\n　ついてこい。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME406_p0",
+   "tim": "MESS4/ME406.TIM",
+   "chapter": 4,
+   "event": 6,
+   "page": 0,
+   "speaker_id": 22,
+   "speaker": "ザッハーク (#22)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "久しぶりだな！\nアフラーなんたらよ\nもう帰っちまったと思ったぞ！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME406_p1",
+   "tim": "MESS4/ME406.TIM",
+   "chapter": 4,
+   "event": 6,
+   "page": 1,
+   "speaker_id": 24,
+   "speaker": "アフラースィヤフ (#24)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "ふん。\n異境の者どもよく聞けい！\n我は草原の王アフラースィヤフ。\n我にしたがう者は直ちに参じるがよい。\n刃向かう者はグリフィンのエサにしてくれる！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME406_p2",
+   "tim": "MESS4/ME406.TIM",
+   "chapter": 4,
+   "event": 6,
+   "page": 2,
+   "speaker_id": 22,
+   "speaker": "ザッハーク (#22)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "いいぞ！バカ王\n今日こそ俺の子分にいれてやる！\nだからさっさと降伏しちまえ\nむだに消耗させんな\nこのウマ野郎！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME406_p3",
+   "tim": "MESS4/ME406.TIM",
+   "chapter": 4,
+   "event": 6,
+   "page": 3,
+   "speaker_id": 24,
+   "speaker": "アフラースィヤフ (#24)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "キサマのやじなど何ともおもわん。\n者どもみよ！あの身なりを！\n洗面ガメをかぶっておるぞ！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME407_p0",
+   "tim": "MESS4/ME407.TIM",
+   "chapter": 4,
+   "event": 7,
+   "page": 0,
+   "speaker_id": 24,
+   "speaker": "アフラースィヤフ (#24)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "おい、そこの！\nお前達はハスの連中の仲間だろ！\nおとなしくさがっておれ！\nやられちまうぞ！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME407_p1",
+   "tim": "MESS4/ME407.TIM",
+   "chapter": 4,
+   "event": 7,
+   "page": 1,
+   "speaker_id": 54,
+   "speaker": "カーブラ (#54)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "おう！\nあすとらんのはた！\nひさしぶり",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME407_p2",
+   "tim": "MESS4/ME407.TIM",
+   "chapter": 4,
+   "event": 7,
+   "page": 2,
+   "speaker_id": 47,
+   "speaker": "トラープ (#47)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "お？お前達、\nイナカモノがなにしてんだよ！\n仕事のじゃますんなよ。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME407_p3",
+   "tim": "MESS4/ME407.TIM",
+   "chapter": 4,
+   "event": 7,
+   "page": 3,
+   "speaker_id": 48,
+   "speaker": "ピーラーン (#48)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "あれ、\nお前達もいたのか！\n戦なんだぞ！\nみんな出かせぎに来とってからに…",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME408_p0",
+   "tim": "MESS4/ME408.TIM",
+   "chapter": 4,
+   "event": 8,
+   "page": 0,
+   "speaker_id": 75,
+   "speaker": "カルフース (#75)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "従軍書記のサーラティと申します。\n以後よろしく。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME408_p1",
+   "tim": "MESS4/ME408.TIM",
+   "chapter": 4,
+   "event": 8,
+   "page": 1,
+   "speaker_id": 75,
+   "speaker": "カルフース (#75)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "あなた方は、どこの出身ですか？\nその格好、なまり、エンブレムも北方の人の物によくにていますな。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME408_p2",
+   "tim": "MESS4/ME408.TIM",
+   "chapter": 4,
+   "event": 8,
+   "page": 2,
+   "speaker_id": 75,
+   "speaker": "カルフース (#75)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "植物のエンブレムは北の辺境にある小さな国々の物のようですし、戦い方までそっくりです。\nしかも、時代をかんじるというか…、\nお古いというか…。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME408_p3",
+   "tim": "MESS4/ME408.TIM",
+   "chapter": 4,
+   "event": 8,
+   "page": 3,
+   "speaker_id": 75,
+   "speaker": "カルフース (#75)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "、失礼。\n私の史書では、１５０年前に攻め込んできた\n北方の民のことが書かれています。\nあなた方はその時の民に似ているようですな…",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME409_p0",
+   "tim": "MESS4/ME409.TIM",
+   "chapter": 4,
+   "event": 9,
+   "page": 0,
+   "speaker_id": 27,
+   "speaker": "ツァコル (#27)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "！お前達は、アストランの子ではないのか？",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME409_p1",
+   "tim": "MESS4/ME409.TIM",
+   "chapter": 4,
+   "event": 9,
+   "page": 1,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "ああ、司祭様か！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME409_p2",
+   "tim": "MESS4/ME409.TIM",
+   "chapter": 4,
+   "event": 9,
+   "page": 2,
+   "speaker_id": 27,
+   "speaker": "ツァコル (#27)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "ミクトランにしたがって戦っておる。\nお前達はぶじに逃げおおせたのかや？",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME409_p3",
+   "tim": "MESS4/ME409.TIM",
+   "chapter": 4,
+   "event": 9,
+   "page": 3,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "…はい。サマンガーンにおりました。\n姫さま、世の中は大きくありました。\nミクトランも、アストランも……",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME410_p0",
+   "tim": "MESS4/ME410.TIM",
+   "chapter": 4,
+   "event": 10,
+   "page": 0,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "…私たちは、大きな流れの中にあります。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME410_p1",
+   "tim": "MESS4/ME410.TIM",
+   "chapter": 4,
+   "event": 10,
+   "page": 1,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "大きな、避けられない、戦いの中にあります。\nこの戦いは、早くけりをつけなくてはなりません。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME410_p2",
+   "tim": "MESS4/ME410.TIM",
+   "chapter": 4,
+   "event": 10,
+   "page": 2,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "どちらかの王が倒れれば終わります。\nその後は北方の国々に備えなくては。\n私たちといっしょに戦いましょう！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME410_p3",
+   "tim": "MESS4/ME410.TIM",
+   "chapter": 4,
+   "event": 10,
+   "page": 3,
+   "speaker_id": 27,
+   "speaker": "ツァコル (#27)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "…わからぬ。\nミクトランに倒されて世界は闇に\n落ちたのじゃ…",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME501_p0",
+   "tim": "MESS5/ME501.TIM",
+   "chapter": 5,
+   "event": 1,
+   "page": 0,
+   "speaker_id": 77,
+   "speaker": "ナルキースプ (#77)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "ご免！　タフムーラス軍将　フラワグと申す。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME501_p1",
+   "tim": "MESS5/ME501.TIM",
+   "chapter": 5,
+   "event": 1,
+   "page": 1,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME501_p2",
+   "tim": "MESS5/ME501.TIM",
+   "chapter": 5,
+   "event": 1,
+   "page": 2,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "敵将が一人で！何の用だ！？",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME501_p3",
+   "tim": "MESS5/ME501.TIM",
+   "chapter": 5,
+   "event": 1,
+   "page": 3,
+   "speaker_id": 77,
+   "speaker": "ナルキースプ (#77)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "…昼間あなた方の軍旗を見た。紅蓮華の紋章はわが家に古くより伝わる物。なぜあなた方が同じ物を持っているのかな？",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME502_p0",
+   "tim": "MESS5/ME502.TIM",
+   "chapter": 5,
+   "event": 2,
+   "page": 0,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "パードマの紋章はアストランの印。\n国を失えど、この旗の元に一致して戦うのが\n我らの誇り。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME502_p1",
+   "tim": "MESS5/ME502.TIM",
+   "chapter": 5,
+   "event": 2,
+   "page": 1,
+   "speaker_id": 77,
+   "speaker": "ナルキースプ (#77)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "……その古い名は我々の地方に伝わる民話の物\nあなた方が知っているはずの無いことだが…",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME502_p2",
+   "tim": "MESS5/ME502.TIM",
+   "chapter": 5,
+   "event": 2,
+   "page": 2,
+   "speaker_id": 77,
+   "speaker": "ナルキースプ (#77)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "少し私の話を聞いて欲しい。\n私の家は元々カーブルの地を治める領主だった\n五代前の主人がスィヤーマクという。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME502_p3",
+   "tim": "MESS5/ME502.TIM",
+   "chapter": 5,
+   "event": 2,
+   "page": 3,
+   "speaker_id": 77,
+   "speaker": "ナルキースプ (#77)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "戦に敗れて戦死し、それで家は廃された。\nが、落ち延びて国を興したという伝説がある。\nもちろんおとぎ話だと思っていたよ。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME503_p0",
+   "tim": "MESS5/ME503.TIM",
+   "chapter": 5,
+   "event": 3,
+   "page": 0,
+   "speaker_id": 77,
+   "speaker": "ナルキースプ (#77)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "…その旗を見たときは驚いたよ。まさか自分の紋章が敵の一小隊にひらめいているとは。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME503_p1",
+   "tim": "MESS5/ME503.TIM",
+   "chapter": 5,
+   "event": 3,
+   "page": 1,
+   "speaker_id": 77,
+   "speaker": "ナルキースプ (#77)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "うれしいような複雑な気分だ。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME503_p2",
+   "tim": "MESS5/ME503.TIM",
+   "chapter": 5,
+   "event": 3,
+   "page": 2,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "…本当の話？",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME503_p3",
+   "tim": "MESS5/ME503.TIM",
+   "chapter": 5,
+   "event": 3,
+   "page": 3,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "アストランは昔、いづこから降臨した英雄神と聞いている。\nそのような俗の者の言い伝えなのだろうか…",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME504_p0",
+   "tim": "MESS5/ME504.TIM",
+   "chapter": 5,
+   "event": 4,
+   "page": 0,
+   "speaker_id": 77,
+   "speaker": "ナルキースプ (#77)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "その民話は詩人の作だ。人気があるからいまだに伝わっているが、作者も分かっている。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME504_p1",
+   "tim": "MESS5/ME504.TIM",
+   "chapter": 5,
+   "event": 4,
+   "page": 1,
+   "speaker_id": 77,
+   "speaker": "ナルキースプ (#77)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "ご先祖はその民話を持って流れていったのだろうか…",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME505_p0",
+   "tim": "MESS5/ME505.TIM",
+   "chapter": 5,
+   "event": 5,
+   "page": 0,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "まずい！囲まれている！\n…あんなのが５つも６つも同時に動いてるぞ。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME505_p1",
+   "tim": "MESS5/ME505.TIM",
+   "chapter": 5,
+   "event": 5,
+   "page": 1,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "動けんなあ。\nあいつら気配をわざと感じさせながら近づいて来るぞ。\nまたやられて終わりか。\nこんなのばっかしだな…",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME505_p2",
+   "tim": "MESS5/ME505.TIM",
+   "chapter": 5,
+   "event": 5,
+   "page": 2,
+   "speaker_id": 21,
+   "speaker": "アハリマン (#21)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "ふふふ\nご苦労。私を甘く見てもらっては困るな。\nいっしょに来てもらおう。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME505_p3",
+   "tim": "MESS5/ME505.TIM",
+   "chapter": 5,
+   "event": 5,
+   "page": 3,
+   "speaker_id": 71,
+   "speaker": "カイナーク (#71)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "…あ〜あ\n　やっぱり捕まりよった。\n　知らぬぞ",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME506_p0",
+   "tim": "MESS5/ME506.TIM",
+   "chapter": 5,
+   "event": 6,
+   "page": 0,
+   "speaker_id": 28,
+   "speaker": "ジャムシード (#28)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "我は光の使者タフムーラスの子\n賢聖王ジャムシードである！\n我はこの地に真の正義と法をもたらさん。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME506_p1",
+   "tim": "MESS5/ME506.TIM",
+   "chapter": 5,
+   "event": 6,
+   "page": 1,
+   "speaker_id": 29,
+   "speaker": "スラエータオナ (#29)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "我が王、あの者どもをごらんあれ！\n光を知らぬ者どもです。\nこの未開の地に文明を！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME506_p2",
+   "tim": "MESS5/ME506.TIM",
+   "chapter": 5,
+   "event": 6,
+   "page": 2,
+   "speaker_id": 30,
+   "speaker": "マヌーチェフル (#30)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "長年我らを悩ませ続けた盗賊集団を今日こそ討ちとり、世界の平和を勝ち取りましょう！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME506_p3",
+   "tim": "MESS5/ME506.TIM",
+   "chapter": 5,
+   "event": 6,
+   "page": 3,
+   "speaker_id": 31,
+   "speaker": "サーム (#31)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "サマンガーンの者どもは皆殺しです！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME507_p0",
+   "tim": "MESS5/ME507.TIM",
+   "chapter": 5,
+   "event": 7,
+   "page": 0,
+   "speaker_id": 65,
+   "speaker": "サラフ (#65)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "みなのもの、よく聞けい！\nあれが正義の名の下に侵略をつづける\nタフムーラスの子孫どもだ！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME507_p1",
+   "tim": "MESS5/ME507.TIM",
+   "chapter": 5,
+   "event": 7,
+   "page": 1,
+   "speaker_id": 74,
+   "speaker": "カナントール (#74)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "我らが祖先のうらみ、今こそはらすがよい！\nサマンガーンにて再びタフムーラスを討ち破るのだ！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME507_p2",
+   "tim": "MESS5/ME507.TIM",
+   "chapter": 5,
+   "event": 7,
+   "page": 2,
+   "speaker_id": 32,
+   "speaker": "ザール (#32)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "おや、何かいってるぞ？\n何いってんだかわかんねーよ。\n我らの発音にあわせろよ！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME507_p3",
+   "tim": "MESS5/ME507.TIM",
+   "chapter": 5,
+   "event": 7,
+   "page": 3,
+   "speaker_id": 33,
+   "speaker": "アウシュダール (#33)",
+   "box": "mess_page_last",
+   "rect_px": [
+    0,
+    195,
+    256,
+    61
+   ],
+   "max_rows": 4,
+   "jp": "我々のような有能な者が勝ち、歴史を作るのだ\n\nかかれ！",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME508_p0",
+   "tim": "MESS5/ME508.TIM",
+   "chapter": 5,
+   "event": 8,
+   "page": 0,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    0,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "我々と共に！\n我らはアストランの戦士ではありませんか。",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME508_p1",
+   "tim": "MESS5/ME508.TIM",
+   "chapter": 5,
+   "event": 8,
+   "page": 1,
+   "speaker_id": 27,
+   "speaker": "ツァコル (#27)",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    65,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "…お前はアストランの戦士なのですね？",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "ME508_p2",
+   "tim": "MESS5/ME508.TIM",
+   "chapter": 5,
+   "event": 8,
+   "page": 2,
+   "speaker_id": -1,
+   "speaker": "Party Leader",
+   "box": "mess_page",
+   "rect_px": [
+    0,
+    130,
+    256,
+    65
+   ],
+   "max_rows": 5,
+   "jp": "そうです！\n我らと共に、…ミクトランと戦うのです！",
+   "en": "",
+   "status": "untranslated"
+  }
+ ]
+}
