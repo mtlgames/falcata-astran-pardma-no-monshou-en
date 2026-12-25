@@ -26,9 +26,11 @@ TREE = ROOT / "work/disc/tree"
 C, COLS = 12, 21
 INK = 1  # white in the font palette
 # Cells the English may use: A-Z (only the name keyboard and "OK? Y/N" drew them), kana and kanji. Kept: punctuation and
-# digits (row 0, columns 0-19), the VWF sheet (rows 7-9) and all outside the 21x20 grid (window shadows, PAUSE).
-FREE = [(c, r) for r in (*range(0, 7), *range(10, 20)) for c in range(COLS) if (r, c) >= (0, 20)]
-KEPT_KEYS = {ch: ((10 + i) * C, 0) for i, ch in enumerate("0123456789")}  # keys that show the original cells
+# digits (row 0, columns 0-19), the VWF sheet (rows 7-9), live unit/window shadow sprites (rows 18-19, columns 0-15;
+# y=216..255, x=0..191), and all outside the 21x20 grid (window shadows, PAUSE).
+FREE = [(c, r) for r in (*range(0, 7), *range(10, 20)) for c in range(COLS)
+        if (r, c) >= (0, 20) and not (r >= 18 and c < 16)]
+SHADOW_RECT = (0, 216, 192, 40)  # live shadow sprites in ETC/FONT.TIM (must remain untouched)
 
 # Pictures: rect of the Japanese text, how its background comes back, and the English lines.
 PICTURES = OrderedDict(
@@ -116,9 +118,11 @@ def strips():
                 rows = at_positions(PLACED[e["id"]]) if e["id"] in PLACED else strip(line)
                 px = max((x + 1 for r in rows for x, on in enumerate(r) if on), default=0)
                 out[e["id"], i] = (px, rows, e.get("box") == "label")
-    for ch in dict.fromkeys("".join(keyboard())):
-        if ch != " " and ch not in KEPT_KEYS:
-            out[f"key_{ord(ch):02X}", 0] = (C, key_strip(ch), False)
+    # Name-entry footer Space and Del buttons (rows 0-10 keys draw directly from the VWF ASCII sheet at y=84..119)
+    for bid, text in (("kbd_btn_space", "Space"), ("kbd_btn_del", "Del")):
+        rows = strip(text)
+        px = max((x + 1 for r in rows for x, on in enumerate(r) if on), default=0)
+        out[bid, 0] = (px, rows, False)
     return out
 
 
@@ -326,6 +330,14 @@ def check():
         stray = [i for i in range(len(old)) if old[i] != new[i] and (i % 256, i // 256) not in room]
         if stray:
             bad.append(f"{name}: {len(stray)} pixels changed outside its room")
+        if name == "font":
+            sx, sy, sw, sh = SHADOW_RECT
+            shadow_hit = [
+                (x, y) for y in range(sy, sy + sh) for x in range(sx, sx + sw)
+                if old[y * 256 + x] != new[y * 256 + x]
+            ]
+            if shadow_hit:
+                bad.append(f"font: {len(shadow_hit)} pixels changed inside shadow rect {SHADOW_RECT}")
         after = t.image().convert("RGB")
         both = Image.new("RGB", (512, 256))
         both.paste(before, (0, 0))

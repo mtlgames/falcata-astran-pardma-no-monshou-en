@@ -80,8 +80,44 @@ LabelsData:
 .org 0x800A97A0
 SentencesData:
     .incbin SENTENCES_BIN
+.align 4
+; HookKbdCheckDup(buf $a0, entity_idx $a1, slot_idx $a2):
+; Strips trailing spaces (0x20) to NUL before 0x800B29F4's 16-byte duplicate-name check.
+HookKbdCheckDup:
+    ori     $t0, $zero, 14
+    sb      $zero, 15($a0)
+@@kcd_loop:
+    addu    $t1, $a0, $t0
+    lbu     $t2, 0($t1)
+    nop
+    beqz    $t2, @@kcd_next
+    ori     $v0, $zero, 0x20
+    bne     $t2, $v0, @@kcd_done
+    nop
+    sb      $zero, 0($t1)
+@@kcd_next:
+    addiu   $t0, $t0, -1
+    bgez    $t0, @@kcd_loop
+    nop
+@@kcd_done:
+    j       0x800B29F4
+    nop
+
+; HookNoticeHeight: $v0 = notice case, $t1 = 9 on entry -> set $t1 = 18 for case == 2 or 10 <= case <= 22
+HookNoticeHeight:
+    ori     $at, $zero, 2
+    beq     $v0, $at, @@nh_two
+    addiu   $at, $v0, -10
+    sltiu   $at, $at, 13
+    beqz    $at, @@nh_ret
+    nop
+@@nh_two:
+    ori     $t1, $zero, 18
+@@nh_ret:
+    j       0x8002E998
+    nop
 .if org() > 0x800A9CC0
-    .error "SentencesData overflowed 0x800A9CC0"
+    .error "SentencesData + HookKbdCheckDup + HookNoticeHeight overflowed 0x800A9CC0"
 .endif
 
 .org 0x80016138
@@ -409,11 +445,30 @@ HookNameCursorX:
     j       ApplyLabels
     ori     $a1, $zero, PANEL_MENU_PLOT
 
-; 4e. menu_party (8003EF00)
+; 4e. menu_party (8003EF00) + HookKbdCellSize in vacated 8003EF38..8003EF98
 .org 0x8003EF2C
     move    $a0, $a1
     j       ApplyLabels
     ori     $a1, $zero, PANEL_MENU_PARTY
+
+; HookKbdCellSize: $a1 = sprt base-0x9C, $v1 = ptr to (u, pad, v, w_override), $v0 = 12
+HookKbdCellSize:
+    lbu     $t0, 3($v1)
+    lbu     $t1, 1($v1)
+    sh      $v0, 0xAE($a1)
+    beqz    $t0, @@kcs_def
+    sh      $v0, 0xAC($a1)
+    sh      $t0, 0xAC($a1)
+    lh      $t2, 0xA4($a1)
+    nop
+    addu    $t2, $t2, $t1
+    sh      $t2, 0xA4($a1)
+@@kcs_def:
+    jr      $ra
+    nop
+.if org() > 0x8003EF98
+    .error "menu_party + HookKbdCellSize overflowed 0x8003EF98"
+.endif
 
 ; 4f. choice_visit (80033DFC..80033E48, base $t0, leaf func)
 .org 0x80033DFC
@@ -907,12 +962,10 @@ MovieDrawRow:
 ; 5. SENTENCES THROUGH DRAWTEXT (notice, goodbye, fallen, mc_err, name_prompts)
 ; ===========================================================================
 
-; 5a. notice_00..22: box height (2 rows for case 2 and cases >= 10), UV hook 8002EAD8, OT 80021458
+; 5a. notice_00..22: box height (2 rows for case == 2 or 10 <= case <= 22, else 1 row), UV hook 8002EAD8, OT 80021458
 .org 0x8002E988
-    ; $v0 = notice case; case 2 (notice_02) and case >= 10 need 2 rows (18), else 1 row (9)
-    ori     $at, $zero, 2
-    beq     $v0, $at, 0x8002E994
-    slti    $v0, $v0, 0x0A
+    j       HookNoticeHeight
+    ori     $t1, $zero, 9
 
 .org 0x8002EAD8
     ; $a0 = notice state, $t2 = prims base
@@ -1086,11 +1139,6 @@ HookMovieFrame:
     bnez    $s3, @@mf_loop
     addiu   $s2, $s2, 12
 
-    beqz    $s5, @@mf_done
-    nop
-    jal     FN_DrawSync
-    move    $a0, $zero
-
 @@mf_done:
     lw      $ra, 0x94($sp)
     lw      $s7, 0x90($sp)
@@ -1136,7 +1184,7 @@ HookMovieFrame:
     jr      $ra
     addiu   $sp, $sp, 0x18
 
-; HookKbdTypeChar(state $a0): writes 1-byte ASCII char into 0x5C($a0)[cursor]
+; HookKbdTypeChar(state $a0): writes 1-byte ASCII char into 0x5C($a0)[cursor], or dispatches 0x08 -> HookKbdDel
 HookKbdTypeChar:
     lh      $t0, 0x16($a0)          ; row
     lh      $t1, 0x14($a0)          ; col
@@ -1149,11 +1197,15 @@ HookKbdTypeChar:
     lui     $at, 0x8001
     addiu   $at, $at, 0x35B4
     addu    $at, $at, $v0
-    lhu     $t3, 0($at)             ; ASCII char (or 0)
-    nop
-    beqz    $t3, @@ktc_ret
+    lhu     $t3, 0($at)             ; ASCII char (or 0, or 8=Del)
     addiu   $t4, $a0, 0x5C          ; buf
+    beqz    $t3, @@ktc_ret
+    ori     $v0, $zero, 8
+    bne     $t3, $v0, @@ktc_norm
     move    $v0, $zero
+    j       HookKbdDel
+    nop
+@@ktc_norm:
     ori     $v1, $zero, 0x20
 @@ktc_pad:
     beq     $v0, $t2, @@ktc_put
@@ -1316,6 +1368,8 @@ MovieDrawTile:
     addiu   $a1, $s0, 4
     jal     FN_DrawOTag
     move    $a0, $s0
+    jal     FN_DrawSync
+    move    $a0, $zero
     lw      $ra, 0x14($sp)
     lw      $s0, 0x10($sp)
     jr      $ra
@@ -1421,8 +1475,22 @@ MovieDrawTile:
     nop
 
 ; ===========================================================================
-; 6. NAME ENTRY KEYBOARD (ASCII input, skip empty keys, VWF cursor, validation)
+; 6. NAME ENTRY KEYBOARD (VWF white keys, Space/Del, skip empty keys, VWF cursor, Cross->OK, trim/validation)
 ; ===========================================================================
+
+; 6a0. VWF ASCII key sprite width/centering in keyboard SPRT setup (800B12CC..800B12D8)
+.org 0x800B12CC
+    jal     HookKbdCellSize
+    ori     $v0, $zero, 12
+    nop
+
+; 6a1. Trim trailing spaces before OK duplicate-name check (800B1B38)
+.org 0x800B1B38
+    jal     HookKbdCheckDup
+
+; 6a2. Cross jumps to OK (col 15, row 11) instead of empty gap col 14 (800B1CC4)
+.org 0x800B1CC4
+    ori     $v0, $zero, 0x0F
 
 ; 6a. Name editing cursor X uses VWF pixel widths (800B1F2C..800B1F44)
 .org 0x800B1F2C
@@ -1434,12 +1502,46 @@ MovieDrawTile:
     addiu   $sp, $sp, 0x10
     sh      $v0, 0x138C($a3)
 
-; 6b. 1-byte ASCII character entry at 800B1C28..800B1CB4 (and max cursor 11)
+; 6b. 1-byte ASCII character entry at 800B1C28..800B1C98 (+ HookKbdDel in vacated tail)
 .org 0x800B1C28
     jal     HookKbdTypeChar
     move    $a0, $s0
     j       0x800B1CB4
     nop
+
+; HookKbdDel: tail-jumped from HookKbdTypeChar ($a0=state, $t2=cursor, $t4=buf)
+; Deletes char under cursor (shifting left) if non-NUL, else backspaces char before cursor.
+HookKbdDel:
+    addu    $at, $t4, $t2
+    lbu     $t5, 0($at)
+    nop
+    beqz    $t5, @@kd_bs
+    move    $v0, $t2
+@@kd_sh:
+    slti    $v1, $v0, 14
+    beqz    $v1, @@kd_sh_end
+    addu    $at, $t4, $v0
+    lbu     $t5, 1($at)
+    nop
+    sb      $t5, 0($at)
+    j       @@kd_sh
+    addiu   $v0, $v0, 1
+@@kd_sh_end:
+    sb      $zero, 14($t4)
+    jr      $ra
+    sb      $zero, 15($t4)
+@@kd_bs:
+    blez    $t2, @@kd_ret
+    addiu   $t2, $t2, -1
+    addu    $at, $t4, $t2
+    sb      $zero, 0($at)
+    sh      $t2, 0x1C($a0)
+@@kd_ret:
+    jr      $ra
+    nop
+.if org() > 0x800B1C98
+    .error "HookKbdDel overflowed into 0x800B1C98"
+.endif
 
 ; Max cursor 7 -> 11 for Next button (800B1CA4) and R1 (800B1D24)
 .org 0x800B1CA4

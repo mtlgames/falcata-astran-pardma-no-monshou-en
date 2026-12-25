@@ -108,28 +108,39 @@ def build_direct_exe_patches(orig_exe):
         patches.append((int(e["addr"], 16), raw, e["id"]))
 
     # 2. 20x12 name-entry keyboard cell grid at 0x800131F4 (rows 0..11; skip row 11 cols 9..19 buttons)
+    # Rows 0..10 draw directly from the white VWF ASCII sheet (y=84..119) with packed (u, pad, v, w) bytes
+    # consumed by HookKbdCellSize; row 11 cols 2..4 = Space (0x20), cols 6..7 = Del (0x08).
     kbd_rows = gfx.keyboard()
+    _, spc_cells = fcells["kbd_btn_space"]
+    _, del_cells = fcells["kbd_btn_del"]
+    assert len(spc_cells) == 3 and len(del_cells) == 2
     kbd_cells = bytearray()
     kbd_out = bytearray()
     for r, row_s in enumerate(kbd_rows):
         for c, ch in enumerate(row_s):
-            idx = r * 20 + c
             if r == 11 and c >= 9:
                 # Output table for footer button positions is 0 (handled by coordinate check in code)
                 kbd_out.extend(struct.pack("<H", 0))
                 continue
-            if ch == " ":
-                u, v = 0, 0
-                code = 0
-            elif ch in gfx.KEPT_KEYS:
-                u, v = gfx.KEPT_KEYS[ch]
-                code = ord(ch)
+            if r == 11 and 2 <= c <= 4:
+                u, v = spc_cells[c - 2]
+                kbd_cells.extend(struct.pack("<HH", u, v))
+                kbd_out.extend(struct.pack("<H", 0x0020))
+            elif r == 11 and 6 <= c <= 7:
+                u, v = del_cells[c - 6]
+                kbd_cells.extend(struct.pack("<HH", u, v))
+                kbd_out.extend(struct.pack("<H", 0x0008))
+            elif ch == " ":
+                kbd_cells.extend(struct.pack("<HH", 0, 0))
+                kbd_out.extend(struct.pack("<H", 0))
             else:
-                _, cs = fcells[f"key_{ord(ch):02X}"]
-                u, v = cs[0]
-                code = ord(ch)
-            kbd_cells.extend(struct.pack("<HH", u, v))
-            kbd_out.extend(struct.pack("<H", code))
+                idx = ord(ch) - 0x20
+                u = (idx & 31) * 8
+                v = 84 + (idx >> 5) * 12
+                w = font_en.glyph_width(ch)
+                pad = (12 - w + 1) // 2
+                kbd_cells.extend(struct.pack("<BBBB", u, pad, v, w))
+                kbd_out.extend(struct.pack("<H", ord(ch)))
     # 229 cells (rows 0..10 + row 11 cols 0..8) = 916 bytes at 0x800131F4..0x80013588
     assert len(kbd_cells) == 229 * 4
     patches.append((0x800131F4, bytes(kbd_cells), "kbd_cells"))

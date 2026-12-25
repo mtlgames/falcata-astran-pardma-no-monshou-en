@@ -106,7 +106,6 @@ class TestPhase7(unittest.TestCase):
             0x800158C4,  # DrawTextString entry
             0x80015DA0,  # DrawTextNumber entry
             0x80016498,  # AddText entry
-            0x8002E994,  # notice 2-row box branch target (still valid)
             0x800B1C98,  # Next button cursor increment (untouched; 800B1CA4 patched in place)
         }
 
@@ -250,6 +249,37 @@ class TestPhase7(unittest.TestCase):
             self.new_exe[0x8010CE5C - BASE:0x8010CE60 - BASE],
             self.orig_exe[0x8010CE5C - BASE:0x8010CE60 - BASE],
         )
+
+    def test_font_tim_shadows_untouched(self):
+        orig_t = tim_mod.load(ROOT / "work/disc/tree/ETC/FONT.TIM")
+        new_t = tim_mod.load(self.overrides["ETC/FONT.TIM"])
+        old_px, new_px = orig_t.indices(), new_t.indices()
+        sx, sy, sw, sh = gfx.SHADOW_RECT
+        changed = [
+            (x, y) for y in range(sy, sy + sh) for x in range(sx, sx + sw)
+            if old_px[y * 256 + x] != new_px[y * 256 + x]
+        ]
+        self.assertEqual(changed, [], f"FONT.TIM shadow pixels modified: {changed[:10]}")
+
+    def test_keyboard_space_del_cross_and_white_digits(self):
+        # Cross jumps to OK (col 15 = 0x0F) instead of empty gap col 14
+        self.assertEqual(struct.unpack_from("<I", self.new_exe, 0x800B1CC4 - BASE)[0], 0x3402000F)
+        # Row 11 cols 2..4 = Space (0x20), cols 6..7 = Del (0x08)
+        for col in (2, 3, 4):
+            code = struct.unpack_from("<H", self.new_exe, 0x800135B4 - BASE + (11 * 20 + col) * 2)[0]
+            self.assertEqual(code, 0x0020, f"row 11 col {col} should emit Space")
+        for col in (6, 7):
+            code = struct.unpack_from("<H", self.new_exe, 0x800135B4 - BASE + (11 * 20 + col) * 2)[0]
+            self.assertEqual(code, 0x0008, f"row 11 col {col} should emit Del")
+        # Row 3 cols 0..9 ('0'..'9') draw from white VWF ASCII sheet (v=84, w>0)
+        for col in range(10):
+            u, pad, v, w = struct.unpack_from("<BBBB", self.new_exe, 0x800131F4 - BASE + (3 * 20 + col) * 4)
+            self.assertEqual(v, 84, f"digit {col} should use VWF sheet v=84")
+            self.assertGreater(w, 0)
+        # Notice height hook jumps to HookNoticeHeight with ori $t1, $zero, 9 in delay slot
+        w0, w1 = struct.unpack_from("<II", self.new_exe, 0x8002E988 - BASE)
+        self.assertEqual(w0 >> 26, 2, "0x8002E988 must be a j instruction")
+        self.assertEqual(w1, 0x34090009, "0x8002E98C must set default $t1 = 9")
 
     def test_polish_md_fully_settled(self):
         lines = (ROOT / "docs/polish.md").read_text(encoding="utf-8").splitlines()

@@ -29,9 +29,9 @@ old man, informant, name entry, duel, all-items event, suspend/FIN, game over, E
 | movies | translated | `script/movies.json`: 68 captions with start, end and rect; runtime overlay (D9) |
 
 `python -X utf8 tools/gfx.py check` proves the art is current and writes before/after previews to `work/gfx/`. **Phase 7
-still has to hook all of it up** (next section).
+wiring is complete** (`asm/phase7.asm`, `tools/phase7_data.py`, `tools/patch.py`):
 
-### What phase 7 changes in the code for the labels
+### What phase 7 changed in the code for the labels
 
 - `gfx/font_cells.tsv` gives the u,v of each strip. Box `label` = one rectangle: put u, v and px in place of the
   constants at the `code` address in `script/labels.json`. Cell lists: write the cells over the `u,v` lists in the EXE.
@@ -40,9 +40,12 @@ still has to hook all of it up** (next section).
 - Command window title: `80047870` picks the word (command number `800479A0`, question by the 16-way table at `80010A1C`).
 - The title options and the confirm box draw 12 px cells at a 13 px pitch: set the pitch to 12, or strips show gaps.
 - 体力 shares its 力 cell (84,144) with 武力 in the original, so HP and STR need a u,v each.
-- `FIN.TIM`: the sprite must grow from つづく (u 208) to `To be continued` (u 122-255, v 172-193).
+- `FIN.TIM`: `gfx/fin_text.png` replaces つづく with `To be continued` (`u=120..255, v=172..193`), though `0x8002CC60`/
+  `0x8002CD5C` only draws the clouds (`v=51, h=120`) and never displays `v=172..193` on screen.
 - 忠誠 (x 240) has 32 px before its icon and "Loyalty" is 37 px wide: move the word 8 px left.
-- `tbl/keyboard.json` also needs the output table at `800135B4` in ASCII, and the cursor should skip empty keys.
+- `tbl/keyboard.json` draws rows 0-10 keys directly from the white VWF ASCII sheet (`y=84..119`, keeping rows 18-19 cols
+  0-15 shadow sprites untouched), adds `Space` (cols 2-4) and `Del` (cols 6-7) footer buttons, trims trailing spaces before
+  duplicate-name checks, jumps Cross to `OK` (col 15), and skips empty keys.
 - `tools/debug/label_sites.py` (static scan) and `label_rects.py` (packets in the savestates) find what is still missing.
   No code site and no savestate packet uses these cells as single labels, so they have no English yet: 全員行動済 / 援軍 / 参 / 依頼 / 勝利 / 上 / 提示 / 失敗 / 捕 / 自 / 作 / 設定 /
   新再 / 共同 / 成功 / 渡 as single labels. `jp_left.py` and the phase 8 tour have the last word.

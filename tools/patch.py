@@ -3,6 +3,7 @@
 Returns a dict of {disc_rel_path: local_file_path} overrides for tools/build.py.
 Also logs every PSX.EXE byte write to work/build/writes.txt for romdiff verification.
 """
+import hashlib
 import json
 import shutil
 import subprocess
@@ -21,6 +22,8 @@ import tim as tim_mod  # noqa: E402
 TREE = ROOT / "work/disc/tree"
 SCRIPT_DIR = ROOT / "script"
 BASE = text_tables.BASE  # 0x8000F800
+ORIG_EXE_SIZE = 1040384
+ORIG_EXE_SHA1 = "ae3347b5f60b0ca1798d0b5c843b180c2ff1d722"
 
 EXE_FILES = [
     "exe_names.json",
@@ -226,8 +229,13 @@ def patch_all(work_dir, marker=False, qa_overrides=None):
     movies_hdr_bin.write_bytes(mh)
     movies_str_bin.write_bytes(ms)
 
-    # 2. Patch PSX.EXE: copy pristine EXE, apply text + Phase 7 data writes, then assemble asm/vwf.asm
+    # 2. Patch PSX.EXE: verify pinned original EXE hash, apply text + Phase 7 data writes, then assemble asm/vwf.asm
     orig_exe = (TREE / "PSX.EXE").read_bytes()
+    if len(orig_exe) != ORIG_EXE_SIZE or hashlib.sha1(orig_exe).hexdigest() != ORIG_EXE_SHA1:
+        raise RuntimeError(
+            f"PSX.EXE mismatch: got {len(orig_exe)}B sha1={hashlib.sha1(orig_exe).hexdigest()}, "
+            f"expected {ORIG_EXE_SIZE}B sha1={ORIG_EXE_SHA1}"
+        )
     exe_buf = bytearray(orig_exe)
     writes = []
 
