@@ -1,0 +1,4 @@
+# Cold boot -> logos -> skip the opening movie (circle; start does nothing there) -> title menu
+2700 -
+6 circle
+900 -

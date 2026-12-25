@@ -1,2 +1,13 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+1db90a48f50c60c24142973d43e03ec15f245f44  rom/Falcata - Astran Pardma no Monshou (Japan) (Track 01).bin
+2e89137dfe2cdedf29cf563397de380e70e7c915  rom/Falcata - Astran Pardma no Monshou (Japan) (Track 02).bin
+ce5dada0eaeff3fbe28fa653d6c9ad0c609b1d4a  rom/Falcata - Astran Pardma no Monshou (Japan) (Track 03).bin
+c5aefa5848eff2113108f1608aa10609535f9640  rom/Falcata - Astran Pardma no Monshou (Japan) (Track 04).bin
+1295e490ca257bbb5ed90362a152f632ce8ba384  rom/Falcata - Astran Pardma no Monshou (Japan) (Track 05).bin
+5142f20f32ad794217c0a55724b36744fa5d2c4a  rom/Falcata - Astran Pardma no Monshou (Japan) (Track 06).bin
+c5ce34e8bb43e5edce9971e598503e9334468151  rom/Falcata - Astran Pardma no Monshou (Japan) (Track 07).bin
+a578c5c8207f3da25095bd8a65309a194761fd27  rom/Falcata - Astran Pardma no Monshou (Japan) (Track 08).bin
+6ec493b9476da181c8e3dfbeaa19f075391b1eb9  rom/Falcata - Astran Pardma no Monshou (Japan) (Track 09).bin
+826731e68e4ec91b0e7fead6339c398fd7e6edf9  rom/Falcata - Astran Pardma no Monshou (Japan) (Track 10).bin
+5298307ec55bc71fabae378ed13100b2626427a6  rom/Falcata - Astran Pardma no Monshou (Japan) (Track 11).bin
+8435bdf5fbcd67ce9affa231a000bc6e529249db  rom/Falcata - Astran Pardma no Monshou (Japan) (Track 12).bin
