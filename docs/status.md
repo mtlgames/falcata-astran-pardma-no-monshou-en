@@ -39,7 +39,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
         (re-applied to clean original: byte-identical; `patchaudit.py`: `0.4 MB` carried, 0 original data)
       - `release/Falcata_EN_v1.0.zip`: `288,686` bytes, SHA-1 `749182edd1ead27792b54b9e39bb8ce6dfd20fb9`
         (`Falcata_EN_v1.0.xdelta` + `release_readme.md`).
-- **Next:** player bug reports (`gh issue list --label bug`). Working files were cleaned with `tools/clean.py`: rebuild before any work.
+- **Next:** player bug reports (`gh issue list --label bug`). Working files were cleaned with `tools/clean.py`: before any work, re-fetch
+  the tools (AGENTS.md, New clone), unpack the disc to `work/disc`, and build. The owner's emulator settings and play-session card are
+  in `work/saves/` (`pcsx_settings.json` goes back to `tools/pcsx/pcsx.json`; `owner_play_2026-12-26.mcd`).
 - **Build now:** `python -X utf8 tools/build.py` -> `build/falcata_en.bin` + `.cue` (SHA-1 `c1f9cfa28e6744396b3b0844d42345a4eab1953e`);
   smoke `ok`; `tools/qa_check.py` and `tools/release.py --version 1.0 --force` both exit 0.
 - **Not checked yet:** 16 unused label words in `ETC/FONT.TIM` have no known code references (`docs/re/graphics.md`).

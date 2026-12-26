@@ -17,7 +17,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 KEEP = ("states", "saves", "tl", "exe", "qa/verdicts", "qa/story", "qa/review", "qa/plog2", "qa/manifest.tsv",
-        "qa/manifest.tsv.build", "qa/manifest.tsv.waive")
+        "qa/manifest.tsv.build", "qa/manifest.tsv.waive", "qa/manifest.tsv.ok", "qa/manifest.tsv.scope",
+        "qa/manifest.tsv.snap", "qa/cover")
 SAVES = {".sav", ".srm", ".state", ".mss", ".sstate", ".ppst", *(f".ds{i}" for i in range(10))}  # as in .gitignore
 
 
