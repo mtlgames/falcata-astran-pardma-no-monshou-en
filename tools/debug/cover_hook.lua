@@ -16,9 +16,12 @@ end
 
 local seen = {}
 local function mark(addr)
-  if addr >= 0x80010000 and addr < 0x80200000 and not seen[addr] then
+  if addr < 0x80010000 or addr >= 0x80200000 then return end
+  if not seen[addr] then
     seen[addr] = true
     L.log(string.format("TEXT %08X", addr))
+  elseif L.text then  -- humanqa.py only: a repeat read, so reports name lines shown again
+    L.text(addr)
   end
 end
 

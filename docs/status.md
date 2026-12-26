@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release done (v1.0 patch zip built and verified; ready for owner publish). All phases 0–9 pass.
+- **Phase:** 9. v1.0 published 2026-12-26 on GitHub (D13), after a short owner play session with no reports. All phases 0–9 pass.
 - **Done:**
   - Phases 0–5: emulator, disc tools and hooks; recon (`docs/re/`); debug tool (`tools/debug/`: cold-boot warp to 39 scenes +
     8 saves, save editor, string viewer); identity build; extract; engine (`asm/vwf.asm`: `DrawText` with 60 slots x 64
@@ -37,11 +37,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
       - `build/falcata_en.bin`: `223,127,184` bytes, CRC32 `5A415BF2`, SHA-1 `c1f9cfa28e6744396b3b0844d42345a4eab1953e`
       - `release/Falcata_EN_v1.0.xdelta`: `285,727` bytes, SHA-1 `c27ec3048469d115dc5d374e14d9f407bb50759b`
         (re-applied to clean original: byte-identical; `patchaudit.py`: `0.4 MB` carried, 0 original data)
-      - `release/Falcata_EN_v1.0.zip`: `288,686` bytes, SHA-1 `1563848f4838051aa460ffc88de4f9c9bd08ff6c`
+      - `release/Falcata_EN_v1.0.zip`: `288,686` bytes, SHA-1 `749182edd1ead27792b54b9e39bb8ce6dfd20fb9`
         (`Falcata_EN_v1.0.xdelta` + `release_readme.md`).
-- **Next:** Owner review and publishing of `release/Falcata_EN_v1.0.zip` (per D8, do not run `gh release create` or change repo visibility automatically).
+- **Next:** player bug reports (`gh issue list --label bug`). Working files were cleaned with `tools/clean.py`: rebuild before any work.
 - **Build now:** `python -X utf8 tools/build.py` -> `build/falcata_en.bin` + `.cue` (SHA-1 `c1f9cfa28e6744396b3b0844d42345a4eab1953e`);
   smoke `ok`; `tools/qa_check.py` and `tools/release.py --version 1.0 --force` both exit 0.
 - **Not checked yet:** 16 unused label words in `ETC/FONT.TIM` have no known code references (`docs/re/graphics.md`).
 - **Open bugs:** none.
-- **Waiting on the user:** nothing blocking (owner to publish `v1.0` when ready).
+- **Waiting on the user:** nothing.
